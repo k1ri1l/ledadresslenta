@@ -27,7 +27,9 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "ssd1306_fonts.h"
+#include <stdio.h>
+#include "ssd1306.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -51,12 +53,36 @@
 uint8_t red = 0;
 uint8_t green = 0;
 uint8_t blue = 0;
-
+uint8_t brightness = 120;
 char rxBuffer[32];
 extern SPI_HandleTypeDef hspi1;
 
 uint8_t ws2812_buffer[(24 * MAX_LED) + 50];
 uint32_t rainbow_offset = 0;
+typedef enum
+{
+    MENU_RAINBOW = 0,
+    MENU_RED,
+    MENU_GREEN,
+    MENU_BLUE,
+    MENU_BRIGHTNESS,
+    MENU_COUNT
+} MenuItem_t;
+
+volatile int8_t encoderDir = 0;
+volatile uint8_t buttonPressed = 0;
+
+uint8_t menuIndex = 0;
+uint8_t menuActive = 0;
+
+const char *menuText[MENU_COUNT] =
+{
+    "Rainbow",
+    "Red",
+    "Green",
+    "Blue",
+    "Brightness"
+};
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -137,6 +163,110 @@ void Rainbow_Cycle(uint8_t speed)
     WS2812_Send();
     rainbow_offset = (rainbow_offset + speed) % 256;   // скорость анимации
 }
+void DrawMenu(void)
+{
+    ssd1306_Fill(Black);
+
+    for(uint8_t i = 0; i < MENU_COUNT; i++)
+    {
+        char line[20];
+
+        if(i == menuIndex)
+            sprintf(line, "> %s", menuText[i]);
+        else
+            sprintf(line, "  %s", menuText[i]);
+
+        ssd1306_SetCursor(0, i * 12);
+        ssd1306_WriteString(line, Font_7x10, White);
+    }
+
+    ssd1306_UpdateScreen();
+}
+uint8_t lastCLK = 0;
+
+void Encoder_Process(void)
+{
+    uint8_t clk = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
+
+    if(clk != lastCLK)
+    {
+        if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_1) != clk)
+            encoderDir = 1;
+        else
+            encoderDir = -1;
+    }
+
+    lastCLK = clk;
+
+    if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
+    {
+        HAL_Delay(20);
+
+        if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
+        {
+            buttonPressed = 1;
+
+            while(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET);
+        }
+    }
+}
+void Menu_Process(void)
+{
+    if(encoderDir > 0)
+    {
+        menuIndex++;
+
+        if(menuIndex >= MENU_COUNT)
+            menuIndex = 0;
+
+        encoderDir = 0;
+        DrawMenu();
+    }
+
+    if(encoderDir < 0)
+    {
+        if(menuIndex == 0)
+            menuIndex = MENU_COUNT - 1;
+        else
+            menuIndex--;
+
+        encoderDir = 0;
+        DrawMenu();
+    }
+
+    if(buttonPressed)
+    {
+        buttonPressed = 0;
+
+        switch(menuIndex)
+        {
+            case MENU_RAINBOW:
+                menuActive = MENU_RAINBOW;
+                break;
+
+            case MENU_RED:
+    menuActive = MENU_RED;
+    Set_All_LED(255,0,0);
+    WS2812_Send();
+    break;
+
+case MENU_GREEN:
+    menuActive = MENU_GREEN;
+    Set_All_LED(0,255,0);
+    WS2812_Send();
+    break;
+
+case MENU_BLUE:
+    menuActive = MENU_BLUE;
+    Set_All_LED(0,0,255);
+    WS2812_Send();
+    break;
+    case MENU_BRIGHTNESS:
+    menuActive = MENU_BRIGHTNESS;
+    break;
+        }
+    }
+}
 /* USER CODE END 0 */
 
 /**
@@ -174,8 +304,25 @@ int main(void)
   MX_USART2_UART_Init();
   MX_USB_HOST_Init();
   /* USER CODE BEGIN 2 */
+  if(HAL_I2C_IsDeviceReady(&hi2c1, 0x78, 3, 100) == HAL_OK)
+{
+    Set_All_LED(0,255,0);
+}
+else
+{
+    Set_All_LED(255,0,0);
+}
+
+WS2812_Send();
+ lastCLK = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
 Set_All_LED(120, 0, 0);     // R G B
   WS2812_Send();
+ ssd1306_Init();
+
+ssd1306_Fill(Black);
+ssd1306_UpdateScreen();
+
+DrawMenu();
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -186,8 +333,14 @@ Set_All_LED(120, 0, 0);     // R G B
     MX_USB_HOST_Process();
 
     /* USER CODE BEGIN 3 */
-    Rainbow_Cycle(2);        // ← скорость (1 = очень медленно, 10 = быстро)
-    HAL_Delay(10);
+     Encoder_Process();
+    Menu_Process();
+
+    if(menuActive == MENU_RAINBOW)
+    {
+        Rainbow_Cycle(2);
+        HAL_Delay(10);
+    }
   }
   /* USER CODE END 3 */
 }

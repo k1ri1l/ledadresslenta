@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cc5iYrVQ.s 			page 1
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
   28:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   */
   29:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
   30:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** /** @defgroup USBH_CTLREQ
-ARM GAS  /tmp/cc5iYrVQ.s 			page 2
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 2
 
 
   31:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   * @brief This file implements the standard requests for device enumeration
@@ -118,7 +118,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
   85:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   */
   86:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
   87:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
-ARM GAS  /tmp/cc5iYrVQ.s 			page 3
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 3
 
 
   88:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** /**
@@ -178,7 +178,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  142:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  143:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if (status == USBH_OK)
  144:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   {
-ARM GAS  /tmp/cc5iYrVQ.s 			page 4
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 4
 
 
  145:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     /* Commands successfully sent and Response Received  */
@@ -238,7 +238,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  199:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** USBH_StatusTypeDef USBH_GetDescriptor(USBH_HandleTypeDef *phost, uint8_t req_type, uint16_t value_i
  200:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****                                       uint8_t *buff, uint16_t length)
  201:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** {
-ARM GAS  /tmp/cc5iYrVQ.s 			page 5
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 5
 
 
  202:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if (phost->RequestState == CMD_SEND)
@@ -298,7 +298,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  256:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** USBH_StatusTypeDef USBH_SetCfg(USBH_HandleTypeDef *phost, uint16_t cfg_idx)
  257:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** {
  258:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if (phost->RequestState == CMD_SEND)
-ARM GAS  /tmp/cc5iYrVQ.s 			page 6
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 6
 
 
  259:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   {
@@ -358,7 +358,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  313:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     phost->Control.setup.b.wIndex.w = 0U;
  314:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     phost->Control.setup.b.wLength.w = 0U;
  315:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   }
-ARM GAS  /tmp/cc5iYrVQ.s 			page 7
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 7
 
 
  316:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
@@ -418,7 +418,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  360:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if (buf == NULL)
   39              		.loc 1 360 3 view .LVU4
   40              		.loc 1 360 6 is_stmt 0 view .LVU5
-ARM GAS  /tmp/cc5iYrVQ.s 			page 8
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 8
 
 
   41 0002 8C46     		mov	ip, r1
@@ -478,7 +478,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
   82              		.loc 1 373 6 view .LVU25
   83 004a 0128     		cmp	r0, #1
   84 004c 2DD9     		bls	.L12
-ARM GAS  /tmp/cc5iYrVQ.s 			page 9
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 9
 
 
  374:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       (phost->device.speed == (uint8_t)USBH_SPEED_FULL))
@@ -538,7 +538,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  104              		.loc 1 408 34 view .LVU34
  105 0064 A3F82E23 		strh	r2, [r3, #814]	@ movhi
  409:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     dev_desc->idProduct          = LE16(buf + 10U);
-ARM GAS  /tmp/cc5iYrVQ.s 			page 10
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 10
 
 
  106              		.loc 1 409 5 is_stmt 1 view .LVU35
@@ -598,7 +598,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  387:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         break;
  153              		.loc 1 387 34 is_stmt 0 view .LVU51
  154 00c6 0821     		movs	r1, #8
-ARM GAS  /tmp/cc5iYrVQ.s 			page 11
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 11
 
 
  155 00c8 83F82D13 		strb	r1, [r3, #813]
@@ -658,7 +658,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  193              		.loc 1 418 1 view .LVU64
  194 00f0 7047     		bx	lr
  195              		.cfi_endproc
-ARM GAS  /tmp/cc5iYrVQ.s 			page 12
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 12
 
 
  196              	.LFE146:
@@ -718,7 +718,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  463:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if (length > USB_CONFIGURATION_DESC_SIZE)
  464:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   {
  465:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     ptr = USB_LEN_CFG_DESC;
-ARM GAS  /tmp/cc5iYrVQ.s 			page 13
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 13
 
 
  466:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     pif = (USBH_InterfaceDescTypeDef *)NULL;
@@ -778,7 +778,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  520:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         }
  521:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  522:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         if_ix++;
-ARM GAS  /tmp/cc5iYrVQ.s 			page 14
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 14
 
 
  523:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       }
@@ -838,7 +838,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  551:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if_descriptor->bInterfaceClass    = *(uint8_t *)(buf + 5U);
  234              		.loc 1 551 3 is_stmt 1 view .LVU77
  235              		.loc 1 551 37 is_stmt 0 view .LVU78
-ARM GAS  /tmp/cc5iYrVQ.s 			page 15
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 15
 
 
  236 0014 4B79     		ldrb	r3, [r1, #5]	@ zero_extendqisi2
@@ -898,7 +898,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  568:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   USBH_StatusTypeDef status = USBH_OK;
  276              		.loc 1 568 3 is_stmt 1 view .LVU88
  277              	.LVL11:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 16
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 16
 
 
  569:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
@@ -958,7 +958,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  319              	.L17:
  320              	.LVL14:
  580:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       (ep_descriptor->wMaxPacketSize > USBH_MAX_DATA_BUFFER))
-ARM GAS  /tmp/cc5iYrVQ.s 			page 17
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 17
 
 
  581:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   {
@@ -1018,7 +1018,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  591:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       }
  354              		.loc 1 591 16 view .LVU123
  355 0054 0320     		movs	r0, #3
-ARM GAS  /tmp/cc5iYrVQ.s 			page 18
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 18
 
 
  356              	.LVL18:
@@ -1078,7 +1078,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  614:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   }
  615:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   else if (phost->device.speed == (uint8_t)USBH_SPEED_FULL)
  389              		.loc 1 615 8 is_stmt 1 view .LVU135
-ARM GAS  /tmp/cc5iYrVQ.s 			page 19
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 19
 
 
  390              		.loc 1 615 11 is_stmt 0 view .LVU136
@@ -1138,7 +1138,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  663:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       }
  664:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     }
  665:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     else
-ARM GAS  /tmp/cc5iYrVQ.s 			page 20
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 20
 
 
  666:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     {
@@ -1198,7 +1198,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  429              		.loc 1 636 13 is_stmt 0 view .LVU152
  430 0092 032A     		cmp	r2, #3
  431 0094 09D0     		beq	.L49
-ARM GAS  /tmp/cc5iYrVQ.s 			page 21
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 21
 
 
  645:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     }
@@ -1258,7 +1258,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  471 00b6 1CF0030C 		ands	ip, ip, #3
  472 00ba 03D1     		bne	.L27
  652:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       {
-ARM GAS  /tmp/cc5iYrVQ.s 			page 22
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 22
 
 
  473              		.loc 1 652 7 is_stmt 1 view .LVU168
@@ -1318,7 +1318,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  513              	.LVL40:
  514              	.L37:
  640:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       }
-ARM GAS  /tmp/cc5iYrVQ.s 			page 23
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 23
 
 
  515              		.loc 1 640 16 view .LVU183
@@ -1378,7 +1378,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  698:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  699:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if (psrc[1] == USB_DESC_TYPE_STRING)
  547              		.loc 1 699 3 view .LVU190
-ARM GAS  /tmp/cc5iYrVQ.s 			page 24
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 24
 
 
  548              		.loc 1 699 11 is_stmt 0 view .LVU191
@@ -1438,7 +1438,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  709:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     {
  576              		.loc 1 709 5 view .LVU202
  577 0016 07E0     		b	.L53
-ARM GAS  /tmp/cc5iYrVQ.s 			page 25
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 25
 
 
  578              	.LVL49:
@@ -1498,7 +1498,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  719:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  720:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** /**
  721:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   * @brief  USBH_GetNextDesc
-ARM GAS  /tmp/cc5iYrVQ.s 			page 26
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 26
 
 
  722:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   *         This function return the next descriptor header
@@ -1558,7 +1558,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  776:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         phost->Control.state = CTRL_IDLE;
  777:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       }
  778:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       else if (status == USBH_FAIL)
-ARM GAS  /tmp/cc5iYrVQ.s 			page 27
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 27
 
 
  779:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       {
@@ -1618,7 +1618,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  641              		.loc 1 812 25 is_stmt 0 view .LVU222
  642 0006 057E     		ldrb	r5, [r0, #24]	@ zero_extendqisi2
  643              		.loc 1 812 3 view .LVU223
-ARM GAS  /tmp/cc5iYrVQ.s 			page 28
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 28
 
 
  644 0008 6B1E     		subs	r3, r5, #1
@@ -1678,7 +1678,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  836:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****             phost->Control.state = CTRL_DATA_IN;
  837:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           }
  838:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           else
-ARM GAS  /tmp/cc5iYrVQ.s 			page 29
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 29
 
 
  839:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           {
@@ -1738,7 +1738,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  893:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       URB_Status = USBH_LL_GetURBState(phost, phost->Control.pipe_in);
  894:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  895:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       /* check is DATA packet transferred successfully */
-ARM GAS  /tmp/cc5iYrVQ.s 			page 30
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 30
 
 
  896:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       if (URB_Status == USBH_URB_DONE)
@@ -1798,7 +1798,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  950:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       phost->Control.state = CTRL_DATA_OUT_WAIT;
  951:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       break;
  952:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
-ARM GAS  /tmp/cc5iYrVQ.s 			page 31
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 31
 
 
  953:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     case CTRL_DATA_OUT_WAIT:
@@ -1858,7 +1858,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
 1007:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       phost->NakTimer = phost->Timer;
 1008:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** #endif  /* defined (USBH_IN_NAK_PROCESS) && (USBH_IN_NAK_PROCESS == 1U) */
 1009:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
-ARM GAS  /tmp/cc5iYrVQ.s 			page 32
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 32
 
 
 1010:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       phost->Control.timer = (uint16_t)phost->Timer;
@@ -1918,7 +1918,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
 1064:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       }
 1065:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       break;
 1066:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
-ARM GAS  /tmp/cc5iYrVQ.s 			page 33
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 33
 
 
 1067:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     case CTRL_STATUS_OUT:
@@ -1978,7 +1978,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
 1121:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       else
 1122:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       {
 1123:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         phost->pUser(phost, HOST_USER_UNRECOVERED_ERROR);
-ARM GAS  /tmp/cc5iYrVQ.s 			page 34
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 34
 
 
 1124:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         phost->Control.errorcount = 0U;
@@ -2038,7 +2038,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  866:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         {
  704              		.loc 1 866 44 discriminator 1 view .LVU238
  705 0044 0228     		cmp	r0, #2
-ARM GAS  /tmp/cc5iYrVQ.s 			page 35
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 35
 
 
  706 0046 16D0     		beq	.L74
@@ -2098,7 +2098,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  744 0064 13F0800F 		tst	r3, #128
  745 0068 02D1     		bne	.L94
  856:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           }
-ARM GAS  /tmp/cc5iYrVQ.s 			page 36
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 36
 
 
  746              		.loc 1 856 13 is_stmt 1 view .LVU255
@@ -2158,7 +2158,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  888:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       break;
  786              		.loc 1 888 28 is_stmt 0 view .LVU270
  787 008e 0423     		movs	r3, #4
-ARM GAS  /tmp/cc5iYrVQ.s 			page 37
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 37
 
 
  788 0090 2376     		strb	r3, [r4, #24]
@@ -2218,7 +2218,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  826              		.loc 1 935 11 is_stmt 1 view .LVU286
  935:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  827              		.loc 1 935 32 is_stmt 0 view .LVU287
-ARM GAS  /tmp/cc5iYrVQ.s 			page 38
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 38
 
 
  828 00b6 0B23     		movs	r3, #11
@@ -2278,7 +2278,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  868 00e2 07D0     		beq	.L97
  968:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       {
  869              		.loc 1 968 12 is_stmt 1 view .LVU302
-ARM GAS  /tmp/cc5iYrVQ.s 			page 39
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 39
 
 
  968:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       {
@@ -2338,7 +2338,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  909              	.L100:
  992:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           status = USBH_FAIL;
  910              		.loc 1 992 11 is_stmt 1 view .LVU318
-ARM GAS  /tmp/cc5iYrVQ.s 			page 40
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 40
 
 
  992:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           status = USBH_FAIL;
@@ -2398,7 +2398,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  949              		.loc 1 1019 7 is_stmt 1 view .LVU334
 1019:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       {
  950              		.loc 1 1019 10 is_stmt 0 view .LVU335
-ARM GAS  /tmp/cc5iYrVQ.s 			page 41
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 41
 
 
  951 0130 0128     		cmp	r0, #1
@@ -2458,7 +2458,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  991 0158 1146     		mov	r1, r2
  992 015a FFF7FEFF 		bl	USBH_CtlSendData
  993              	.LVL90:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 42
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 42
 
 
 1070:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       phost->Control.state = CTRL_STATUS_OUT_WAIT;
@@ -2518,7 +2518,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
 1079:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  1031              		.loc 1 1079 30 is_stmt 0 view .LVU367
  1032 0180 0D23     		movs	r3, #13
-ARM GAS  /tmp/cc5iYrVQ.s 			page 43
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 43
 
 
  1033 0182 2376     		strb	r3, [r4, #24]
@@ -2578,7 +2578,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1072 01a8 8570     		strb	r5, [r0, #2]
  1073 01aa 40E7     		b	.L57
  1074              	.L83:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 44
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 44
 
 
 1123:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****         phost->Control.errorcount = 0U;
@@ -2638,7 +2638,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1112 01ce 0125     		movs	r5, #1
  1113 01d0 2DE7     		b	.L57
  1114              	.LVL101:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 45
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 45
 
 
  1115              	.L86:
@@ -2698,7 +2698,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1159 000c 7047     		bx	lr
  1160              		.cfi_endproc
  1161              	.LFE151:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 46
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 46
 
 
  1163              		.section	.text.USBH_ParseCfgDesc,"ax",%progbits
@@ -2758,7 +2758,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  445:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  1206              		.loc 1 445 3 is_stmt 1 view .LVU424
  1207              	.LVL107:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 47
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 47
 
 
  448:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   {
@@ -2818,7 +2818,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  458:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   cfg_desc->iConfiguration      = *(uint8_t *)(buf + 6U);
  1245              		.loc 1 458 33 is_stmt 0 view .LVU442
  1246 0042 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
-ARM GAS  /tmp/cc5iYrVQ.s 			page 48
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 48
 
 
  1247 0044 85F83D33 		strb	r3, [r5, #829]
@@ -2878,7 +2878,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  468:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     {
  1284              		.loc 1 468 46 discriminator 1 view .LVU460
  1285 0076 9A42     		cmp	r2, r3
-ARM GAS  /tmp/cc5iYrVQ.s 			page 49
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 49
 
 
  1286 0078 71D9     		bls	.L119
@@ -2938,7 +2938,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1325 00a6 2146     		mov	r1, r4
  1326 00a8 0230     		adds	r0, r0, #2
  1327              	.LVL115:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 50
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 50
 
 
  480:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
@@ -2998,7 +2998,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1366              		.loc 1 510 22 view .LVU491
  1367 00d2 2846     		mov	r0, r5
  1368              	.LVL123:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 51
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 51
 
 
  510:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
@@ -3058,7 +3058,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  489:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           {
  1409              		.loc 1 489 11 is_stmt 1 view .LVU506
  489:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****           {
-ARM GAS  /tmp/cc5iYrVQ.s 			page 52
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 52
 
 
  1410              		.loc 1 489 20 is_stmt 0 view .LVU507
@@ -3118,7 +3118,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1449 0136 93F84933 		ldrb	r3, [r3, #841]	@ zero_extendqisi2
  496:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****               {
  1450              		.loc 1 496 18 view .LVU523
-ARM GAS  /tmp/cc5iYrVQ.s 			page 53
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 53
 
 
  1451 013a 002B     		cmp	r3, #0
@@ -3178,7 +3178,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1491 0164 28BF     		it	cs
  1492 0166 0223     		movcs	r3, #2
  527:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     {
-ARM GAS  /tmp/cc5iYrVQ.s 			page 54
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 54
 
 
  1493              		.loc 1 527 8 view .LVU538
@@ -3238,7 +3238,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1542              	.LFB152:
  751:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   USBH_StatusTypeDef status;
  1543              		.loc 1 751 1 is_stmt 1 view -0
-ARM GAS  /tmp/cc5iYrVQ.s 			page 55
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 55
 
 
  1544              		.cfi_startproc
@@ -3298,7 +3298,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  762:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       status = USBH_BUSY;
  1584              		.loc 1 762 7 is_stmt 1 view .LVU561
  762:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****       status = USBH_BUSY;
-ARM GAS  /tmp/cc5iYrVQ.s 			page 56
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 56
 
 
  1585              		.loc 1 762 27 is_stmt 0 view .LVU562
@@ -3358,7 +3358,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1625              		.section	.text.USBH_GetDescriptor,"ax",%progbits
  1626              		.align	1
  1627              		.global	USBH_GetDescriptor
-ARM GAS  /tmp/cc5iYrVQ.s 			page 57
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 57
 
 
  1628              		.syntax unified
@@ -3418,7 +3418,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1672 001c 80F810E0 		strb	lr, [r0, #16]
  205:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     phost->Control.setup.b.wValue.w = value_idx;
  1673              		.loc 1 205 5 is_stmt 1 view .LVU589
-ARM GAS  /tmp/cc5iYrVQ.s 			page 58
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 58
 
 
  205:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     phost->Control.setup.b.wValue.w = value_idx;
@@ -3478,7 +3478,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
   98:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
  1718              		.loc 1 98 3 view .LVU602
  100:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   {
-ARM GAS  /tmp/cc5iYrVQ.s 			page 59
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 59
 
 
  1719              		.loc 1 100 3 view .LVU603
@@ -3538,7 +3538,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  113:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   }
  1764              		.loc 1 113 5 is_stmt 1 view .LVU613
  113:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   }
-ARM GAS  /tmp/cc5iYrVQ.s 			page 60
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 60
 
 
  1765              		.loc 1 113 14 is_stmt 0 view .LVU614
@@ -3598,7 +3598,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  130:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   USBH_StatusTypeDef status;
  1812              		.loc 1 130 1 view .LVU624
  1813 0006 70B5     		push	{r4, r5, r6, lr}
-ARM GAS  /tmp/cc5iYrVQ.s 			page 61
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 61
 
 
  1814              	.LCFI16:
@@ -3658,7 +3658,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1859              		.loc 1 146 14 view .LVU633
  1860 002c FFF7FEFF 		bl	USBH_ParseCfgDesc
  1861              	.LVL177:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 62
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 62
 
 
  146:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   }
@@ -3718,7 +3718,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1910 0004 B3F5007F 		cmp	r3, #512
  1911 0008 16D8     		bhi	.L158
  1912 000a 1546     		mov	r5, r2
-ARM GAS  /tmp/cc5iYrVQ.s 			page 63
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 63
 
 
  1913 000c 1C46     		mov	r4, r3
@@ -3778,7 +3778,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  1955              		.loc 1 181 5 is_stmt 0 view .LVU653
  1956 0032 FFF7FEFF 		bl	USBH_ParseStringDesc
  1957              	.LVL188:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 64
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 64
 
 
  1958 0036 F6E7     		b	.L157
@@ -3838,7 +3838,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  2004              		.loc 1 245 10 view .LVU663
  2005 000c FFF7FEFF 		bl	USBH_CtlReq
  2006              	.LVL192:
-ARM GAS  /tmp/cc5iYrVQ.s 			page 65
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 65
 
 
  246:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** 
@@ -3898,7 +3898,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  2050              		.cfi_def_cfa_offset 8
  2051              		.cfi_offset 3, -8
  2052              		.cfi_offset 14, -4
-ARM GAS  /tmp/cc5iYrVQ.s 			page 66
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 66
 
 
  258:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   {
@@ -3958,7 +3958,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  2090              		.cfi_endproc
  2091              	.LFE142:
  2093              		.section	.text.USBH_SetInterface,"ax",%progbits
-ARM GAS  /tmp/cc5iYrVQ.s 			page 67
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 67
 
 
  2094              		.align	1
@@ -4018,7 +4018,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  2137 0012 0374     		strb	r3, [r0, #16]
  287:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     phost->Control.setup.b.wValue.w = altSetting;
  2138              		.loc 1 287 5 is_stmt 1 view .LVU706
-ARM GAS  /tmp/cc5iYrVQ.s 			page 68
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 68
 
 
  287:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     phost->Control.setup.b.wValue.w = altSetting;
@@ -4078,7 +4078,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  2183              	.L175:
  317:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** }
  2184              		.loc 1 317 3 is_stmt 1 view .LVU719
-ARM GAS  /tmp/cc5iYrVQ.s 			page 69
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 69
 
 
  317:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c **** }
@@ -4138,7 +4138,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  330:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****   if (phost->RequestState == CMD_SEND)
  2228              		.loc 1 330 1 is_stmt 1 view -0
  2229              		.cfi_startproc
-ARM GAS  /tmp/cc5iYrVQ.s 			page 70
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 70
 
 
  2230              		@ args = 0, pretend = 0, frame = 0
@@ -4198,7 +4198,7 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  2269              		.loc 1 338 5 is_stmt 1 view .LVU748
  338:Middlewares/ST/STM32_USB_Host_Library/Core/Src/usbh_ctlreq.c ****     phost->Control.setup.b.wLength.w = 0U;
  2270              		.loc 1 338 37 is_stmt 0 view .LVU749
-ARM GAS  /tmp/cc5iYrVQ.s 			page 71
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 71
 
 
  2271 001e 8182     		strh	r1, [r0, #20]	@ movhi
@@ -4218,48 +4218,48 @@ ARM GAS  /tmp/cc5iYrVQ.s 			page 1
  2284              		.file 5 "Middlewares/ST/STM32_USB_Host_Library/Core/Inc/usbh_ioreq.h"
  2285              		.file 6 "Middlewares/ST/STM32_USB_Host_Library/Core/Inc/usbh_core.h"
  2286              		.file 7 "Middlewares/ST/STM32_USB_Host_Library/Core/Inc/usbh_pipes.h"
-ARM GAS  /tmp/cc5iYrVQ.s 			page 72
+ARM GAS  /tmp/cc3Iv7pJ.s 			page 72
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 usbh_ctlreq.c
-     /tmp/cc5iYrVQ.s:18     .text.USBH_ParseDevDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:25     .text.USBH_ParseDevDesc:0000000000000000 USBH_ParseDevDesc
-     /tmp/cc5iYrVQ.s:199    .text.USBH_ParseInterfaceDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:205    .text.USBH_ParseInterfaceDesc:0000000000000000 USBH_ParseInterfaceDesc
-     /tmp/cc5iYrVQ.s:256    .text.USBH_ParseEPDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:262    .text.USBH_ParseEPDesc:0000000000000000 USBH_ParseEPDesc
-     /tmp/cc5iYrVQ.s:531    .text.USBH_ParseStringDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:537    .text.USBH_ParseStringDesc:0000000000000000 USBH_ParseStringDesc
-     /tmp/cc5iYrVQ.s:612    .text.USBH_HandleControl:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:618    .text.USBH_HandleControl:0000000000000000 USBH_HandleControl
-     /tmp/cc5iYrVQ.s:649    .text.USBH_HandleControl:0000000000000014 $d
-     /tmp/cc5iYrVQ.s:1127   .text.USBH_GetNextDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1134   .text.USBH_GetNextDesc:0000000000000000 USBH_GetNextDesc
-     /tmp/cc5iYrVQ.s:1164   .text.USBH_ParseCfgDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1170   .text.USBH_ParseCfgDesc:0000000000000000 USBH_ParseCfgDesc
-     /tmp/cc5iYrVQ.s:1533   .text.USBH_CtlReq:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1540   .text.USBH_CtlReq:0000000000000000 USBH_CtlReq
-     /tmp/cc5iYrVQ.s:1626   .text.USBH_GetDescriptor:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1633   .text.USBH_GetDescriptor:0000000000000000 USBH_GetDescriptor
-     /tmp/cc5iYrVQ.s:1704   .text.USBH_Get_DevDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1711   .text.USBH_Get_DevDesc:0000000000000000 USBH_Get_DevDesc
-     /tmp/cc5iYrVQ.s:1792   .text.USBH_Get_CfgDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1799   .text.USBH_Get_CfgDesc:0000000000000000 USBH_Get_CfgDesc
-     /tmp/cc5iYrVQ.s:1881   .text.USBH_Get_StringDesc:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1888   .text.USBH_Get_StringDesc:0000000000000000 USBH_Get_StringDesc
-     /tmp/cc5iYrVQ.s:1972   .text.USBH_SetAddress:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:1979   .text.USBH_SetAddress:0000000000000000 USBH_SetAddress
-     /tmp/cc5iYrVQ.s:2033   .text.USBH_SetCfg:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:2040   .text.USBH_SetCfg:0000000000000000 USBH_SetCfg
-     /tmp/cc5iYrVQ.s:2094   .text.USBH_SetInterface:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:2101   .text.USBH_SetInterface:0000000000000000 USBH_SetInterface
-     /tmp/cc5iYrVQ.s:2157   .text.USBH_SetFeature:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:2164   .text.USBH_SetFeature:0000000000000000 USBH_SetFeature
-     /tmp/cc5iYrVQ.s:2218   .text.USBH_ClrFeature:0000000000000000 $t
-     /tmp/cc5iYrVQ.s:2225   .text.USBH_ClrFeature:0000000000000000 USBH_ClrFeature
-     /tmp/cc5iYrVQ.s:660    .text.USBH_HandleControl:000000000000001f $d
-     /tmp/cc5iYrVQ.s:660    .text.USBH_HandleControl:0000000000000020 $t
+     /tmp/cc3Iv7pJ.s:18     .text.USBH_ParseDevDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:25     .text.USBH_ParseDevDesc:0000000000000000 USBH_ParseDevDesc
+     /tmp/cc3Iv7pJ.s:199    .text.USBH_ParseInterfaceDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:205    .text.USBH_ParseInterfaceDesc:0000000000000000 USBH_ParseInterfaceDesc
+     /tmp/cc3Iv7pJ.s:256    .text.USBH_ParseEPDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:262    .text.USBH_ParseEPDesc:0000000000000000 USBH_ParseEPDesc
+     /tmp/cc3Iv7pJ.s:531    .text.USBH_ParseStringDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:537    .text.USBH_ParseStringDesc:0000000000000000 USBH_ParseStringDesc
+     /tmp/cc3Iv7pJ.s:612    .text.USBH_HandleControl:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:618    .text.USBH_HandleControl:0000000000000000 USBH_HandleControl
+     /tmp/cc3Iv7pJ.s:649    .text.USBH_HandleControl:0000000000000014 $d
+     /tmp/cc3Iv7pJ.s:1127   .text.USBH_GetNextDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1134   .text.USBH_GetNextDesc:0000000000000000 USBH_GetNextDesc
+     /tmp/cc3Iv7pJ.s:1164   .text.USBH_ParseCfgDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1170   .text.USBH_ParseCfgDesc:0000000000000000 USBH_ParseCfgDesc
+     /tmp/cc3Iv7pJ.s:1533   .text.USBH_CtlReq:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1540   .text.USBH_CtlReq:0000000000000000 USBH_CtlReq
+     /tmp/cc3Iv7pJ.s:1626   .text.USBH_GetDescriptor:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1633   .text.USBH_GetDescriptor:0000000000000000 USBH_GetDescriptor
+     /tmp/cc3Iv7pJ.s:1704   .text.USBH_Get_DevDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1711   .text.USBH_Get_DevDesc:0000000000000000 USBH_Get_DevDesc
+     /tmp/cc3Iv7pJ.s:1792   .text.USBH_Get_CfgDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1799   .text.USBH_Get_CfgDesc:0000000000000000 USBH_Get_CfgDesc
+     /tmp/cc3Iv7pJ.s:1881   .text.USBH_Get_StringDesc:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1888   .text.USBH_Get_StringDesc:0000000000000000 USBH_Get_StringDesc
+     /tmp/cc3Iv7pJ.s:1972   .text.USBH_SetAddress:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:1979   .text.USBH_SetAddress:0000000000000000 USBH_SetAddress
+     /tmp/cc3Iv7pJ.s:2033   .text.USBH_SetCfg:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:2040   .text.USBH_SetCfg:0000000000000000 USBH_SetCfg
+     /tmp/cc3Iv7pJ.s:2094   .text.USBH_SetInterface:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:2101   .text.USBH_SetInterface:0000000000000000 USBH_SetInterface
+     /tmp/cc3Iv7pJ.s:2157   .text.USBH_SetFeature:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:2164   .text.USBH_SetFeature:0000000000000000 USBH_SetFeature
+     /tmp/cc3Iv7pJ.s:2218   .text.USBH_ClrFeature:0000000000000000 $t
+     /tmp/cc3Iv7pJ.s:2225   .text.USBH_ClrFeature:0000000000000000 USBH_ClrFeature
+     /tmp/cc3Iv7pJ.s:660    .text.USBH_HandleControl:000000000000001f $d
+     /tmp/cc3Iv7pJ.s:660    .text.USBH_HandleControl:0000000000000020 $t
 
 UNDEFINED SYMBOLS
 USBH_CtlSendSetup

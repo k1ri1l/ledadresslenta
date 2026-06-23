@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccROToq2.s 			page 1
+ARM GAS  /tmp/ccWCZXdv.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -51,55 +51,54 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
   20:USB_HOST/Target/usbh_conf.c **** 
   21:USB_HOST/Target/usbh_conf.c **** /* Includes ------------------------------------------------------------------*/
   22:USB_HOST/Target/usbh_conf.c **** #include "usbh_core.h"
-  23:USB_HOST/Target/usbh_conf.c **** #include "usbh_platform.h"
-  24:USB_HOST/Target/usbh_conf.c **** 
-  25:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN Includes */
-  26:USB_HOST/Target/usbh_conf.c **** 
-  27:USB_HOST/Target/usbh_conf.c **** /* USER CODE END Includes */
-  28:USB_HOST/Target/usbh_conf.c **** 
-  29:USB_HOST/Target/usbh_conf.c **** /* Private typedef -----------------------------------------------------------*/
-ARM GAS  /tmp/ccROToq2.s 			page 2
+  23:USB_HOST/Target/usbh_conf.c **** 
+  24:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN Includes */
+  25:USB_HOST/Target/usbh_conf.c **** 
+  26:USB_HOST/Target/usbh_conf.c **** /* USER CODE END Includes */
+  27:USB_HOST/Target/usbh_conf.c **** 
+  28:USB_HOST/Target/usbh_conf.c **** /* Private typedef -----------------------------------------------------------*/
+  29:USB_HOST/Target/usbh_conf.c **** /* Private define ------------------------------------------------------------*/
+ARM GAS  /tmp/ccWCZXdv.s 			page 2
 
 
-  30:USB_HOST/Target/usbh_conf.c **** /* Private define ------------------------------------------------------------*/
-  31:USB_HOST/Target/usbh_conf.c **** /* Private macro -------------------------------------------------------------*/
-  32:USB_HOST/Target/usbh_conf.c **** 
-  33:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN PV */
-  34:USB_HOST/Target/usbh_conf.c **** /* Private variables ---------------------------------------------------------*/
-  35:USB_HOST/Target/usbh_conf.c **** 
-  36:USB_HOST/Target/usbh_conf.c **** /* USER CODE END PV */
-  37:USB_HOST/Target/usbh_conf.c **** 
-  38:USB_HOST/Target/usbh_conf.c **** HCD_HandleTypeDef hhcd_USB_OTG_FS;
-  39:USB_HOST/Target/usbh_conf.c **** void Error_Handler(void);
-  40:USB_HOST/Target/usbh_conf.c **** 
-  41:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN 0 */
-  42:USB_HOST/Target/usbh_conf.c **** 
-  43:USB_HOST/Target/usbh_conf.c **** /* USER CODE END 0 */
-  44:USB_HOST/Target/usbh_conf.c **** 
-  45:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN PFP */
-  46:USB_HOST/Target/usbh_conf.c **** /* Private function prototypes -----------------------------------------------*/
-  47:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_Get_USB_Status(HAL_StatusTypeDef hal_status);
-  48:USB_HOST/Target/usbh_conf.c **** 
-  49:USB_HOST/Target/usbh_conf.c **** /* USER CODE END PFP */
-  50:USB_HOST/Target/usbh_conf.c **** 
-  51:USB_HOST/Target/usbh_conf.c **** /* Private functions ---------------------------------------------------------*/
-  52:USB_HOST/Target/usbh_conf.c **** 
-  53:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN 1 */
-  54:USB_HOST/Target/usbh_conf.c **** 
-  55:USB_HOST/Target/usbh_conf.c **** /* USER CODE END 1 */
-  56:USB_HOST/Target/usbh_conf.c **** 
-  57:USB_HOST/Target/usbh_conf.c **** /*******************************************************************************
-  58:USB_HOST/Target/usbh_conf.c ****                        LL Driver Callbacks (HCD -> USB Host Library)
-  59:USB_HOST/Target/usbh_conf.c **** *******************************************************************************/
-  60:USB_HOST/Target/usbh_conf.c **** /* MSP Init */
-  61:USB_HOST/Target/usbh_conf.c **** 
-  62:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_MspInit(HCD_HandleTypeDef* hcdHandle)
-  63:USB_HOST/Target/usbh_conf.c **** {
-  30              		.loc 1 63 1 view -0
+  30:USB_HOST/Target/usbh_conf.c **** /* Private macro -------------------------------------------------------------*/
+  31:USB_HOST/Target/usbh_conf.c **** 
+  32:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN PV */
+  33:USB_HOST/Target/usbh_conf.c **** /* Private variables ---------------------------------------------------------*/
+  34:USB_HOST/Target/usbh_conf.c **** 
+  35:USB_HOST/Target/usbh_conf.c **** /* USER CODE END PV */
+  36:USB_HOST/Target/usbh_conf.c **** 
+  37:USB_HOST/Target/usbh_conf.c **** HCD_HandleTypeDef hhcd_USB_OTG_FS;
+  38:USB_HOST/Target/usbh_conf.c **** void Error_Handler(void);
+  39:USB_HOST/Target/usbh_conf.c **** 
+  40:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN 0 */
+  41:USB_HOST/Target/usbh_conf.c **** 
+  42:USB_HOST/Target/usbh_conf.c **** /* USER CODE END 0 */
+  43:USB_HOST/Target/usbh_conf.c **** 
+  44:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN PFP */
+  45:USB_HOST/Target/usbh_conf.c **** /* Private function prototypes -----------------------------------------------*/
+  46:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_Get_USB_Status(HAL_StatusTypeDef hal_status);
+  47:USB_HOST/Target/usbh_conf.c **** 
+  48:USB_HOST/Target/usbh_conf.c **** /* USER CODE END PFP */
+  49:USB_HOST/Target/usbh_conf.c **** 
+  50:USB_HOST/Target/usbh_conf.c **** /* Private functions ---------------------------------------------------------*/
+  51:USB_HOST/Target/usbh_conf.c **** 
+  52:USB_HOST/Target/usbh_conf.c **** /* USER CODE BEGIN 1 */
+  53:USB_HOST/Target/usbh_conf.c **** 
+  54:USB_HOST/Target/usbh_conf.c **** /* USER CODE END 1 */
+  55:USB_HOST/Target/usbh_conf.c **** 
+  56:USB_HOST/Target/usbh_conf.c **** /*******************************************************************************
+  57:USB_HOST/Target/usbh_conf.c ****                        LL Driver Callbacks (HCD -> USB Host Library)
+  58:USB_HOST/Target/usbh_conf.c **** *******************************************************************************/
+  59:USB_HOST/Target/usbh_conf.c **** /* MSP Init */
+  60:USB_HOST/Target/usbh_conf.c **** 
+  61:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_MspInit(HCD_HandleTypeDef* hcdHandle)
+  62:USB_HOST/Target/usbh_conf.c **** {
+  30              		.loc 1 62 1 view -0
   31              		.cfi_startproc
   32              		@ args = 0, pretend = 0, frame = 32
   33              		@ frame_needed = 0, uses_anonymous_args = 0
-  34              		.loc 1 63 1 is_stmt 0 view .LVU1
+  34              		.loc 1 62 1 is_stmt 0 view .LVU1
   35 0000 70B5     		push	{r4, r5, r6, lr}
   36              	.LCFI0:
   37              		.cfi_def_cfa_offset 16
@@ -110,63 +109,63 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
   42 0002 88B0     		sub	sp, sp, #32
   43              	.LCFI1:
   44              		.cfi_def_cfa_offset 48
-  64:USB_HOST/Target/usbh_conf.c ****   GPIO_InitTypeDef GPIO_InitStruct = {0};
-  45              		.loc 1 64 3 is_stmt 1 view .LVU2
-  46              		.loc 1 64 20 is_stmt 0 view .LVU3
+  63:USB_HOST/Target/usbh_conf.c ****   GPIO_InitTypeDef GPIO_InitStruct = {0};
+  45              		.loc 1 63 3 is_stmt 1 view .LVU2
+  46              		.loc 1 63 20 is_stmt 0 view .LVU3
   47 0004 0023     		movs	r3, #0
   48 0006 0393     		str	r3, [sp, #12]
   49 0008 0493     		str	r3, [sp, #16]
   50 000a 0593     		str	r3, [sp, #20]
   51 000c 0693     		str	r3, [sp, #24]
-ARM GAS  /tmp/ccROToq2.s 			page 3
-
-
   52 000e 0793     		str	r3, [sp, #28]
-  65:USB_HOST/Target/usbh_conf.c ****   if(hcdHandle->Instance==USB_OTG_FS)
-  53              		.loc 1 65 3 is_stmt 1 view .LVU4
-  54              		.loc 1 65 15 is_stmt 0 view .LVU5
+ARM GAS  /tmp/ccWCZXdv.s 			page 3
+
+
+  64:USB_HOST/Target/usbh_conf.c ****   if(hcdHandle->Instance==USB_OTG_FS)
+  53              		.loc 1 64 3 is_stmt 1 view .LVU4
+  54              		.loc 1 64 15 is_stmt 0 view .LVU5
   55 0010 0368     		ldr	r3, [r0]
-  56              		.loc 1 65 5 view .LVU6
+  56              		.loc 1 64 5 view .LVU6
   57 0012 B3F1A04F 		cmp	r3, #1342177280
   58 0016 01D0     		beq	.L4
   59              	.LVL1:
   60              	.L1:
-  66:USB_HOST/Target/usbh_conf.c ****   {
-  67:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspInit 0 */
-  68:USB_HOST/Target/usbh_conf.c **** 
-  69:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspInit 0 */
-  70:USB_HOST/Target/usbh_conf.c **** 
-  71:USB_HOST/Target/usbh_conf.c ****     __HAL_RCC_GPIOA_CLK_ENABLE();
-  72:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
-  73:USB_HOST/Target/usbh_conf.c ****     PA9     ------> USB_OTG_FS_VBUS
-  74:USB_HOST/Target/usbh_conf.c ****     PA10     ------> USB_OTG_FS_ID
-  75:USB_HOST/Target/usbh_conf.c ****     PA11     ------> USB_OTG_FS_DM
-  76:USB_HOST/Target/usbh_conf.c ****     PA12     ------> USB_OTG_FS_DP
-  77:USB_HOST/Target/usbh_conf.c ****     */
-  78:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pin = VBUS_FS_Pin;
-  79:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
-  80:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
-  81:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(VBUS_FS_GPIO_Port, &GPIO_InitStruct);
-  82:USB_HOST/Target/usbh_conf.c **** 
-  83:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pin = OTG_FS_ID_Pin|OTG_FS_DM_Pin|OTG_FS_DP_Pin;
-  84:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
-  85:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
-  86:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
-  87:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Alternate = GPIO_AF10_OTG_FS;
-  88:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
-  89:USB_HOST/Target/usbh_conf.c **** 
-  90:USB_HOST/Target/usbh_conf.c ****     /* Peripheral clock enable */
-  91:USB_HOST/Target/usbh_conf.c ****     __HAL_RCC_USB_OTG_FS_CLK_ENABLE();
-  92:USB_HOST/Target/usbh_conf.c **** 
-  93:USB_HOST/Target/usbh_conf.c ****     /* Peripheral interrupt init */
-  94:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_SetPriority(OTG_FS_IRQn, 0, 0);
-  95:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_EnableIRQ(OTG_FS_IRQn);
-  96:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspInit 1 */
-  97:USB_HOST/Target/usbh_conf.c **** 
-  98:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspInit 1 */
-  99:USB_HOST/Target/usbh_conf.c ****   }
- 100:USB_HOST/Target/usbh_conf.c **** }
-  61              		.loc 1 100 1 view .LVU7
+  65:USB_HOST/Target/usbh_conf.c ****   {
+  66:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspInit 0 */
+  67:USB_HOST/Target/usbh_conf.c **** 
+  68:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspInit 0 */
+  69:USB_HOST/Target/usbh_conf.c **** 
+  70:USB_HOST/Target/usbh_conf.c ****     __HAL_RCC_GPIOA_CLK_ENABLE();
+  71:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+  72:USB_HOST/Target/usbh_conf.c ****     PA9     ------> USB_OTG_FS_VBUS
+  73:USB_HOST/Target/usbh_conf.c ****     PA10     ------> USB_OTG_FS_ID
+  74:USB_HOST/Target/usbh_conf.c ****     PA11     ------> USB_OTG_FS_DM
+  75:USB_HOST/Target/usbh_conf.c ****     PA12     ------> USB_OTG_FS_DP
+  76:USB_HOST/Target/usbh_conf.c ****     */
+  77:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pin = VBUS_FS_Pin;
+  78:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+  79:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+  80:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(VBUS_FS_GPIO_Port, &GPIO_InitStruct);
+  81:USB_HOST/Target/usbh_conf.c **** 
+  82:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pin = OTG_FS_ID_Pin|OTG_FS_DM_Pin|OTG_FS_DP_Pin;
+  83:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
+  84:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+  85:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  86:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Alternate = GPIO_AF10_OTG_FS;
+  87:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+  88:USB_HOST/Target/usbh_conf.c **** 
+  89:USB_HOST/Target/usbh_conf.c ****     /* Peripheral clock enable */
+  90:USB_HOST/Target/usbh_conf.c ****     __HAL_RCC_USB_OTG_FS_CLK_ENABLE();
+  91:USB_HOST/Target/usbh_conf.c **** 
+  92:USB_HOST/Target/usbh_conf.c ****     /* Peripheral interrupt init */
+  93:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_SetPriority(OTG_FS_IRQn, 0, 0);
+  94:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_EnableIRQ(OTG_FS_IRQn);
+  95:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspInit 1 */
+  96:USB_HOST/Target/usbh_conf.c **** 
+  97:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspInit 1 */
+  98:USB_HOST/Target/usbh_conf.c ****   }
+  99:USB_HOST/Target/usbh_conf.c **** }
+  61              		.loc 1 99 1 view .LVU7
   62 0018 08B0     		add	sp, sp, #32
   63              	.LCFI2:
   64              		.cfi_remember_state
@@ -177,137 +176,137 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
   69              	.L4:
   70              	.LCFI3:
   71              		.cfi_restore_state
-  71:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
-ARM GAS  /tmp/ccROToq2.s 			page 4
+  70:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+  72              		.loc 1 70 5 is_stmt 1 view .LVU8
+ARM GAS  /tmp/ccWCZXdv.s 			page 4
 
 
-  72              		.loc 1 71 5 is_stmt 1 view .LVU8
   73              	.LBB2:
-  71:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
-  74              		.loc 1 71 5 view .LVU9
+  70:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+  74              		.loc 1 70 5 view .LVU9
   75 001c 0025     		movs	r5, #0
   76 001e 0195     		str	r5, [sp, #4]
-  71:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
-  77              		.loc 1 71 5 view .LVU10
+  70:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+  77              		.loc 1 70 5 view .LVU10
   78 0020 1A4C     		ldr	r4, .L5
   79 0022 236B     		ldr	r3, [r4, #48]
   80 0024 43F00103 		orr	r3, r3, #1
   81 0028 2363     		str	r3, [r4, #48]
-  71:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
-  82              		.loc 1 71 5 view .LVU11
+  70:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+  82              		.loc 1 70 5 view .LVU11
   83 002a 236B     		ldr	r3, [r4, #48]
   84 002c 03F00103 		and	r3, r3, #1
   85 0030 0193     		str	r3, [sp, #4]
-  71:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
-  86              		.loc 1 71 5 view .LVU12
+  70:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+  86              		.loc 1 70 5 view .LVU12
   87 0032 019B     		ldr	r3, [sp, #4]
   88              	.LBE2:
-  71:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
-  89              		.loc 1 71 5 view .LVU13
-  78:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
-  90              		.loc 1 78 5 view .LVU14
-  78:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
-  91              		.loc 1 78 25 is_stmt 0 view .LVU15
+  70:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+  89              		.loc 1 70 5 view .LVU13
+  77:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+  90              		.loc 1 77 5 view .LVU14
+  77:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+  91              		.loc 1 77 25 is_stmt 0 view .LVU15
   92 0034 4FF40073 		mov	r3, #512
   93 0038 0393     		str	r3, [sp, #12]
-  79:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
-  94              		.loc 1 79 5 is_stmt 1 view .LVU16
-  80:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(VBUS_FS_GPIO_Port, &GPIO_InitStruct);
-  95              		.loc 1 80 5 view .LVU17
-  81:USB_HOST/Target/usbh_conf.c **** 
-  96              		.loc 1 81 5 view .LVU18
+  78:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+  94              		.loc 1 78 5 is_stmt 1 view .LVU16
+  79:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(VBUS_FS_GPIO_Port, &GPIO_InitStruct);
+  95              		.loc 1 79 5 view .LVU17
+  80:USB_HOST/Target/usbh_conf.c **** 
+  96              		.loc 1 80 5 view .LVU18
   97 003a 154E     		ldr	r6, .L5+4
   98 003c 03A9     		add	r1, sp, #12
   99 003e 3046     		mov	r0, r6
  100              	.LVL3:
-  81:USB_HOST/Target/usbh_conf.c **** 
- 101              		.loc 1 81 5 is_stmt 0 view .LVU19
+  80:USB_HOST/Target/usbh_conf.c **** 
+ 101              		.loc 1 80 5 is_stmt 0 view .LVU19
  102 0040 FFF7FEFF 		bl	HAL_GPIO_Init
  103              	.LVL4:
-  83:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
- 104              		.loc 1 83 5 is_stmt 1 view .LVU20
-  83:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
- 105              		.loc 1 83 25 is_stmt 0 view .LVU21
+  82:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
+ 104              		.loc 1 82 5 is_stmt 1 view .LVU20
+  82:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
+ 105              		.loc 1 82 25 is_stmt 0 view .LVU21
  106 0044 4FF4E053 		mov	r3, #7168
  107 0048 0393     		str	r3, [sp, #12]
-  84:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
- 108              		.loc 1 84 5 is_stmt 1 view .LVU22
-  84:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
- 109              		.loc 1 84 26 is_stmt 0 view .LVU23
+  83:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 108              		.loc 1 83 5 is_stmt 1 view .LVU22
+  83:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Pull = GPIO_NOPULL;
+ 109              		.loc 1 83 26 is_stmt 0 view .LVU23
  110 004a 0223     		movs	r3, #2
  111 004c 0493     		str	r3, [sp, #16]
-  85:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
- 112              		.loc 1 85 5 is_stmt 1 view .LVU24
-ARM GAS  /tmp/ccROToq2.s 			page 5
+  84:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+ 112              		.loc 1 84 5 is_stmt 1 view .LVU24
+  84:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+ARM GAS  /tmp/ccWCZXdv.s 			page 5
 
 
-  85:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
- 113              		.loc 1 85 26 is_stmt 0 view .LVU25
+ 113              		.loc 1 84 26 is_stmt 0 view .LVU25
  114 004e 0595     		str	r5, [sp, #20]
-  86:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Alternate = GPIO_AF10_OTG_FS;
- 115              		.loc 1 86 5 is_stmt 1 view .LVU26
-  86:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Alternate = GPIO_AF10_OTG_FS;
- 116              		.loc 1 86 27 is_stmt 0 view .LVU27
+  85:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Alternate = GPIO_AF10_OTG_FS;
+ 115              		.loc 1 85 5 is_stmt 1 view .LVU26
+  85:USB_HOST/Target/usbh_conf.c ****     GPIO_InitStruct.Alternate = GPIO_AF10_OTG_FS;
+ 116              		.loc 1 85 27 is_stmt 0 view .LVU27
  117 0050 0695     		str	r5, [sp, #24]
-  87:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
- 118              		.loc 1 87 5 is_stmt 1 view .LVU28
-  87:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
- 119              		.loc 1 87 31 is_stmt 0 view .LVU29
+  86:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+ 118              		.loc 1 86 5 is_stmt 1 view .LVU28
+  86:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+ 119              		.loc 1 86 31 is_stmt 0 view .LVU29
  120 0052 0A23     		movs	r3, #10
  121 0054 0793     		str	r3, [sp, #28]
-  88:USB_HOST/Target/usbh_conf.c **** 
- 122              		.loc 1 88 5 is_stmt 1 view .LVU30
+  87:USB_HOST/Target/usbh_conf.c **** 
+ 122              		.loc 1 87 5 is_stmt 1 view .LVU30
  123 0056 03A9     		add	r1, sp, #12
  124 0058 3046     		mov	r0, r6
  125 005a FFF7FEFF 		bl	HAL_GPIO_Init
  126              	.LVL5:
-  91:USB_HOST/Target/usbh_conf.c **** 
- 127              		.loc 1 91 5 view .LVU31
-  91:USB_HOST/Target/usbh_conf.c **** 
- 128              		.loc 1 91 5 view .LVU32
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 127              		.loc 1 90 5 view .LVU31
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 128              		.loc 1 90 5 view .LVU32
  129 005e 636B     		ldr	r3, [r4, #52]
  130 0060 43F08003 		orr	r3, r3, #128
  131 0064 6363     		str	r3, [r4, #52]
-  91:USB_HOST/Target/usbh_conf.c **** 
- 132              		.loc 1 91 5 view .LVU33
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 132              		.loc 1 90 5 view .LVU33
  133              	.LBB3:
-  91:USB_HOST/Target/usbh_conf.c **** 
- 134              		.loc 1 91 5 view .LVU34
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 134              		.loc 1 90 5 view .LVU34
  135 0066 0295     		str	r5, [sp, #8]
-  91:USB_HOST/Target/usbh_conf.c **** 
- 136              		.loc 1 91 5 view .LVU35
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 136              		.loc 1 90 5 view .LVU35
  137 0068 636C     		ldr	r3, [r4, #68]
  138 006a 43F48043 		orr	r3, r3, #16384
  139 006e 6364     		str	r3, [r4, #68]
-  91:USB_HOST/Target/usbh_conf.c **** 
- 140              		.loc 1 91 5 view .LVU36
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 140              		.loc 1 90 5 view .LVU36
  141 0070 636C     		ldr	r3, [r4, #68]
  142 0072 03F48043 		and	r3, r3, #16384
  143 0076 0293     		str	r3, [sp, #8]
-  91:USB_HOST/Target/usbh_conf.c **** 
- 144              		.loc 1 91 5 view .LVU37
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 144              		.loc 1 90 5 view .LVU37
  145 0078 029B     		ldr	r3, [sp, #8]
  146              	.LBE3:
-  91:USB_HOST/Target/usbh_conf.c **** 
- 147              		.loc 1 91 5 view .LVU38
-  91:USB_HOST/Target/usbh_conf.c **** 
- 148              		.loc 1 91 5 view .LVU39
-  94:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_EnableIRQ(OTG_FS_IRQn);
- 149              		.loc 1 94 5 view .LVU40
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 147              		.loc 1 90 5 view .LVU38
+  90:USB_HOST/Target/usbh_conf.c **** 
+ 148              		.loc 1 90 5 view .LVU39
+  93:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_EnableIRQ(OTG_FS_IRQn);
+ 149              		.loc 1 93 5 view .LVU40
  150 007a 2A46     		mov	r2, r5
  151 007c 2946     		mov	r1, r5
  152 007e 4320     		movs	r0, #67
  153 0080 FFF7FEFF 		bl	HAL_NVIC_SetPriority
-ARM GAS  /tmp/ccROToq2.s 			page 6
-
-
  154              	.LVL6:
-  95:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspInit 1 */
- 155              		.loc 1 95 5 view .LVU41
+ARM GAS  /tmp/ccWCZXdv.s 			page 6
+
+
+  94:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspInit 1 */
+ 155              		.loc 1 94 5 view .LVU41
  156 0084 4320     		movs	r0, #67
  157 0086 FFF7FEFF 		bl	HAL_NVIC_EnableIRQ
  158              	.LVL7:
- 159              		.loc 1 100 1 is_stmt 0 view .LVU42
+ 159              		.loc 1 99 1 is_stmt 0 view .LVU42
  160 008a C5E7     		b	.L1
  161              	.L6:
  162              		.align	2
@@ -326,79 +325,79 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  177              	HAL_HCD_MspDeInit:
  178              	.LVL8:
  179              	.LFB138:
- 101:USB_HOST/Target/usbh_conf.c **** 
- 102:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_MspDeInit(HCD_HandleTypeDef* hcdHandle)
- 103:USB_HOST/Target/usbh_conf.c **** {
- 180              		.loc 1 103 1 is_stmt 1 view -0
+ 100:USB_HOST/Target/usbh_conf.c **** 
+ 101:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_MspDeInit(HCD_HandleTypeDef* hcdHandle)
+ 102:USB_HOST/Target/usbh_conf.c **** {
+ 180              		.loc 1 102 1 is_stmt 1 view -0
  181              		.cfi_startproc
  182              		@ args = 0, pretend = 0, frame = 0
  183              		@ frame_needed = 0, uses_anonymous_args = 0
- 184              		.loc 1 103 1 is_stmt 0 view .LVU44
+ 184              		.loc 1 102 1 is_stmt 0 view .LVU44
  185 0000 08B5     		push	{r3, lr}
  186              	.LCFI4:
  187              		.cfi_def_cfa_offset 8
  188              		.cfi_offset 3, -8
  189              		.cfi_offset 14, -4
- 104:USB_HOST/Target/usbh_conf.c ****   if(hcdHandle->Instance==USB_OTG_FS)
- 190              		.loc 1 104 3 is_stmt 1 view .LVU45
- 191              		.loc 1 104 15 is_stmt 0 view .LVU46
+ 103:USB_HOST/Target/usbh_conf.c ****   if(hcdHandle->Instance==USB_OTG_FS)
+ 190              		.loc 1 103 3 is_stmt 1 view .LVU45
+ 191              		.loc 1 103 15 is_stmt 0 view .LVU46
  192 0002 0368     		ldr	r3, [r0]
- 193              		.loc 1 104 5 view .LVU47
+ 193              		.loc 1 103 5 view .LVU47
  194 0004 B3F1A04F 		cmp	r3, #1342177280
  195 0008 00D0     		beq	.L10
  196              	.LVL9:
  197              	.L7:
- 105:USB_HOST/Target/usbh_conf.c ****   {
- 106:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspDeInit 0 */
- 107:USB_HOST/Target/usbh_conf.c **** 
- 108:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspDeInit 0 */
- 109:USB_HOST/Target/usbh_conf.c ****     /* Peripheral clock disable */
- 110:USB_HOST/Target/usbh_conf.c ****     __HAL_RCC_USB_OTG_FS_CLK_DISABLE();
- 111:USB_HOST/Target/usbh_conf.c **** 
- 112:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
- 113:USB_HOST/Target/usbh_conf.c ****     PA9     ------> USB_OTG_FS_VBUS
- 114:USB_HOST/Target/usbh_conf.c ****     PA10     ------> USB_OTG_FS_ID
-ARM GAS  /tmp/ccROToq2.s 			page 7
+ 104:USB_HOST/Target/usbh_conf.c ****   {
+ 105:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspDeInit 0 */
+ 106:USB_HOST/Target/usbh_conf.c **** 
+ 107:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspDeInit 0 */
+ 108:USB_HOST/Target/usbh_conf.c ****     /* Peripheral clock disable */
+ 109:USB_HOST/Target/usbh_conf.c ****     __HAL_RCC_USB_OTG_FS_CLK_DISABLE();
+ 110:USB_HOST/Target/usbh_conf.c **** 
+ 111:USB_HOST/Target/usbh_conf.c ****     /**USB_OTG_FS GPIO Configuration
+ 112:USB_HOST/Target/usbh_conf.c ****     PA9     ------> USB_OTG_FS_VBUS
+ 113:USB_HOST/Target/usbh_conf.c ****     PA10     ------> USB_OTG_FS_ID
+ 114:USB_HOST/Target/usbh_conf.c ****     PA11     ------> USB_OTG_FS_DM
+ARM GAS  /tmp/ccWCZXdv.s 			page 7
 
 
- 115:USB_HOST/Target/usbh_conf.c ****     PA11     ------> USB_OTG_FS_DM
- 116:USB_HOST/Target/usbh_conf.c ****     PA12     ------> USB_OTG_FS_DP
- 117:USB_HOST/Target/usbh_conf.c ****     */
- 118:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_DeInit(GPIOA, VBUS_FS_Pin|OTG_FS_ID_Pin|OTG_FS_DM_Pin|OTG_FS_DP_Pin);
- 119:USB_HOST/Target/usbh_conf.c **** 
- 120:USB_HOST/Target/usbh_conf.c ****     /* Peripheral interrupt Deinit*/
- 121:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_DisableIRQ(OTG_FS_IRQn);
- 122:USB_HOST/Target/usbh_conf.c **** 
- 123:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspDeInit 1 */
- 124:USB_HOST/Target/usbh_conf.c **** 
- 125:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspDeInit 1 */
- 126:USB_HOST/Target/usbh_conf.c ****   }
- 127:USB_HOST/Target/usbh_conf.c **** }
- 198              		.loc 1 127 1 view .LVU48
+ 115:USB_HOST/Target/usbh_conf.c ****     PA12     ------> USB_OTG_FS_DP
+ 116:USB_HOST/Target/usbh_conf.c ****     */
+ 117:USB_HOST/Target/usbh_conf.c ****     HAL_GPIO_DeInit(GPIOA, VBUS_FS_Pin|OTG_FS_ID_Pin|OTG_FS_DM_Pin|OTG_FS_DP_Pin);
+ 118:USB_HOST/Target/usbh_conf.c **** 
+ 119:USB_HOST/Target/usbh_conf.c ****     /* Peripheral interrupt Deinit*/
+ 120:USB_HOST/Target/usbh_conf.c ****     HAL_NVIC_DisableIRQ(OTG_FS_IRQn);
+ 121:USB_HOST/Target/usbh_conf.c **** 
+ 122:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN USB_OTG_FS_MspDeInit 1 */
+ 123:USB_HOST/Target/usbh_conf.c **** 
+ 124:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END USB_OTG_FS_MspDeInit 1 */
+ 125:USB_HOST/Target/usbh_conf.c ****   }
+ 126:USB_HOST/Target/usbh_conf.c **** }
+ 198              		.loc 1 126 1 view .LVU48
  199 000a 08BD     		pop	{r3, pc}
  200              	.LVL10:
  201              	.L10:
- 110:USB_HOST/Target/usbh_conf.c **** 
- 202              		.loc 1 110 5 is_stmt 1 view .LVU49
+ 109:USB_HOST/Target/usbh_conf.c **** 
+ 202              		.loc 1 109 5 is_stmt 1 view .LVU49
  203 000c 064A     		ldr	r2, .L11
  204 000e 536B     		ldr	r3, [r2, #52]
  205 0010 23F08003 		bic	r3, r3, #128
  206 0014 5363     		str	r3, [r2, #52]
- 118:USB_HOST/Target/usbh_conf.c **** 
- 207              		.loc 1 118 5 view .LVU50
+ 117:USB_HOST/Target/usbh_conf.c **** 
+ 207              		.loc 1 117 5 view .LVU50
  208 0016 4FF4F051 		mov	r1, #7680
  209 001a 0448     		ldr	r0, .L11+4
  210              	.LVL11:
- 118:USB_HOST/Target/usbh_conf.c **** 
- 211              		.loc 1 118 5 is_stmt 0 view .LVU51
+ 117:USB_HOST/Target/usbh_conf.c **** 
+ 211              		.loc 1 117 5 is_stmt 0 view .LVU51
  212 001c FFF7FEFF 		bl	HAL_GPIO_DeInit
  213              	.LVL12:
- 121:USB_HOST/Target/usbh_conf.c **** 
- 214              		.loc 1 121 5 is_stmt 1 view .LVU52
+ 120:USB_HOST/Target/usbh_conf.c **** 
+ 214              		.loc 1 120 5 is_stmt 1 view .LVU52
  215 0020 4320     		movs	r0, #67
  216 0022 FFF7FEFF 		bl	HAL_NVIC_DisableIRQ
  217              	.LVL13:
- 218              		.loc 1 127 1 is_stmt 0 view .LVU53
+ 218              		.loc 1 126 1 is_stmt 0 view .LVU53
  219 0026 F0E7     		b	.L7
  220              	.L12:
  221              		.align	2
@@ -417,36 +416,36 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  236              	HAL_HCD_SOF_Callback:
  237              	.LVL14:
  238              	.LFB139:
- 128:USB_HOST/Target/usbh_conf.c **** 
-ARM GAS  /tmp/ccROToq2.s 			page 8
+ 127:USB_HOST/Target/usbh_conf.c **** 
+ 128:USB_HOST/Target/usbh_conf.c **** /**
+ARM GAS  /tmp/ccWCZXdv.s 			page 8
 
 
- 129:USB_HOST/Target/usbh_conf.c **** /**
- 130:USB_HOST/Target/usbh_conf.c ****   * @brief  SOF callback.
- 131:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
- 132:USB_HOST/Target/usbh_conf.c ****   * @retval None
- 133:USB_HOST/Target/usbh_conf.c ****   */
- 134:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_SOF_Callback(HCD_HandleTypeDef *hhcd)
- 135:USB_HOST/Target/usbh_conf.c **** {
- 239              		.loc 1 135 1 is_stmt 1 view -0
+ 129:USB_HOST/Target/usbh_conf.c ****   * @brief  SOF callback.
+ 130:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
+ 131:USB_HOST/Target/usbh_conf.c ****   * @retval None
+ 132:USB_HOST/Target/usbh_conf.c ****   */
+ 133:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_SOF_Callback(HCD_HandleTypeDef *hhcd)
+ 134:USB_HOST/Target/usbh_conf.c **** {
+ 239              		.loc 1 134 1 is_stmt 1 view -0
  240              		.cfi_startproc
  241              		@ args = 0, pretend = 0, frame = 0
  242              		@ frame_needed = 0, uses_anonymous_args = 0
- 243              		.loc 1 135 1 is_stmt 0 view .LVU55
+ 243              		.loc 1 134 1 is_stmt 0 view .LVU55
  244 0000 08B5     		push	{r3, lr}
  245              	.LCFI5:
  246              		.cfi_def_cfa_offset 8
  247              		.cfi_offset 3, -8
  248              		.cfi_offset 14, -4
- 136:USB_HOST/Target/usbh_conf.c ****   USBH_LL_IncTimer(hhcd->pData);
- 249              		.loc 1 136 3 is_stmt 1 view .LVU56
+ 135:USB_HOST/Target/usbh_conf.c ****   USBH_LL_IncTimer(hhcd->pData);
+ 249              		.loc 1 135 3 is_stmt 1 view .LVU56
  250 0002 D0F8DC03 		ldr	r0, [r0, #988]
  251              	.LVL15:
- 252              		.loc 1 136 3 is_stmt 0 view .LVU57
+ 252              		.loc 1 135 3 is_stmt 0 view .LVU57
  253 0006 FFF7FEFF 		bl	USBH_LL_IncTimer
  254              	.LVL16:
- 137:USB_HOST/Target/usbh_conf.c **** }
- 255              		.loc 1 137 1 view .LVU58
+ 136:USB_HOST/Target/usbh_conf.c **** }
+ 255              		.loc 1 136 1 view .LVU58
  256 000a 08BD     		pop	{r3, pc}
  257              		.cfi_endproc
  258              	.LFE139:
@@ -460,36 +459,36 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  268              	HAL_HCD_Connect_Callback:
  269              	.LVL17:
  270              	.LFB140:
- 138:USB_HOST/Target/usbh_conf.c **** 
- 139:USB_HOST/Target/usbh_conf.c **** /**
- 140:USB_HOST/Target/usbh_conf.c ****   * @brief  SOF callback.
- 141:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
- 142:USB_HOST/Target/usbh_conf.c ****   * @retval None
- 143:USB_HOST/Target/usbh_conf.c ****   */
- 144:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_Connect_Callback(HCD_HandleTypeDef *hhcd)
- 145:USB_HOST/Target/usbh_conf.c **** {
- 271              		.loc 1 145 1 is_stmt 1 view -0
+ 137:USB_HOST/Target/usbh_conf.c **** 
+ 138:USB_HOST/Target/usbh_conf.c **** /**
+ 139:USB_HOST/Target/usbh_conf.c ****   * @brief  SOF callback.
+ 140:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
+ 141:USB_HOST/Target/usbh_conf.c ****   * @retval None
+ 142:USB_HOST/Target/usbh_conf.c ****   */
+ 143:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_Connect_Callback(HCD_HandleTypeDef *hhcd)
+ 144:USB_HOST/Target/usbh_conf.c **** {
+ 271              		.loc 1 144 1 is_stmt 1 view -0
  272              		.cfi_startproc
  273              		@ args = 0, pretend = 0, frame = 0
  274              		@ frame_needed = 0, uses_anonymous_args = 0
- 275              		.loc 1 145 1 is_stmt 0 view .LVU60
+ 275              		.loc 1 144 1 is_stmt 0 view .LVU60
  276 0000 08B5     		push	{r3, lr}
  277              	.LCFI6:
  278              		.cfi_def_cfa_offset 8
  279              		.cfi_offset 3, -8
  280              		.cfi_offset 14, -4
-ARM GAS  /tmp/ccROToq2.s 			page 9
+ 145:USB_HOST/Target/usbh_conf.c ****   USBH_LL_Connect(hhcd->pData);
+ARM GAS  /tmp/ccWCZXdv.s 			page 9
 
 
- 146:USB_HOST/Target/usbh_conf.c ****   USBH_LL_Connect(hhcd->pData);
- 281              		.loc 1 146 3 is_stmt 1 view .LVU61
+ 281              		.loc 1 145 3 is_stmt 1 view .LVU61
  282 0002 D0F8DC03 		ldr	r0, [r0, #988]
  283              	.LVL18:
- 284              		.loc 1 146 3 is_stmt 0 view .LVU62
+ 284              		.loc 1 145 3 is_stmt 0 view .LVU62
  285 0006 FFF7FEFF 		bl	USBH_LL_Connect
  286              	.LVL19:
- 147:USB_HOST/Target/usbh_conf.c **** }
- 287              		.loc 1 147 1 view .LVU63
+ 146:USB_HOST/Target/usbh_conf.c **** }
+ 287              		.loc 1 146 1 view .LVU63
  288 000a 08BD     		pop	{r3, pc}
  289              		.cfi_endproc
  290              	.LFE140:
@@ -503,33 +502,33 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  300              	HAL_HCD_Disconnect_Callback:
  301              	.LVL20:
  302              	.LFB141:
- 148:USB_HOST/Target/usbh_conf.c **** 
- 149:USB_HOST/Target/usbh_conf.c **** /**
- 150:USB_HOST/Target/usbh_conf.c ****   * @brief  SOF callback.
- 151:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
- 152:USB_HOST/Target/usbh_conf.c ****   * @retval None
- 153:USB_HOST/Target/usbh_conf.c ****   */
- 154:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_Disconnect_Callback(HCD_HandleTypeDef *hhcd)
- 155:USB_HOST/Target/usbh_conf.c **** {
- 303              		.loc 1 155 1 is_stmt 1 view -0
+ 147:USB_HOST/Target/usbh_conf.c **** 
+ 148:USB_HOST/Target/usbh_conf.c **** /**
+ 149:USB_HOST/Target/usbh_conf.c ****   * @brief  SOF callback.
+ 150:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
+ 151:USB_HOST/Target/usbh_conf.c ****   * @retval None
+ 152:USB_HOST/Target/usbh_conf.c ****   */
+ 153:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_Disconnect_Callback(HCD_HandleTypeDef *hhcd)
+ 154:USB_HOST/Target/usbh_conf.c **** {
+ 303              		.loc 1 154 1 is_stmt 1 view -0
  304              		.cfi_startproc
  305              		@ args = 0, pretend = 0, frame = 0
  306              		@ frame_needed = 0, uses_anonymous_args = 0
- 307              		.loc 1 155 1 is_stmt 0 view .LVU65
+ 307              		.loc 1 154 1 is_stmt 0 view .LVU65
  308 0000 08B5     		push	{r3, lr}
  309              	.LCFI7:
  310              		.cfi_def_cfa_offset 8
  311              		.cfi_offset 3, -8
  312              		.cfi_offset 14, -4
- 156:USB_HOST/Target/usbh_conf.c ****   USBH_LL_Disconnect(hhcd->pData);
- 313              		.loc 1 156 3 is_stmt 1 view .LVU66
+ 155:USB_HOST/Target/usbh_conf.c ****   USBH_LL_Disconnect(hhcd->pData);
+ 313              		.loc 1 155 3 is_stmt 1 view .LVU66
  314 0002 D0F8DC03 		ldr	r0, [r0, #988]
  315              	.LVL21:
- 316              		.loc 1 156 3 is_stmt 0 view .LVU67
+ 316              		.loc 1 155 3 is_stmt 0 view .LVU67
  317 0006 FFF7FEFF 		bl	USBH_LL_Disconnect
  318              	.LVL22:
- 157:USB_HOST/Target/usbh_conf.c **** }
- 319              		.loc 1 157 1 view .LVU68
+ 156:USB_HOST/Target/usbh_conf.c **** }
+ 319              		.loc 1 156 1 view .LVU68
  320 000a 08BD     		pop	{r3, pc}
  321              		.cfi_endproc
  322              	.LFE141:
@@ -538,35 +537,35 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  326              		.global	HAL_HCD_HC_NotifyURBChange_Callback
  327              		.syntax unified
  328              		.thumb
-ARM GAS  /tmp/ccROToq2.s 			page 10
-
-
  329              		.thumb_func
+ARM GAS  /tmp/ccWCZXdv.s 			page 10
+
+
  330              		.fpu fpv4-sp-d16
  332              	HAL_HCD_HC_NotifyURBChange_Callback:
  333              	.LVL23:
  334              	.LFB142:
- 158:USB_HOST/Target/usbh_conf.c **** 
- 159:USB_HOST/Target/usbh_conf.c **** /**
- 160:USB_HOST/Target/usbh_conf.c ****   * @brief  Notify URB state change callback.
- 161:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
- 162:USB_HOST/Target/usbh_conf.c ****   * @param  chnum: channel number
- 163:USB_HOST/Target/usbh_conf.c ****   * @param  urb_state: state
- 164:USB_HOST/Target/usbh_conf.c ****   * @retval None
- 165:USB_HOST/Target/usbh_conf.c ****   */
- 166:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_HC_NotifyURBChange_Callback(HCD_HandleTypeDef *hhcd, uint8_t chnum, HCD_URBStateTypeDe
- 167:USB_HOST/Target/usbh_conf.c **** {
- 335              		.loc 1 167 1 is_stmt 1 view -0
+ 157:USB_HOST/Target/usbh_conf.c **** 
+ 158:USB_HOST/Target/usbh_conf.c **** /**
+ 159:USB_HOST/Target/usbh_conf.c ****   * @brief  Notify URB state change callback.
+ 160:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
+ 161:USB_HOST/Target/usbh_conf.c ****   * @param  chnum: channel number
+ 162:USB_HOST/Target/usbh_conf.c ****   * @param  urb_state: state
+ 163:USB_HOST/Target/usbh_conf.c ****   * @retval None
+ 164:USB_HOST/Target/usbh_conf.c ****   */
+ 165:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_HC_NotifyURBChange_Callback(HCD_HandleTypeDef *hhcd, uint8_t chnum, HCD_URBStateTypeDe
+ 166:USB_HOST/Target/usbh_conf.c **** {
+ 335              		.loc 1 166 1 is_stmt 1 view -0
  336              		.cfi_startproc
  337              		@ args = 0, pretend = 0, frame = 0
  338              		@ frame_needed = 0, uses_anonymous_args = 0
  339              		@ link register save eliminated.
- 168:USB_HOST/Target/usbh_conf.c ****   /* To be used with OS to sync URB state with the global state machine */
- 169:USB_HOST/Target/usbh_conf.c **** #if (USBH_USE_OS == 1)
- 170:USB_HOST/Target/usbh_conf.c ****   USBH_LL_NotifyURBChange(hhcd->pData);
- 171:USB_HOST/Target/usbh_conf.c **** #endif
- 172:USB_HOST/Target/usbh_conf.c **** }
- 340              		.loc 1 172 1 view .LVU70
+ 167:USB_HOST/Target/usbh_conf.c ****   /* To be used with OS to sync URB state with the global state machine */
+ 168:USB_HOST/Target/usbh_conf.c **** #if (USBH_USE_OS == 1)
+ 169:USB_HOST/Target/usbh_conf.c ****   USBH_LL_NotifyURBChange(hhcd->pData);
+ 170:USB_HOST/Target/usbh_conf.c **** #endif
+ 171:USB_HOST/Target/usbh_conf.c **** }
+ 340              		.loc 1 171 1 view .LVU70
  341 0000 7047     		bx	lr
  342              		.cfi_endproc
  343              	.LFE142:
@@ -580,35 +579,35 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  353              	HAL_HCD_PortEnabled_Callback:
  354              	.LVL24:
  355              	.LFB143:
- 173:USB_HOST/Target/usbh_conf.c **** /**
- 174:USB_HOST/Target/usbh_conf.c **** * @brief  Port Port Enabled callback.
- 175:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
- 176:USB_HOST/Target/usbh_conf.c ****   * @retval None
- 177:USB_HOST/Target/usbh_conf.c ****   */
- 178:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_PortEnabled_Callback(HCD_HandleTypeDef *hhcd)
- 179:USB_HOST/Target/usbh_conf.c **** {
- 356              		.loc 1 179 1 view -0
+ 172:USB_HOST/Target/usbh_conf.c **** /**
+ 173:USB_HOST/Target/usbh_conf.c **** * @brief  Port Port Enabled callback.
+ 174:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
+ 175:USB_HOST/Target/usbh_conf.c ****   * @retval None
+ 176:USB_HOST/Target/usbh_conf.c ****   */
+ 177:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_PortEnabled_Callback(HCD_HandleTypeDef *hhcd)
+ 178:USB_HOST/Target/usbh_conf.c **** {
+ 356              		.loc 1 178 1 view -0
  357              		.cfi_startproc
  358              		@ args = 0, pretend = 0, frame = 0
  359              		@ frame_needed = 0, uses_anonymous_args = 0
- 360              		.loc 1 179 1 is_stmt 0 view .LVU72
+ 360              		.loc 1 178 1 is_stmt 0 view .LVU72
  361 0000 08B5     		push	{r3, lr}
  362              	.LCFI8:
  363              		.cfi_def_cfa_offset 8
  364              		.cfi_offset 3, -8
  365              		.cfi_offset 14, -4
- 180:USB_HOST/Target/usbh_conf.c ****   USBH_LL_PortEnabled(hhcd->pData);
-ARM GAS  /tmp/ccROToq2.s 			page 11
+ 179:USB_HOST/Target/usbh_conf.c ****   USBH_LL_PortEnabled(hhcd->pData);
+ 366              		.loc 1 179 3 is_stmt 1 view .LVU73
+ARM GAS  /tmp/ccWCZXdv.s 			page 11
 
 
- 366              		.loc 1 180 3 is_stmt 1 view .LVU73
  367 0002 D0F8DC03 		ldr	r0, [r0, #988]
  368              	.LVL25:
- 369              		.loc 1 180 3 is_stmt 0 view .LVU74
+ 369              		.loc 1 179 3 is_stmt 0 view .LVU74
  370 0006 FFF7FEFF 		bl	USBH_LL_PortEnabled
  371              	.LVL26:
- 181:USB_HOST/Target/usbh_conf.c **** }
- 372              		.loc 1 181 1 view .LVU75
+ 180:USB_HOST/Target/usbh_conf.c **** }
+ 372              		.loc 1 180 1 view .LVU75
  373 000a 08BD     		pop	{r3, pc}
  374              		.cfi_endproc
  375              	.LFE143:
@@ -622,33 +621,33 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  385              	HAL_HCD_PortDisabled_Callback:
  386              	.LVL27:
  387              	.LFB144:
- 182:USB_HOST/Target/usbh_conf.c **** 
- 183:USB_HOST/Target/usbh_conf.c **** /**
- 184:USB_HOST/Target/usbh_conf.c ****   * @brief  Port Port Disabled callback.
- 185:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
- 186:USB_HOST/Target/usbh_conf.c ****   * @retval None
- 187:USB_HOST/Target/usbh_conf.c ****   */
- 188:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_PortDisabled_Callback(HCD_HandleTypeDef *hhcd)
- 189:USB_HOST/Target/usbh_conf.c **** {
- 388              		.loc 1 189 1 is_stmt 1 view -0
+ 181:USB_HOST/Target/usbh_conf.c **** 
+ 182:USB_HOST/Target/usbh_conf.c **** /**
+ 183:USB_HOST/Target/usbh_conf.c ****   * @brief  Port Port Disabled callback.
+ 184:USB_HOST/Target/usbh_conf.c ****   * @param  hhcd: HCD handle
+ 185:USB_HOST/Target/usbh_conf.c ****   * @retval None
+ 186:USB_HOST/Target/usbh_conf.c ****   */
+ 187:USB_HOST/Target/usbh_conf.c **** void HAL_HCD_PortDisabled_Callback(HCD_HandleTypeDef *hhcd)
+ 188:USB_HOST/Target/usbh_conf.c **** {
+ 388              		.loc 1 188 1 is_stmt 1 view -0
  389              		.cfi_startproc
  390              		@ args = 0, pretend = 0, frame = 0
  391              		@ frame_needed = 0, uses_anonymous_args = 0
- 392              		.loc 1 189 1 is_stmt 0 view .LVU77
+ 392              		.loc 1 188 1 is_stmt 0 view .LVU77
  393 0000 08B5     		push	{r3, lr}
  394              	.LCFI9:
  395              		.cfi_def_cfa_offset 8
  396              		.cfi_offset 3, -8
  397              		.cfi_offset 14, -4
- 190:USB_HOST/Target/usbh_conf.c ****   USBH_LL_PortDisabled(hhcd->pData);
- 398              		.loc 1 190 3 is_stmt 1 view .LVU78
+ 189:USB_HOST/Target/usbh_conf.c ****   USBH_LL_PortDisabled(hhcd->pData);
+ 398              		.loc 1 189 3 is_stmt 1 view .LVU78
  399 0002 D0F8DC03 		ldr	r0, [r0, #988]
  400              	.LVL28:
- 401              		.loc 1 190 3 is_stmt 0 view .LVU79
+ 401              		.loc 1 189 3 is_stmt 0 view .LVU79
  402 0006 FFF7FEFF 		bl	USBH_LL_PortDisabled
  403              	.LVL29:
- 191:USB_HOST/Target/usbh_conf.c **** }
- 404              		.loc 1 191 1 view .LVU80
+ 190:USB_HOST/Target/usbh_conf.c **** }
+ 404              		.loc 1 190 1 view .LVU80
  405 000a 08BD     		pop	{r3, pc}
  406              		.cfi_endproc
  407              	.LFE144:
@@ -658,140 +657,140 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  412              		.syntax unified
  413              		.thumb
  414              		.thumb_func
-ARM GAS  /tmp/ccROToq2.s 			page 12
-
-
  415              		.fpu fpv4-sp-d16
+ARM GAS  /tmp/ccWCZXdv.s 			page 12
+
+
  417              	USBH_LL_Init:
  418              	.LVL30:
  419              	.LFB145:
- 192:USB_HOST/Target/usbh_conf.c **** 
- 193:USB_HOST/Target/usbh_conf.c **** /*******************************************************************************
- 194:USB_HOST/Target/usbh_conf.c ****                        LL Driver Interface (USB Host Library --> HCD)
- 195:USB_HOST/Target/usbh_conf.c **** *******************************************************************************/
- 196:USB_HOST/Target/usbh_conf.c **** 
- 197:USB_HOST/Target/usbh_conf.c **** /**
- 198:USB_HOST/Target/usbh_conf.c ****   * @brief  Initialize the low level portion of the host driver.
- 199:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 200:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
- 201:USB_HOST/Target/usbh_conf.c ****   */
- 202:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_Init(USBH_HandleTypeDef *phost)
- 203:USB_HOST/Target/usbh_conf.c **** {
- 420              		.loc 1 203 1 is_stmt 1 view -0
+ 191:USB_HOST/Target/usbh_conf.c **** 
+ 192:USB_HOST/Target/usbh_conf.c **** /*******************************************************************************
+ 193:USB_HOST/Target/usbh_conf.c ****                        LL Driver Interface (USB Host Library --> HCD)
+ 194:USB_HOST/Target/usbh_conf.c **** *******************************************************************************/
+ 195:USB_HOST/Target/usbh_conf.c **** 
+ 196:USB_HOST/Target/usbh_conf.c **** /**
+ 197:USB_HOST/Target/usbh_conf.c ****   * @brief  Initialize the low level portion of the host driver.
+ 198:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 199:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
+ 200:USB_HOST/Target/usbh_conf.c ****   */
+ 201:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_Init(USBH_HandleTypeDef *phost)
+ 202:USB_HOST/Target/usbh_conf.c **** {
+ 420              		.loc 1 202 1 is_stmt 1 view -0
  421              		.cfi_startproc
  422              		@ args = 0, pretend = 0, frame = 0
  423              		@ frame_needed = 0, uses_anonymous_args = 0
- 204:USB_HOST/Target/usbh_conf.c ****   /* Init USB_IP */
- 205:USB_HOST/Target/usbh_conf.c ****   if (phost->id == HOST_FS) {
- 424              		.loc 1 205 3 view .LVU82
- 425              		.loc 1 205 12 is_stmt 0 view .LVU83
+ 203:USB_HOST/Target/usbh_conf.c ****   /* Init USB_IP */
+ 204:USB_HOST/Target/usbh_conf.c ****   if (phost->id == HOST_FS) {
+ 424              		.loc 1 204 3 view .LVU82
+ 425              		.loc 1 204 12 is_stmt 0 view .LVU83
  426 0000 90F8CC33 		ldrb	r3, [r0, #972]	@ zero_extendqisi2
- 427              		.loc 1 205 6 view .LVU84
+ 427              		.loc 1 204 6 view .LVU84
  428 0004 012B     		cmp	r3, #1
  429 0006 01D0     		beq	.L31
- 206:USB_HOST/Target/usbh_conf.c ****   /* Link the driver to the stack. */
- 207:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.pData = phost;
- 208:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
- 209:USB_HOST/Target/usbh_conf.c **** 
- 210:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Instance = USB_OTG_FS;
- 211:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Host_channels = 8;
- 212:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.speed = HCD_SPEED_FULL;
- 213:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.dma_enable = DISABLE;
- 214:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.phy_itface = HCD_PHY_EMBEDDED;
- 215:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Sof_enable = DISABLE;
- 216:USB_HOST/Target/usbh_conf.c ****   if (HAL_HCD_Init(&hhcd_USB_OTG_FS) != HAL_OK)
- 217:USB_HOST/Target/usbh_conf.c ****   {
- 218:USB_HOST/Target/usbh_conf.c ****     Error_Handler( );
- 219:USB_HOST/Target/usbh_conf.c ****   }
- 220:USB_HOST/Target/usbh_conf.c **** 
- 221:USB_HOST/Target/usbh_conf.c ****   USBH_LL_SetTimer(phost, HAL_HCD_GetCurrentFrame(&hhcd_USB_OTG_FS));
- 222:USB_HOST/Target/usbh_conf.c ****   }
- 223:USB_HOST/Target/usbh_conf.c **** 
- 224:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
- 430              		.loc 1 224 3 is_stmt 1 view .LVU85
- 225:USB_HOST/Target/usbh_conf.c **** }
- 431              		.loc 1 225 1 is_stmt 0 view .LVU86
+ 205:USB_HOST/Target/usbh_conf.c ****   /* Link the driver to the stack. */
+ 206:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.pData = phost;
+ 207:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
+ 208:USB_HOST/Target/usbh_conf.c **** 
+ 209:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Instance = USB_OTG_FS;
+ 210:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Host_channels = 8;
+ 211:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.speed = HCD_SPEED_FULL;
+ 212:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.dma_enable = DISABLE;
+ 213:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.phy_itface = HCD_PHY_EMBEDDED;
+ 214:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Sof_enable = DISABLE;
+ 215:USB_HOST/Target/usbh_conf.c ****   if (HAL_HCD_Init(&hhcd_USB_OTG_FS) != HAL_OK)
+ 216:USB_HOST/Target/usbh_conf.c ****   {
+ 217:USB_HOST/Target/usbh_conf.c ****     Error_Handler( );
+ 218:USB_HOST/Target/usbh_conf.c ****   }
+ 219:USB_HOST/Target/usbh_conf.c **** 
+ 220:USB_HOST/Target/usbh_conf.c ****   USBH_LL_SetTimer(phost, HAL_HCD_GetCurrentFrame(&hhcd_USB_OTG_FS));
+ 221:USB_HOST/Target/usbh_conf.c ****   }
+ 222:USB_HOST/Target/usbh_conf.c **** 
+ 223:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
+ 430              		.loc 1 223 3 is_stmt 1 view .LVU85
+ 224:USB_HOST/Target/usbh_conf.c **** }
+ 431              		.loc 1 224 1 is_stmt 0 view .LVU86
  432 0008 0020     		movs	r0, #0
  433              	.LVL31:
- 434              		.loc 1 225 1 view .LVU87
+ 434              		.loc 1 224 1 view .LVU87
  435 000a 7047     		bx	lr
  436              	.LVL32:
  437              	.L31:
- 203:USB_HOST/Target/usbh_conf.c ****   /* Init USB_IP */
-ARM GAS  /tmp/ccROToq2.s 			page 13
+ 202:USB_HOST/Target/usbh_conf.c ****   /* Init USB_IP */
+ 438              		.loc 1 202 1 view .LVU88
+ARM GAS  /tmp/ccWCZXdv.s 			page 13
 
 
- 438              		.loc 1 203 1 view .LVU88
  439 000c 10B5     		push	{r4, lr}
  440              	.LCFI10:
  441              		.cfi_def_cfa_offset 8
  442              		.cfi_offset 4, -8
  443              		.cfi_offset 14, -4
  444 000e 0446     		mov	r4, r0
- 207:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
- 445              		.loc 1 207 3 is_stmt 1 view .LVU89
- 207:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
- 446              		.loc 1 207 25 is_stmt 0 view .LVU90
+ 206:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
+ 445              		.loc 1 206 3 is_stmt 1 view .LVU89
+ 206:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
+ 446              		.loc 1 206 25 is_stmt 0 view .LVU90
  447 0010 0F48     		ldr	r0, .L33
  448              	.LVL33:
- 207:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
- 449              		.loc 1 207 25 view .LVU91
+ 206:USB_HOST/Target/usbh_conf.c ****   phost->pData = &hhcd_USB_OTG_FS;
+ 449              		.loc 1 206 25 view .LVU91
  450 0012 C0F8DC43 		str	r4, [r0, #988]
- 208:USB_HOST/Target/usbh_conf.c **** 
- 451              		.loc 1 208 3 is_stmt 1 view .LVU92
- 208:USB_HOST/Target/usbh_conf.c **** 
- 452              		.loc 1 208 16 is_stmt 0 view .LVU93
+ 207:USB_HOST/Target/usbh_conf.c **** 
+ 451              		.loc 1 207 3 is_stmt 1 view .LVU92
+ 207:USB_HOST/Target/usbh_conf.c **** 
+ 452              		.loc 1 207 16 is_stmt 0 view .LVU93
  453 0016 C4F8D003 		str	r0, [r4, #976]
- 210:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Host_channels = 8;
- 454              		.loc 1 210 3 is_stmt 1 view .LVU94
- 210:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Host_channels = 8;
- 455              		.loc 1 210 28 is_stmt 0 view .LVU95
+ 209:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Host_channels = 8;
+ 454              		.loc 1 209 3 is_stmt 1 view .LVU94
+ 209:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Host_channels = 8;
+ 455              		.loc 1 209 28 is_stmt 0 view .LVU95
  456 001a 4FF0A043 		mov	r3, #1342177280
  457 001e 0360     		str	r3, [r0]
- 211:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.speed = HCD_SPEED_FULL;
- 458              		.loc 1 211 3 is_stmt 1 view .LVU96
- 211:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.speed = HCD_SPEED_FULL;
- 459              		.loc 1 211 38 is_stmt 0 view .LVU97
+ 210:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.speed = HCD_SPEED_FULL;
+ 458              		.loc 1 210 3 is_stmt 1 view .LVU96
+ 210:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.speed = HCD_SPEED_FULL;
+ 459              		.loc 1 210 38 is_stmt 0 view .LVU97
  460 0020 0823     		movs	r3, #8
  461 0022 4371     		strb	r3, [r0, #5]
- 212:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.dma_enable = DISABLE;
- 462              		.loc 1 212 3 is_stmt 1 view .LVU98
- 212:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.dma_enable = DISABLE;
- 463              		.loc 1 212 30 is_stmt 0 view .LVU99
+ 211:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.dma_enable = DISABLE;
+ 462              		.loc 1 211 3 is_stmt 1 view .LVU98
+ 211:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.dma_enable = DISABLE;
+ 463              		.loc 1 211 30 is_stmt 0 view .LVU99
  464 0024 0123     		movs	r3, #1
  465 0026 C371     		strb	r3, [r0, #7]
- 213:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.phy_itface = HCD_PHY_EMBEDDED;
- 466              		.loc 1 213 3 is_stmt 1 view .LVU100
- 213:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.phy_itface = HCD_PHY_EMBEDDED;
- 467              		.loc 1 213 35 is_stmt 0 view .LVU101
+ 212:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.phy_itface = HCD_PHY_EMBEDDED;
+ 466              		.loc 1 212 3 is_stmt 1 view .LVU100
+ 212:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.phy_itface = HCD_PHY_EMBEDDED;
+ 467              		.loc 1 212 35 is_stmt 0 view .LVU101
  468 0028 0023     		movs	r3, #0
  469 002a 8371     		strb	r3, [r0, #6]
- 214:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Sof_enable = DISABLE;
- 470              		.loc 1 214 3 is_stmt 1 view .LVU102
- 214:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Sof_enable = DISABLE;
- 471              		.loc 1 214 35 is_stmt 0 view .LVU103
+ 213:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Sof_enable = DISABLE;
+ 470              		.loc 1 213 3 is_stmt 1 view .LVU102
+ 213:USB_HOST/Target/usbh_conf.c ****   hhcd_USB_OTG_FS.Init.Sof_enable = DISABLE;
+ 471              		.loc 1 213 35 is_stmt 0 view .LVU103
  472 002c 0222     		movs	r2, #2
  473 002e 4272     		strb	r2, [r0, #9]
- 215:USB_HOST/Target/usbh_conf.c ****   if (HAL_HCD_Init(&hhcd_USB_OTG_FS) != HAL_OK)
- 474              		.loc 1 215 3 is_stmt 1 view .LVU104
- 215:USB_HOST/Target/usbh_conf.c ****   if (HAL_HCD_Init(&hhcd_USB_OTG_FS) != HAL_OK)
- 475              		.loc 1 215 35 is_stmt 0 view .LVU105
+ 214:USB_HOST/Target/usbh_conf.c ****   if (HAL_HCD_Init(&hhcd_USB_OTG_FS) != HAL_OK)
+ 474              		.loc 1 214 3 is_stmt 1 view .LVU104
+ 214:USB_HOST/Target/usbh_conf.c ****   if (HAL_HCD_Init(&hhcd_USB_OTG_FS) != HAL_OK)
+ 475              		.loc 1 214 35 is_stmt 0 view .LVU105
  476 0030 8372     		strb	r3, [r0, #10]
- 216:USB_HOST/Target/usbh_conf.c ****   {
-ARM GAS  /tmp/ccROToq2.s 			page 14
+ 215:USB_HOST/Target/usbh_conf.c ****   {
+ 477              		.loc 1 215 3 is_stmt 1 view .LVU106
+ARM GAS  /tmp/ccWCZXdv.s 			page 14
 
 
- 477              		.loc 1 216 3 is_stmt 1 view .LVU106
- 216:USB_HOST/Target/usbh_conf.c ****   {
- 478              		.loc 1 216 7 is_stmt 0 view .LVU107
+ 215:USB_HOST/Target/usbh_conf.c ****   {
+ 478              		.loc 1 215 7 is_stmt 0 view .LVU107
  479 0032 FFF7FEFF 		bl	HAL_HCD_Init
  480              	.LVL34:
- 216:USB_HOST/Target/usbh_conf.c ****   {
- 481              		.loc 1 216 6 view .LVU108
+ 215:USB_HOST/Target/usbh_conf.c ****   {
+ 481              		.loc 1 215 6 view .LVU108
  482 0036 40B9     		cbnz	r0, .L32
  483              	.L26:
- 221:USB_HOST/Target/usbh_conf.c ****   }
- 484              		.loc 1 221 3 is_stmt 1 view .LVU109
+ 220:USB_HOST/Target/usbh_conf.c ****   }
+ 484              		.loc 1 220 3 is_stmt 1 view .LVU109
  485 0038 0548     		ldr	r0, .L33
  486 003a FFF7FEFF 		bl	HAL_HCD_GetCurrentFrame
  487              	.LVL35:
@@ -799,15 +798,15 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  489 0040 2046     		mov	r0, r4
  490 0042 FFF7FEFF 		bl	USBH_LL_SetTimer
  491              	.LVL36:
- 224:USB_HOST/Target/usbh_conf.c **** }
- 492              		.loc 1 224 3 view .LVU110
- 493              		.loc 1 225 1 is_stmt 0 view .LVU111
+ 223:USB_HOST/Target/usbh_conf.c **** }
+ 492              		.loc 1 223 3 view .LVU110
+ 493              		.loc 1 224 1 is_stmt 0 view .LVU111
  494 0046 0020     		movs	r0, #0
  495 0048 10BD     		pop	{r4, pc}
  496              	.LVL37:
  497              	.L32:
- 218:USB_HOST/Target/usbh_conf.c ****   }
- 498              		.loc 1 218 5 is_stmt 1 view .LVU112
+ 217:USB_HOST/Target/usbh_conf.c ****   }
+ 498              		.loc 1 217 5 is_stmt 1 view .LVU112
  499 004a FFF7FEFF 		bl	Error_Handler
  500              	.LVL38:
  501 004e F3E7     		b	.L26
@@ -827,141 +826,141 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  517              	USBH_LL_GetSpeed:
  518              	.LVL39:
  519              	.LFB149:
- 226:USB_HOST/Target/usbh_conf.c **** 
- 227:USB_HOST/Target/usbh_conf.c **** /**
- 228:USB_HOST/Target/usbh_conf.c ****   * @brief  De-Initialize the low level portion of the host driver.
- 229:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 230:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
- 231:USB_HOST/Target/usbh_conf.c ****   */
- 232:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_DeInit(USBH_HandleTypeDef *phost)
- 233:USB_HOST/Target/usbh_conf.c **** {
- 234:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 235:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 236:USB_HOST/Target/usbh_conf.c **** 
-ARM GAS  /tmp/ccROToq2.s 			page 15
+ 225:USB_HOST/Target/usbh_conf.c **** 
+ 226:USB_HOST/Target/usbh_conf.c **** /**
+ 227:USB_HOST/Target/usbh_conf.c ****   * @brief  De-Initialize the low level portion of the host driver.
+ 228:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 229:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
+ 230:USB_HOST/Target/usbh_conf.c ****   */
+ 231:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_DeInit(USBH_HandleTypeDef *phost)
+ 232:USB_HOST/Target/usbh_conf.c **** {
+ 233:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 234:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 235:USB_HOST/Target/usbh_conf.c **** 
+ 236:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_DeInit(phost->pData);
+ARM GAS  /tmp/ccWCZXdv.s 			page 15
 
 
- 237:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_DeInit(phost->pData);
- 238:USB_HOST/Target/usbh_conf.c **** 
- 239:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
- 240:USB_HOST/Target/usbh_conf.c **** 
- 241:USB_HOST/Target/usbh_conf.c ****   return usb_status;
- 242:USB_HOST/Target/usbh_conf.c **** }
- 243:USB_HOST/Target/usbh_conf.c **** 
- 244:USB_HOST/Target/usbh_conf.c **** /**
- 245:USB_HOST/Target/usbh_conf.c ****   * @brief  Start the low level portion of the host driver.
- 246:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 247:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
- 248:USB_HOST/Target/usbh_conf.c ****   */
- 249:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_Start(USBH_HandleTypeDef *phost)
- 250:USB_HOST/Target/usbh_conf.c **** {
- 251:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 252:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 253:USB_HOST/Target/usbh_conf.c **** 
- 254:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_Start(phost->pData);
- 255:USB_HOST/Target/usbh_conf.c **** 
- 256:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
- 257:USB_HOST/Target/usbh_conf.c **** 
- 258:USB_HOST/Target/usbh_conf.c ****   return usb_status;
- 259:USB_HOST/Target/usbh_conf.c **** }
- 260:USB_HOST/Target/usbh_conf.c **** 
- 261:USB_HOST/Target/usbh_conf.c **** /**
- 262:USB_HOST/Target/usbh_conf.c ****   * @brief  Stop the low level portion of the host driver.
- 263:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 264:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
- 265:USB_HOST/Target/usbh_conf.c ****   */
- 266:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_Stop(USBH_HandleTypeDef *phost)
- 267:USB_HOST/Target/usbh_conf.c **** {
- 268:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 269:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 270:USB_HOST/Target/usbh_conf.c **** 
- 271:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_Stop(phost->pData);
- 272:USB_HOST/Target/usbh_conf.c **** 
- 273:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
- 274:USB_HOST/Target/usbh_conf.c **** 
- 275:USB_HOST/Target/usbh_conf.c ****   return usb_status;
- 276:USB_HOST/Target/usbh_conf.c **** }
- 277:USB_HOST/Target/usbh_conf.c **** 
- 278:USB_HOST/Target/usbh_conf.c **** /**
- 279:USB_HOST/Target/usbh_conf.c ****   * @brief  Return the USB host speed from the low level driver.
- 280:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 281:USB_HOST/Target/usbh_conf.c ****   * @retval USBH speeds
- 282:USB_HOST/Target/usbh_conf.c ****   */
- 283:USB_HOST/Target/usbh_conf.c **** USBH_SpeedTypeDef USBH_LL_GetSpeed(USBH_HandleTypeDef *phost)
- 284:USB_HOST/Target/usbh_conf.c **** {
- 520              		.loc 1 284 1 view -0
+ 237:USB_HOST/Target/usbh_conf.c **** 
+ 238:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
+ 239:USB_HOST/Target/usbh_conf.c **** 
+ 240:USB_HOST/Target/usbh_conf.c ****   return usb_status;
+ 241:USB_HOST/Target/usbh_conf.c **** }
+ 242:USB_HOST/Target/usbh_conf.c **** 
+ 243:USB_HOST/Target/usbh_conf.c **** /**
+ 244:USB_HOST/Target/usbh_conf.c ****   * @brief  Start the low level portion of the host driver.
+ 245:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 246:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
+ 247:USB_HOST/Target/usbh_conf.c ****   */
+ 248:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_Start(USBH_HandleTypeDef *phost)
+ 249:USB_HOST/Target/usbh_conf.c **** {
+ 250:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 251:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 252:USB_HOST/Target/usbh_conf.c **** 
+ 253:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_Start(phost->pData);
+ 254:USB_HOST/Target/usbh_conf.c **** 
+ 255:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
+ 256:USB_HOST/Target/usbh_conf.c **** 
+ 257:USB_HOST/Target/usbh_conf.c ****   return usb_status;
+ 258:USB_HOST/Target/usbh_conf.c **** }
+ 259:USB_HOST/Target/usbh_conf.c **** 
+ 260:USB_HOST/Target/usbh_conf.c **** /**
+ 261:USB_HOST/Target/usbh_conf.c ****   * @brief  Stop the low level portion of the host driver.
+ 262:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 263:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
+ 264:USB_HOST/Target/usbh_conf.c ****   */
+ 265:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_Stop(USBH_HandleTypeDef *phost)
+ 266:USB_HOST/Target/usbh_conf.c **** {
+ 267:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 268:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 269:USB_HOST/Target/usbh_conf.c **** 
+ 270:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_Stop(phost->pData);
+ 271:USB_HOST/Target/usbh_conf.c **** 
+ 272:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
+ 273:USB_HOST/Target/usbh_conf.c **** 
+ 274:USB_HOST/Target/usbh_conf.c ****   return usb_status;
+ 275:USB_HOST/Target/usbh_conf.c **** }
+ 276:USB_HOST/Target/usbh_conf.c **** 
+ 277:USB_HOST/Target/usbh_conf.c **** /**
+ 278:USB_HOST/Target/usbh_conf.c ****   * @brief  Return the USB host speed from the low level driver.
+ 279:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 280:USB_HOST/Target/usbh_conf.c ****   * @retval USBH speeds
+ 281:USB_HOST/Target/usbh_conf.c ****   */
+ 282:USB_HOST/Target/usbh_conf.c **** USBH_SpeedTypeDef USBH_LL_GetSpeed(USBH_HandleTypeDef *phost)
+ 283:USB_HOST/Target/usbh_conf.c **** {
+ 520              		.loc 1 283 1 view -0
  521              		.cfi_startproc
  522              		@ args = 0, pretend = 0, frame = 0
  523              		@ frame_needed = 0, uses_anonymous_args = 0
- 524              		.loc 1 284 1 is_stmt 0 view .LVU114
+ 524              		.loc 1 283 1 is_stmt 0 view .LVU114
  525 0000 08B5     		push	{r3, lr}
  526              	.LCFI11:
  527              		.cfi_def_cfa_offset 8
  528              		.cfi_offset 3, -8
-ARM GAS  /tmp/ccROToq2.s 			page 16
-
-
  529              		.cfi_offset 14, -4
- 285:USB_HOST/Target/usbh_conf.c ****   USBH_SpeedTypeDef speed = USBH_SPEED_FULL;
- 530              		.loc 1 285 3 is_stmt 1 view .LVU115
+ARM GAS  /tmp/ccWCZXdv.s 			page 16
+
+
+ 284:USB_HOST/Target/usbh_conf.c ****   USBH_SpeedTypeDef speed = USBH_SPEED_FULL;
+ 530              		.loc 1 284 3 is_stmt 1 view .LVU115
  531              	.LVL40:
- 286:USB_HOST/Target/usbh_conf.c **** 
- 287:USB_HOST/Target/usbh_conf.c ****   switch (HAL_HCD_GetCurrentSpeed(phost->pData))
- 532              		.loc 1 287 3 view .LVU116
- 533              		.loc 1 287 11 is_stmt 0 view .LVU117
+ 285:USB_HOST/Target/usbh_conf.c **** 
+ 286:USB_HOST/Target/usbh_conf.c ****   switch (HAL_HCD_GetCurrentSpeed(phost->pData))
+ 532              		.loc 1 286 3 view .LVU116
+ 533              		.loc 1 286 11 is_stmt 0 view .LVU117
  534 0002 D0F8D003 		ldr	r0, [r0, #976]
  535              	.LVL41:
- 536              		.loc 1 287 11 view .LVU118
+ 536              		.loc 1 286 11 view .LVU118
  537 0006 FFF7FEFF 		bl	HAL_HCD_GetCurrentSpeed
  538              	.LVL42:
- 539              		.loc 1 287 3 view .LVU119
+ 539              		.loc 1 286 3 view .LVU119
  540 000a 0128     		cmp	r0, #1
  541 000c 04D0     		beq	.L37
  542 000e 0228     		cmp	r0, #2
  543 0010 04D0     		beq	.L38
  544 0012 00B1     		cbz	r0, .L36
- 288:USB_HOST/Target/usbh_conf.c ****   {
- 289:USB_HOST/Target/usbh_conf.c ****   case 0 :
- 290:USB_HOST/Target/usbh_conf.c ****     speed = USBH_SPEED_HIGH;
- 291:USB_HOST/Target/usbh_conf.c ****     break;
- 292:USB_HOST/Target/usbh_conf.c **** 
- 293:USB_HOST/Target/usbh_conf.c ****   case 1 :
- 294:USB_HOST/Target/usbh_conf.c ****     speed = USBH_SPEED_FULL;
- 295:USB_HOST/Target/usbh_conf.c ****     break;
- 296:USB_HOST/Target/usbh_conf.c **** 
- 297:USB_HOST/Target/usbh_conf.c ****   case 2 :
- 298:USB_HOST/Target/usbh_conf.c ****     speed = USBH_SPEED_LOW;
- 299:USB_HOST/Target/usbh_conf.c ****     break;
- 300:USB_HOST/Target/usbh_conf.c **** 
- 301:USB_HOST/Target/usbh_conf.c ****   default:
- 302:USB_HOST/Target/usbh_conf.c ****    speed = USBH_SPEED_FULL;
- 545              		.loc 1 302 10 view .LVU120
+ 287:USB_HOST/Target/usbh_conf.c ****   {
+ 288:USB_HOST/Target/usbh_conf.c ****   case 0 :
+ 289:USB_HOST/Target/usbh_conf.c ****     speed = USBH_SPEED_HIGH;
+ 290:USB_HOST/Target/usbh_conf.c ****     break;
+ 291:USB_HOST/Target/usbh_conf.c **** 
+ 292:USB_HOST/Target/usbh_conf.c ****   case 1 :
+ 293:USB_HOST/Target/usbh_conf.c ****     speed = USBH_SPEED_FULL;
+ 294:USB_HOST/Target/usbh_conf.c ****     break;
+ 295:USB_HOST/Target/usbh_conf.c **** 
+ 296:USB_HOST/Target/usbh_conf.c ****   case 2 :
+ 297:USB_HOST/Target/usbh_conf.c ****     speed = USBH_SPEED_LOW;
+ 298:USB_HOST/Target/usbh_conf.c ****     break;
+ 299:USB_HOST/Target/usbh_conf.c **** 
+ 300:USB_HOST/Target/usbh_conf.c ****   default:
+ 301:USB_HOST/Target/usbh_conf.c ****    speed = USBH_SPEED_FULL;
+ 545              		.loc 1 301 10 view .LVU120
  546 0014 0120     		movs	r0, #1
  547              	.L36:
  548              	.LVL43:
- 303:USB_HOST/Target/usbh_conf.c ****     break;
- 304:USB_HOST/Target/usbh_conf.c ****   }
- 305:USB_HOST/Target/usbh_conf.c ****   return  speed;
- 549              		.loc 1 305 3 is_stmt 1 view .LVU121
- 306:USB_HOST/Target/usbh_conf.c **** }
- 550              		.loc 1 306 1 is_stmt 0 view .LVU122
+ 302:USB_HOST/Target/usbh_conf.c ****     break;
+ 303:USB_HOST/Target/usbh_conf.c ****   }
+ 304:USB_HOST/Target/usbh_conf.c ****   return  speed;
+ 549              		.loc 1 304 3 is_stmt 1 view .LVU121
+ 305:USB_HOST/Target/usbh_conf.c **** }
+ 550              		.loc 1 305 1 is_stmt 0 view .LVU122
  551 0016 08BD     		pop	{r3, pc}
  552              	.LVL44:
  553              	.L37:
- 294:USB_HOST/Target/usbh_conf.c ****     break;
- 554              		.loc 1 294 11 view .LVU123
+ 293:USB_HOST/Target/usbh_conf.c ****     break;
+ 554              		.loc 1 293 11 view .LVU123
  555 0018 0120     		movs	r0, #1
  556 001a FCE7     		b	.L36
  557              	.L38:
- 298:USB_HOST/Target/usbh_conf.c ****     break;
- 558              		.loc 1 298 11 view .LVU124
+ 297:USB_HOST/Target/usbh_conf.c ****     break;
+ 558              		.loc 1 297 11 view .LVU124
  559 001c 0220     		movs	r0, #2
  560 001e FAE7     		b	.L36
  561              		.cfi_endproc
-ARM GAS  /tmp/ccROToq2.s 			page 17
-
-
  562              	.LFE149:
+ARM GAS  /tmp/ccWCZXdv.s 			page 17
+
+
  564              		.section	.text.USBH_LL_GetLastXferSize,"ax",%progbits
  565              		.align	1
  566              		.global	USBH_LL_GetLastXferSize
@@ -972,56 +971,56 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  572              	USBH_LL_GetLastXferSize:
  573              	.LVL45:
  574              	.LFB151:
- 307:USB_HOST/Target/usbh_conf.c **** 
- 308:USB_HOST/Target/usbh_conf.c **** /**
- 309:USB_HOST/Target/usbh_conf.c ****   * @brief  Reset the Host port of the low level driver.
- 310:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 311:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
- 312:USB_HOST/Target/usbh_conf.c ****   */
- 313:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_ResetPort(USBH_HandleTypeDef *phost)
- 314:USB_HOST/Target/usbh_conf.c **** {
- 315:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 316:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 317:USB_HOST/Target/usbh_conf.c **** 
- 318:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_ResetPort(phost->pData);
- 319:USB_HOST/Target/usbh_conf.c **** 
- 320:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
- 321:USB_HOST/Target/usbh_conf.c **** 
- 322:USB_HOST/Target/usbh_conf.c ****   return usb_status;
- 323:USB_HOST/Target/usbh_conf.c **** }
- 324:USB_HOST/Target/usbh_conf.c **** 
- 325:USB_HOST/Target/usbh_conf.c **** /**
- 326:USB_HOST/Target/usbh_conf.c ****   * @brief  Return the last transferred packet size.
- 327:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 328:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
- 329:USB_HOST/Target/usbh_conf.c ****   * @retval Packet size
- 330:USB_HOST/Target/usbh_conf.c ****   */
- 331:USB_HOST/Target/usbh_conf.c **** uint32_t USBH_LL_GetLastXferSize(USBH_HandleTypeDef *phost, uint8_t pipe)
- 332:USB_HOST/Target/usbh_conf.c **** {
- 575              		.loc 1 332 1 is_stmt 1 view -0
+ 306:USB_HOST/Target/usbh_conf.c **** 
+ 307:USB_HOST/Target/usbh_conf.c **** /**
+ 308:USB_HOST/Target/usbh_conf.c ****   * @brief  Reset the Host port of the low level driver.
+ 309:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 310:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
+ 311:USB_HOST/Target/usbh_conf.c ****   */
+ 312:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_ResetPort(USBH_HandleTypeDef *phost)
+ 313:USB_HOST/Target/usbh_conf.c **** {
+ 314:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 315:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 316:USB_HOST/Target/usbh_conf.c **** 
+ 317:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_ResetPort(phost->pData);
+ 318:USB_HOST/Target/usbh_conf.c **** 
+ 319:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
+ 320:USB_HOST/Target/usbh_conf.c **** 
+ 321:USB_HOST/Target/usbh_conf.c ****   return usb_status;
+ 322:USB_HOST/Target/usbh_conf.c **** }
+ 323:USB_HOST/Target/usbh_conf.c **** 
+ 324:USB_HOST/Target/usbh_conf.c **** /**
+ 325:USB_HOST/Target/usbh_conf.c ****   * @brief  Return the last transferred packet size.
+ 326:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 327:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 328:USB_HOST/Target/usbh_conf.c ****   * @retval Packet size
+ 329:USB_HOST/Target/usbh_conf.c ****   */
+ 330:USB_HOST/Target/usbh_conf.c **** uint32_t USBH_LL_GetLastXferSize(USBH_HandleTypeDef *phost, uint8_t pipe)
+ 331:USB_HOST/Target/usbh_conf.c **** {
+ 575              		.loc 1 331 1 is_stmt 1 view -0
  576              		.cfi_startproc
  577              		@ args = 0, pretend = 0, frame = 0
  578              		@ frame_needed = 0, uses_anonymous_args = 0
- 579              		.loc 1 332 1 is_stmt 0 view .LVU126
+ 579              		.loc 1 331 1 is_stmt 0 view .LVU126
  580 0000 08B5     		push	{r3, lr}
  581              	.LCFI12:
  582              		.cfi_def_cfa_offset 8
  583              		.cfi_offset 3, -8
  584              		.cfi_offset 14, -4
- 333:USB_HOST/Target/usbh_conf.c ****   return HAL_HCD_HC_GetXferCount(phost->pData, pipe);
- 585              		.loc 1 333 3 is_stmt 1 view .LVU127
- 586              		.loc 1 333 10 is_stmt 0 view .LVU128
+ 332:USB_HOST/Target/usbh_conf.c ****   return HAL_HCD_HC_GetXferCount(phost->pData, pipe);
+ 585              		.loc 1 332 3 is_stmt 1 view .LVU127
+ 586              		.loc 1 332 10 is_stmt 0 view .LVU128
  587 0002 D0F8D003 		ldr	r0, [r0, #976]
  588              	.LVL46:
- 589              		.loc 1 333 10 view .LVU129
+ 589              		.loc 1 332 10 view .LVU129
  590 0006 FFF7FEFF 		bl	HAL_HCD_HC_GetXferCount
  591              	.LVL47:
- 334:USB_HOST/Target/usbh_conf.c **** }
- 592              		.loc 1 334 1 view .LVU130
-ARM GAS  /tmp/ccROToq2.s 			page 18
-
-
+ 333:USB_HOST/Target/usbh_conf.c **** }
+ 592              		.loc 1 333 1 view .LVU130
  593 000a 08BD     		pop	{r3, pc}
+ARM GAS  /tmp/ccWCZXdv.s 			page 18
+
+
  594              		.cfi_endproc
  595              	.LFE151:
  597              		.section	.text.USBH_LL_ClosePipe,"ax",%progbits
@@ -1034,66 +1033,66 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  605              	USBH_LL_ClosePipe:
  606              	.LVL48:
  607              	.LFB153:
- 335:USB_HOST/Target/usbh_conf.c **** 
- 336:USB_HOST/Target/usbh_conf.c **** /**
- 337:USB_HOST/Target/usbh_conf.c ****   * @brief  Open a pipe of the low level driver.
- 338:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 339:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
- 340:USB_HOST/Target/usbh_conf.c ****   * @param  epnum: Endpoint number
- 341:USB_HOST/Target/usbh_conf.c ****   * @param  dev_address: Device USB address
- 342:USB_HOST/Target/usbh_conf.c ****   * @param  speed: Device Speed
- 343:USB_HOST/Target/usbh_conf.c ****   * @param  ep_type: Endpoint type
- 344:USB_HOST/Target/usbh_conf.c ****   * @param  mps: Endpoint max packet size
- 345:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
- 346:USB_HOST/Target/usbh_conf.c ****   */
- 347:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_OpenPipe(USBH_HandleTypeDef *phost,
- 348:USB_HOST/Target/usbh_conf.c ****                                     uint8_t pipe,
- 349:USB_HOST/Target/usbh_conf.c ****                                     uint8_t epnum,
- 350:USB_HOST/Target/usbh_conf.c ****                                     uint8_t dev_address,
- 351:USB_HOST/Target/usbh_conf.c ****                                     uint8_t speed,
- 352:USB_HOST/Target/usbh_conf.c ****                                     uint8_t ep_type,
- 353:USB_HOST/Target/usbh_conf.c ****                                     uint16_t mps)
- 354:USB_HOST/Target/usbh_conf.c **** {
- 355:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 356:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 357:USB_HOST/Target/usbh_conf.c **** 
- 358:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_HC_Init(phost->pData, pipe, epnum,
- 359:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
- 360:USB_HOST/Target/usbh_conf.c **** 
- 361:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
- 362:USB_HOST/Target/usbh_conf.c **** 
- 363:USB_HOST/Target/usbh_conf.c ****   return usb_status;
- 364:USB_HOST/Target/usbh_conf.c **** }
- 365:USB_HOST/Target/usbh_conf.c **** 
- 366:USB_HOST/Target/usbh_conf.c **** /**
- 367:USB_HOST/Target/usbh_conf.c ****   * @brief  Close a pipe of the low level driver.
- 368:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 369:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
- 370:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
- 371:USB_HOST/Target/usbh_conf.c ****   */
- 372:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_ClosePipe(USBH_HandleTypeDef *phost, uint8_t pipe)
- 373:USB_HOST/Target/usbh_conf.c **** {
- 608              		.loc 1 373 1 is_stmt 1 view -0
+ 334:USB_HOST/Target/usbh_conf.c **** 
+ 335:USB_HOST/Target/usbh_conf.c **** /**
+ 336:USB_HOST/Target/usbh_conf.c ****   * @brief  Open a pipe of the low level driver.
+ 337:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 338:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 339:USB_HOST/Target/usbh_conf.c ****   * @param  epnum: Endpoint number
+ 340:USB_HOST/Target/usbh_conf.c ****   * @param  dev_address: Device USB address
+ 341:USB_HOST/Target/usbh_conf.c ****   * @param  speed: Device Speed
+ 342:USB_HOST/Target/usbh_conf.c ****   * @param  ep_type: Endpoint type
+ 343:USB_HOST/Target/usbh_conf.c ****   * @param  mps: Endpoint max packet size
+ 344:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
+ 345:USB_HOST/Target/usbh_conf.c ****   */
+ 346:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_OpenPipe(USBH_HandleTypeDef *phost,
+ 347:USB_HOST/Target/usbh_conf.c ****                                     uint8_t pipe,
+ 348:USB_HOST/Target/usbh_conf.c ****                                     uint8_t epnum,
+ 349:USB_HOST/Target/usbh_conf.c ****                                     uint8_t dev_address,
+ 350:USB_HOST/Target/usbh_conf.c ****                                     uint8_t speed,
+ 351:USB_HOST/Target/usbh_conf.c ****                                     uint8_t ep_type,
+ 352:USB_HOST/Target/usbh_conf.c ****                                     uint16_t mps)
+ 353:USB_HOST/Target/usbh_conf.c **** {
+ 354:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 355:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 356:USB_HOST/Target/usbh_conf.c **** 
+ 357:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_HC_Init(phost->pData, pipe, epnum,
+ 358:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
+ 359:USB_HOST/Target/usbh_conf.c **** 
+ 360:USB_HOST/Target/usbh_conf.c ****   usb_status = USBH_Get_USB_Status(hal_status);
+ 361:USB_HOST/Target/usbh_conf.c **** 
+ 362:USB_HOST/Target/usbh_conf.c ****   return usb_status;
+ 363:USB_HOST/Target/usbh_conf.c **** }
+ 364:USB_HOST/Target/usbh_conf.c **** 
+ 365:USB_HOST/Target/usbh_conf.c **** /**
+ 366:USB_HOST/Target/usbh_conf.c ****   * @brief  Close a pipe of the low level driver.
+ 367:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 368:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 369:USB_HOST/Target/usbh_conf.c ****   * @retval USBH status
+ 370:USB_HOST/Target/usbh_conf.c ****   */
+ 371:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_ClosePipe(USBH_HandleTypeDef *phost, uint8_t pipe)
+ 372:USB_HOST/Target/usbh_conf.c **** {
+ 608              		.loc 1 372 1 is_stmt 1 view -0
  609              		.cfi_startproc
  610              		@ args = 0, pretend = 0, frame = 0
  611              		@ frame_needed = 0, uses_anonymous_args = 0
  612              		@ link register save eliminated.
-ARM GAS  /tmp/ccROToq2.s 			page 19
+ 373:USB_HOST/Target/usbh_conf.c ****   /* Prevent unused argument(s) compilation warning */
+ARM GAS  /tmp/ccWCZXdv.s 			page 19
 
 
- 374:USB_HOST/Target/usbh_conf.c ****   /* Prevent unused argument(s) compilation warning */
- 375:USB_HOST/Target/usbh_conf.c ****   UNUSED(phost);
- 613              		.loc 1 375 3 view .LVU132
- 376:USB_HOST/Target/usbh_conf.c ****   UNUSED(pipe);
- 614              		.loc 1 376 3 view .LVU133
- 377:USB_HOST/Target/usbh_conf.c **** 
- 378:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
- 615              		.loc 1 378 3 view .LVU134
- 379:USB_HOST/Target/usbh_conf.c **** }
- 616              		.loc 1 379 1 is_stmt 0 view .LVU135
+ 374:USB_HOST/Target/usbh_conf.c ****   UNUSED(phost);
+ 613              		.loc 1 374 3 view .LVU132
+ 375:USB_HOST/Target/usbh_conf.c ****   UNUSED(pipe);
+ 614              		.loc 1 375 3 view .LVU133
+ 376:USB_HOST/Target/usbh_conf.c **** 
+ 377:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
+ 615              		.loc 1 377 3 view .LVU134
+ 378:USB_HOST/Target/usbh_conf.c **** }
+ 616              		.loc 1 378 1 is_stmt 0 view .LVU135
  617 0000 0020     		movs	r0, #0
  618              	.LVL49:
- 619              		.loc 1 379 1 view .LVU136
+ 619              		.loc 1 378 1 view .LVU136
  620 0002 7047     		bx	lr
  621              		.cfi_endproc
  622              	.LFE153:
@@ -1107,41 +1106,41 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  632              	USBH_LL_ActivatePipe:
  633              	.LVL50:
  634              	.LFB154:
- 380:USB_HOST/Target/usbh_conf.c **** 
- 381:USB_HOST/Target/usbh_conf.c **** /**
- 382:USB_HOST/Target/usbh_conf.c ****   * @brief  USBH_LL_ActivatePipe
- 383:USB_HOST/Target/usbh_conf.c ****   *         Activate a pipe of the Low Level Driver.
- 384:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 385:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
- 386:USB_HOST/Target/usbh_conf.c ****   * @retval USBH Status
- 387:USB_HOST/Target/usbh_conf.c ****   */
- 388:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_ActivatePipe(USBH_HandleTypeDef *phost, uint8_t pipe)
- 389:USB_HOST/Target/usbh_conf.c **** {
- 635              		.loc 1 389 1 is_stmt 1 view -0
+ 379:USB_HOST/Target/usbh_conf.c **** 
+ 380:USB_HOST/Target/usbh_conf.c **** /**
+ 381:USB_HOST/Target/usbh_conf.c ****   * @brief  USBH_LL_ActivatePipe
+ 382:USB_HOST/Target/usbh_conf.c ****   *         Activate a pipe of the Low Level Driver.
+ 383:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 384:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 385:USB_HOST/Target/usbh_conf.c ****   * @retval USBH Status
+ 386:USB_HOST/Target/usbh_conf.c ****   */
+ 387:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_ActivatePipe(USBH_HandleTypeDef *phost, uint8_t pipe)
+ 388:USB_HOST/Target/usbh_conf.c **** {
+ 635              		.loc 1 388 1 is_stmt 1 view -0
  636              		.cfi_startproc
  637              		@ args = 0, pretend = 0, frame = 0
  638              		@ frame_needed = 0, uses_anonymous_args = 0
  639              		@ link register save eliminated.
- 390:USB_HOST/Target/usbh_conf.c ****   /* Prevent unused argument(s) compilation warning */
- 391:USB_HOST/Target/usbh_conf.c ****   UNUSED(phost);
- 640              		.loc 1 391 3 view .LVU138
- 392:USB_HOST/Target/usbh_conf.c ****   UNUSED(pipe);
- 641              		.loc 1 392 3 view .LVU139
- 393:USB_HOST/Target/usbh_conf.c **** 
- 394:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
- 642              		.loc 1 394 3 view .LVU140
- 395:USB_HOST/Target/usbh_conf.c **** }
- 643              		.loc 1 395 1 is_stmt 0 view .LVU141
+ 389:USB_HOST/Target/usbh_conf.c ****   /* Prevent unused argument(s) compilation warning */
+ 390:USB_HOST/Target/usbh_conf.c ****   UNUSED(phost);
+ 640              		.loc 1 390 3 view .LVU138
+ 391:USB_HOST/Target/usbh_conf.c ****   UNUSED(pipe);
+ 641              		.loc 1 391 3 view .LVU139
+ 392:USB_HOST/Target/usbh_conf.c **** 
+ 393:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
+ 642              		.loc 1 393 3 view .LVU140
+ 394:USB_HOST/Target/usbh_conf.c **** }
+ 643              		.loc 1 394 1 is_stmt 0 view .LVU141
  644 0000 0020     		movs	r0, #0
  645              	.LVL51:
- 646              		.loc 1 395 1 view .LVU142
+ 646              		.loc 1 394 1 view .LVU142
  647 0002 7047     		bx	lr
  648              		.cfi_endproc
  649              	.LFE154:
-ARM GAS  /tmp/ccROToq2.s 			page 20
-
-
  651              		.section	.text.USBH_LL_GetURBState,"ax",%progbits
+ARM GAS  /tmp/ccWCZXdv.s 			page 20
+
+
  652              		.align	1
  653              		.global	USBH_LL_GetURBState
  654              		.syntax unified
@@ -1151,88 +1150,88 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  659              	USBH_LL_GetURBState:
  660              	.LVL52:
  661              	.LFB156:
- 396:USB_HOST/Target/usbh_conf.c **** 
- 397:USB_HOST/Target/usbh_conf.c **** /**
- 398:USB_HOST/Target/usbh_conf.c ****   * @brief  Submit a new URB to the low level driver.
- 399:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 400:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
- 401:USB_HOST/Target/usbh_conf.c ****   *         This parameter can be a value from 1 to 15
- 402:USB_HOST/Target/usbh_conf.c ****   * @param  direction : Channel number
- 403:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
- 404:USB_HOST/Target/usbh_conf.c ****   *           0 : Output
- 405:USB_HOST/Target/usbh_conf.c ****   *           1 : Input
- 406:USB_HOST/Target/usbh_conf.c ****   * @param  ep_type : Endpoint Type
- 407:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
- 408:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_CTRL: Control type
- 409:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_ISOC: Isochrounous type
- 410:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_BULK: Bulk type
- 411:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_INTR: Interrupt type
- 412:USB_HOST/Target/usbh_conf.c ****   * @param  token : Endpoint Type
- 413:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
- 414:USB_HOST/Target/usbh_conf.c ****   *            @arg 0: PID_SETUP
- 415:USB_HOST/Target/usbh_conf.c ****   *            @arg 1: PID_DATA
- 416:USB_HOST/Target/usbh_conf.c ****   * @param  pbuff : pointer to URB data
- 417:USB_HOST/Target/usbh_conf.c ****   * @param  length : Length of URB data
- 418:USB_HOST/Target/usbh_conf.c ****   * @param  do_ping : activate do ping protocol (for high speed only)
- 419:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
- 420:USB_HOST/Target/usbh_conf.c ****   *           0 : do ping inactive
- 421:USB_HOST/Target/usbh_conf.c ****   *           1 : do ping active
- 422:USB_HOST/Target/usbh_conf.c ****   * @retval Status
- 423:USB_HOST/Target/usbh_conf.c ****   */
- 424:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_SubmitURB(USBH_HandleTypeDef *phost, uint8_t pipe, uint8_t direction,
- 425:USB_HOST/Target/usbh_conf.c ****                                      uint8_t ep_type, uint8_t token, uint8_t *pbuff, uint16_t lengt
- 426:USB_HOST/Target/usbh_conf.c ****                                      uint8_t do_ping)
- 427:USB_HOST/Target/usbh_conf.c **** {
- 428:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 429:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 430:USB_HOST/Target/usbh_conf.c **** 
- 431:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_HC_SubmitRequest(phost->pData, pipe, direction ,
- 432:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
- 433:USB_HOST/Target/usbh_conf.c ****                                         do_ping);
- 434:USB_HOST/Target/usbh_conf.c ****   usb_status =  USBH_Get_USB_Status(hal_status);
- 435:USB_HOST/Target/usbh_conf.c **** 
- 436:USB_HOST/Target/usbh_conf.c ****   return usb_status;
- 437:USB_HOST/Target/usbh_conf.c **** }
- 438:USB_HOST/Target/usbh_conf.c **** 
- 439:USB_HOST/Target/usbh_conf.c **** /**
- 440:USB_HOST/Target/usbh_conf.c ****   * @brief  Get a URB state from the low level driver.
- 441:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 442:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
-ARM GAS  /tmp/ccROToq2.s 			page 21
+ 395:USB_HOST/Target/usbh_conf.c **** 
+ 396:USB_HOST/Target/usbh_conf.c **** /**
+ 397:USB_HOST/Target/usbh_conf.c ****   * @brief  Submit a new URB to the low level driver.
+ 398:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 399:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 400:USB_HOST/Target/usbh_conf.c ****   *         This parameter can be a value from 1 to 15
+ 401:USB_HOST/Target/usbh_conf.c ****   * @param  direction : Channel number
+ 402:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
+ 403:USB_HOST/Target/usbh_conf.c ****   *           0 : Output
+ 404:USB_HOST/Target/usbh_conf.c ****   *           1 : Input
+ 405:USB_HOST/Target/usbh_conf.c ****   * @param  ep_type : Endpoint Type
+ 406:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
+ 407:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_CTRL: Control type
+ 408:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_ISOC: Isochrounous type
+ 409:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_BULK: Bulk type
+ 410:USB_HOST/Target/usbh_conf.c ****   *            @arg EP_TYPE_INTR: Interrupt type
+ 411:USB_HOST/Target/usbh_conf.c ****   * @param  token : Endpoint Type
+ 412:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
+ 413:USB_HOST/Target/usbh_conf.c ****   *            @arg 0: PID_SETUP
+ 414:USB_HOST/Target/usbh_conf.c ****   *            @arg 1: PID_DATA
+ 415:USB_HOST/Target/usbh_conf.c ****   * @param  pbuff : pointer to URB data
+ 416:USB_HOST/Target/usbh_conf.c ****   * @param  length : Length of URB data
+ 417:USB_HOST/Target/usbh_conf.c ****   * @param  do_ping : activate do ping protocol (for high speed only)
+ 418:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
+ 419:USB_HOST/Target/usbh_conf.c ****   *           0 : do ping inactive
+ 420:USB_HOST/Target/usbh_conf.c ****   *           1 : do ping active
+ 421:USB_HOST/Target/usbh_conf.c ****   * @retval Status
+ 422:USB_HOST/Target/usbh_conf.c ****   */
+ 423:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_SubmitURB(USBH_HandleTypeDef *phost, uint8_t pipe, uint8_t direction,
+ 424:USB_HOST/Target/usbh_conf.c ****                                      uint8_t ep_type, uint8_t token, uint8_t *pbuff, uint16_t lengt
+ 425:USB_HOST/Target/usbh_conf.c ****                                      uint8_t do_ping)
+ 426:USB_HOST/Target/usbh_conf.c **** {
+ 427:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 428:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 429:USB_HOST/Target/usbh_conf.c **** 
+ 430:USB_HOST/Target/usbh_conf.c ****   hal_status = HAL_HCD_HC_SubmitRequest(phost->pData, pipe, direction ,
+ 431:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
+ 432:USB_HOST/Target/usbh_conf.c ****                                         do_ping);
+ 433:USB_HOST/Target/usbh_conf.c ****   usb_status =  USBH_Get_USB_Status(hal_status);
+ 434:USB_HOST/Target/usbh_conf.c **** 
+ 435:USB_HOST/Target/usbh_conf.c ****   return usb_status;
+ 436:USB_HOST/Target/usbh_conf.c **** }
+ 437:USB_HOST/Target/usbh_conf.c **** 
+ 438:USB_HOST/Target/usbh_conf.c **** /**
+ 439:USB_HOST/Target/usbh_conf.c ****   * @brief  Get a URB state from the low level driver.
+ 440:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 441:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 442:USB_HOST/Target/usbh_conf.c ****   *         This parameter can be a value from 1 to 15
+ARM GAS  /tmp/ccWCZXdv.s 			page 21
 
 
- 443:USB_HOST/Target/usbh_conf.c ****   *         This parameter can be a value from 1 to 15
- 444:USB_HOST/Target/usbh_conf.c ****   * @retval URB state
- 445:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
- 446:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_IDLE
- 447:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_DONE
- 448:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_NOTREADY
- 449:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_NYET
- 450:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_ERROR
- 451:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_STALL
- 452:USB_HOST/Target/usbh_conf.c ****   */
- 453:USB_HOST/Target/usbh_conf.c **** USBH_URBStateTypeDef USBH_LL_GetURBState(USBH_HandleTypeDef *phost, uint8_t pipe)
- 454:USB_HOST/Target/usbh_conf.c **** {
- 662              		.loc 1 454 1 is_stmt 1 view -0
+ 443:USB_HOST/Target/usbh_conf.c ****   * @retval URB state
+ 444:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
+ 445:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_IDLE
+ 446:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_DONE
+ 447:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_NOTREADY
+ 448:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_NYET
+ 449:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_ERROR
+ 450:USB_HOST/Target/usbh_conf.c ****   *            @arg URB_STALL
+ 451:USB_HOST/Target/usbh_conf.c ****   */
+ 452:USB_HOST/Target/usbh_conf.c **** USBH_URBStateTypeDef USBH_LL_GetURBState(USBH_HandleTypeDef *phost, uint8_t pipe)
+ 453:USB_HOST/Target/usbh_conf.c **** {
+ 662              		.loc 1 453 1 is_stmt 1 view -0
  663              		.cfi_startproc
  664              		@ args = 0, pretend = 0, frame = 0
  665              		@ frame_needed = 0, uses_anonymous_args = 0
- 666              		.loc 1 454 1 is_stmt 0 view .LVU144
+ 666              		.loc 1 453 1 is_stmt 0 view .LVU144
  667 0000 08B5     		push	{r3, lr}
  668              	.LCFI13:
  669              		.cfi_def_cfa_offset 8
  670              		.cfi_offset 3, -8
  671              		.cfi_offset 14, -4
- 455:USB_HOST/Target/usbh_conf.c ****   return (USBH_URBStateTypeDef)HAL_HCD_HC_GetURBState (phost->pData, pipe);
- 672              		.loc 1 455 3 is_stmt 1 view .LVU145
- 673              		.loc 1 455 32 is_stmt 0 view .LVU146
+ 454:USB_HOST/Target/usbh_conf.c ****   return (USBH_URBStateTypeDef)HAL_HCD_HC_GetURBState (phost->pData, pipe);
+ 672              		.loc 1 454 3 is_stmt 1 view .LVU145
+ 673              		.loc 1 454 32 is_stmt 0 view .LVU146
  674 0002 D0F8D003 		ldr	r0, [r0, #976]
  675              	.LVL53:
- 676              		.loc 1 455 32 view .LVU147
+ 676              		.loc 1 454 32 view .LVU147
  677 0006 FFF7FEFF 		bl	HAL_HCD_HC_GetURBState
  678              	.LVL54:
- 456:USB_HOST/Target/usbh_conf.c **** }
- 679              		.loc 1 456 1 view .LVU148
+ 455:USB_HOST/Target/usbh_conf.c **** }
+ 679              		.loc 1 455 1 view .LVU148
  680 000a 08BD     		pop	{r3, pc}
  681              		.cfi_endproc
  682              	.LFE156:
@@ -1246,799 +1245,797 @@ ARM GAS  /tmp/ccROToq2.s 			page 1
  692              	USBH_LL_DriverVBUS:
  693              	.LVL55:
  694              	.LFB157:
- 457:USB_HOST/Target/usbh_conf.c **** 
- 458:USB_HOST/Target/usbh_conf.c **** /**
- 459:USB_HOST/Target/usbh_conf.c ****   * @brief  Drive VBUS.
- 460:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 461:USB_HOST/Target/usbh_conf.c ****   * @param  state : VBUS state
- 462:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
- 463:USB_HOST/Target/usbh_conf.c ****   *           0 : VBUS Inactive
- 464:USB_HOST/Target/usbh_conf.c ****   *           1 : VBUS Active
- 465:USB_HOST/Target/usbh_conf.c ****   * @retval Status
- 466:USB_HOST/Target/usbh_conf.c ****   */
- 467:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_DriverVBUS(USBH_HandleTypeDef *phost, uint8_t state)
- 468:USB_HOST/Target/usbh_conf.c **** {
-ARM GAS  /tmp/ccROToq2.s 			page 22
+ 456:USB_HOST/Target/usbh_conf.c **** 
+ 457:USB_HOST/Target/usbh_conf.c **** /**
+ 458:USB_HOST/Target/usbh_conf.c ****   * @brief  Drive VBUS.
+ 459:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 460:USB_HOST/Target/usbh_conf.c ****   * @param  state : VBUS state
+ 461:USB_HOST/Target/usbh_conf.c ****   *          This parameter can be one of the these values:
+ 462:USB_HOST/Target/usbh_conf.c ****   *           0 : VBUS Inactive
+ 463:USB_HOST/Target/usbh_conf.c ****   *           1 : VBUS Active
+ 464:USB_HOST/Target/usbh_conf.c ****   * @retval Status
+ 465:USB_HOST/Target/usbh_conf.c ****   */
+ 466:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_DriverVBUS(USBH_HandleTypeDef *phost, uint8_t state)
+ 467:USB_HOST/Target/usbh_conf.c **** {
+ 695              		.loc 1 467 1 is_stmt 1 view -0
+ARM GAS  /tmp/ccWCZXdv.s 			page 22
 
 
- 695              		.loc 1 468 1 is_stmt 1 view -0
  696              		.cfi_startproc
  697              		@ args = 0, pretend = 0, frame = 0
  698              		@ frame_needed = 0, uses_anonymous_args = 0
- 699              		.loc 1 468 1 is_stmt 0 view .LVU150
+ 699              		.loc 1 467 1 is_stmt 0 view .LVU150
  700 0000 08B5     		push	{r3, lr}
  701              	.LCFI14:
  702              		.cfi_def_cfa_offset 8
  703              		.cfi_offset 3, -8
  704              		.cfi_offset 14, -4
- 469:USB_HOST/Target/usbh_conf.c ****   if (phost->id == HOST_FS) {
- 705              		.loc 1 469 3 is_stmt 1 view .LVU151
- 706              		.loc 1 469 12 is_stmt 0 view .LVU152
- 707 0002 90F8CC33 		ldrb	r3, [r0, #972]	@ zero_extendqisi2
- 708              		.loc 1 469 6 view .LVU153
- 709 0006 012B     		cmp	r3, #1
- 710 0008 04D0     		beq	.L50
- 711              	.LVL56:
- 712              	.L48:
- 470:USB_HOST/Target/usbh_conf.c ****     MX_DriverVbusFS(state);
- 471:USB_HOST/Target/usbh_conf.c ****   }
+ 468:USB_HOST/Target/usbh_conf.c **** 
+ 469:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN 0 */
+ 470:USB_HOST/Target/usbh_conf.c **** 
+ 471:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END 0*/
  472:USB_HOST/Target/usbh_conf.c **** 
- 473:USB_HOST/Target/usbh_conf.c ****   /* USER CODE BEGIN 0 */
- 474:USB_HOST/Target/usbh_conf.c **** 
- 475:USB_HOST/Target/usbh_conf.c ****   /* USER CODE END 0*/
- 476:USB_HOST/Target/usbh_conf.c **** 
- 477:USB_HOST/Target/usbh_conf.c ****   HAL_Delay(200);
- 713              		.loc 1 477 3 is_stmt 1 view .LVU154
- 714 000a C820     		movs	r0, #200
- 715 000c FFF7FEFF 		bl	HAL_Delay
- 716              	.LVL57:
- 478:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
- 717              		.loc 1 478 3 view .LVU155
- 479:USB_HOST/Target/usbh_conf.c **** }
- 718              		.loc 1 479 1 is_stmt 0 view .LVU156
- 719 0010 0020     		movs	r0, #0
- 720 0012 08BD     		pop	{r3, pc}
- 721              	.LVL58:
- 722              	.L50:
- 470:USB_HOST/Target/usbh_conf.c ****     MX_DriverVbusFS(state);
- 723              		.loc 1 470 5 is_stmt 1 view .LVU157
- 724 0014 0846     		mov	r0, r1
- 725              	.LVL59:
- 470:USB_HOST/Target/usbh_conf.c ****     MX_DriverVbusFS(state);
- 726              		.loc 1 470 5 is_stmt 0 view .LVU158
- 727 0016 FFF7FEFF 		bl	MX_DriverVbusFS
- 728              	.LVL60:
- 470:USB_HOST/Target/usbh_conf.c ****     MX_DriverVbusFS(state);
- 729              		.loc 1 470 5 view .LVU159
- 730 001a F6E7     		b	.L48
- 731              		.cfi_endproc
- 732              	.LFE157:
- 734              		.section	.text.USBH_LL_SetToggle,"ax",%progbits
- 735              		.align	1
- 736              		.global	USBH_LL_SetToggle
- 737              		.syntax unified
- 738              		.thumb
-ARM GAS  /tmp/ccROToq2.s 			page 23
-
-
- 739              		.thumb_func
- 740              		.fpu fpv4-sp-d16
- 742              	USBH_LL_SetToggle:
- 743              	.LVL61:
- 744              	.LFB158:
+ 473:USB_HOST/Target/usbh_conf.c ****   if (phost->id == HOST_FS)
+ 705              		.loc 1 473 3 is_stmt 1 view .LVU151
+ 474:USB_HOST/Target/usbh_conf.c ****   {
+ 475:USB_HOST/Target/usbh_conf.c ****     if (state == 0)
+ 476:USB_HOST/Target/usbh_conf.c ****     {
+ 477:USB_HOST/Target/usbh_conf.c ****       /* Drive high Charge pump */
+ 478:USB_HOST/Target/usbh_conf.c ****       /* ToDo: Add IOE driver control */
+ 479:USB_HOST/Target/usbh_conf.c ****       /* USER CODE BEGIN DRIVE_HIGH_CHARGE_FOR_FS */
  480:USB_HOST/Target/usbh_conf.c **** 
- 481:USB_HOST/Target/usbh_conf.c **** /**
- 482:USB_HOST/Target/usbh_conf.c ****   * @brief  Set toggle for a pipe.
- 483:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 484:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
- 485:USB_HOST/Target/usbh_conf.c ****   * @param  toggle: toggle (0/1)
- 486:USB_HOST/Target/usbh_conf.c ****   * @retval Status
- 487:USB_HOST/Target/usbh_conf.c ****   */
- 488:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_SetToggle(USBH_HandleTypeDef *phost, uint8_t pipe, uint8_t toggle)
- 489:USB_HOST/Target/usbh_conf.c **** {
- 745              		.loc 1 489 1 is_stmt 1 view -0
- 746              		.cfi_startproc
- 747              		@ args = 0, pretend = 0, frame = 0
- 748              		@ frame_needed = 0, uses_anonymous_args = 0
- 749              		@ link register save eliminated.
- 490:USB_HOST/Target/usbh_conf.c ****   HCD_HandleTypeDef *pHandle;
- 750              		.loc 1 490 3 view .LVU161
- 491:USB_HOST/Target/usbh_conf.c ****   pHandle = phost->pData;
- 751              		.loc 1 491 3 view .LVU162
- 752              		.loc 1 491 11 is_stmt 0 view .LVU163
- 753 0000 D0F8D033 		ldr	r3, [r0, #976]
- 754              	.LVL62:
- 492:USB_HOST/Target/usbh_conf.c **** 
- 493:USB_HOST/Target/usbh_conf.c ****   if(pHandle->hc[pipe].ep_is_in)
- 755              		.loc 1 493 3 is_stmt 1 view .LVU164
- 756              		.loc 1 493 23 is_stmt 0 view .LVU165
- 757 0004 C1EB0110 		rsb	r0, r1, r1, lsl #4
- 758              	.LVL63:
- 759              		.loc 1 493 23 view .LVU166
- 760 0008 03EB8000 		add	r0, r3, r0, lsl #2
- 761 000c C07D     		ldrb	r0, [r0, #23]	@ zero_extendqisi2
- 762              		.loc 1 493 5 view .LVU167
- 763 000e 38B1     		cbz	r0, .L52
- 494:USB_HOST/Target/usbh_conf.c ****   {
- 495:USB_HOST/Target/usbh_conf.c ****     pHandle->hc[pipe].toggle_in = toggle;
- 764              		.loc 1 495 5 is_stmt 1 view .LVU168
- 765              		.loc 1 495 33 is_stmt 0 view .LVU169
- 766 0010 C1EB0111 		rsb	r1, r1, r1, lsl #4
- 767              	.LVL64:
- 768              		.loc 1 495 33 view .LVU170
- 769 0014 03EB8101 		add	r1, r3, r1, lsl #2
- 770 0018 81F83C20 		strb	r2, [r1, #60]
- 771              	.L53:
- 496:USB_HOST/Target/usbh_conf.c ****   }
- 497:USB_HOST/Target/usbh_conf.c ****   else
- 498:USB_HOST/Target/usbh_conf.c ****   {
- 499:USB_HOST/Target/usbh_conf.c ****     pHandle->hc[pipe].toggle_out = toggle;
- 500:USB_HOST/Target/usbh_conf.c ****   }
- 501:USB_HOST/Target/usbh_conf.c **** 
- 502:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
- 772              		.loc 1 502 3 is_stmt 1 view .LVU171
- 503:USB_HOST/Target/usbh_conf.c **** }
-ARM GAS  /tmp/ccROToq2.s 			page 24
+ 481:USB_HOST/Target/usbh_conf.c ****       /* USER CODE END DRIVE_HIGH_CHARGE_FOR_FS */
+ 482:USB_HOST/Target/usbh_conf.c ****     }
+ 483:USB_HOST/Target/usbh_conf.c ****     else
+ 484:USB_HOST/Target/usbh_conf.c ****     {
+ 485:USB_HOST/Target/usbh_conf.c ****       /* Drive low Charge pump */
+ 486:USB_HOST/Target/usbh_conf.c ****       /* ToDo: Add IOE driver control */
+ 487:USB_HOST/Target/usbh_conf.c ****       /* USER CODE BEGIN DRIVE_LOW_CHARGE_FOR_FS */
+ 488:USB_HOST/Target/usbh_conf.c **** 
+ 489:USB_HOST/Target/usbh_conf.c ****       /* USER CODE END DRIVE_LOW_CHARGE_FOR_FS */
+ 490:USB_HOST/Target/usbh_conf.c ****     }
+ 706              		.loc 1 490 5 view .LVU152
+ 491:USB_HOST/Target/usbh_conf.c ****   }
+ 492:USB_HOST/Target/usbh_conf.c ****   HAL_Delay(200);
+ 707              		.loc 1 492 3 view .LVU153
+ 708 0002 C820     		movs	r0, #200
+ 709              	.LVL56:
+ 710              		.loc 1 492 3 is_stmt 0 view .LVU154
+ 711 0004 FFF7FEFF 		bl	HAL_Delay
+ 712              	.LVL57:
+ 493:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
+ 713              		.loc 1 493 3 is_stmt 1 view .LVU155
+ 494:USB_HOST/Target/usbh_conf.c **** }
+ 714              		.loc 1 494 1 is_stmt 0 view .LVU156
+ 715 0008 0020     		movs	r0, #0
+ 716 000a 08BD     		pop	{r3, pc}
+ 717              		.cfi_endproc
+ 718              	.LFE157:
+ 720              		.section	.text.USBH_LL_SetToggle,"ax",%progbits
+ 721              		.align	1
+ 722              		.global	USBH_LL_SetToggle
+ 723              		.syntax unified
+ 724              		.thumb
+ 725              		.thumb_func
+ 726              		.fpu fpv4-sp-d16
+ARM GAS  /tmp/ccWCZXdv.s 			page 23
 
 
- 773              		.loc 1 503 1 is_stmt 0 view .LVU172
- 774 001c 0020     		movs	r0, #0
- 775 001e 7047     		bx	lr
- 776              	.LVL65:
- 777              	.L52:
- 499:USB_HOST/Target/usbh_conf.c ****   }
- 778              		.loc 1 499 5 is_stmt 1 view .LVU173
- 499:USB_HOST/Target/usbh_conf.c ****   }
- 779              		.loc 1 499 34 is_stmt 0 view .LVU174
- 780 0020 C1EB0111 		rsb	r1, r1, r1, lsl #4
- 781              	.LVL66:
- 499:USB_HOST/Target/usbh_conf.c ****   }
- 782              		.loc 1 499 34 view .LVU175
- 783 0024 03EB8101 		add	r1, r3, r1, lsl #2
- 784 0028 81F83D20 		strb	r2, [r1, #61]
- 785 002c F6E7     		b	.L53
- 786              		.cfi_endproc
- 787              	.LFE158:
- 789              		.section	.text.USBH_LL_GetToggle,"ax",%progbits
- 790              		.align	1
- 791              		.global	USBH_LL_GetToggle
- 792              		.syntax unified
- 793              		.thumb
- 794              		.thumb_func
- 795              		.fpu fpv4-sp-d16
- 797              	USBH_LL_GetToggle:
- 798              	.LVL67:
- 799              	.LFB159:
- 504:USB_HOST/Target/usbh_conf.c **** 
- 505:USB_HOST/Target/usbh_conf.c **** /**
- 506:USB_HOST/Target/usbh_conf.c ****   * @brief  Return the current toggle of a pipe.
- 507:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
- 508:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
- 509:USB_HOST/Target/usbh_conf.c ****   * @retval toggle (0/1)
- 510:USB_HOST/Target/usbh_conf.c ****   */
- 511:USB_HOST/Target/usbh_conf.c **** uint8_t USBH_LL_GetToggle(USBH_HandleTypeDef *phost, uint8_t pipe)
- 512:USB_HOST/Target/usbh_conf.c **** {
- 800              		.loc 1 512 1 is_stmt 1 view -0
- 801              		.cfi_startproc
- 802              		@ args = 0, pretend = 0, frame = 0
- 803              		@ frame_needed = 0, uses_anonymous_args = 0
- 804              		@ link register save eliminated.
- 513:USB_HOST/Target/usbh_conf.c ****   uint8_t toggle = 0;
- 805              		.loc 1 513 3 view .LVU177
- 514:USB_HOST/Target/usbh_conf.c ****   HCD_HandleTypeDef *pHandle;
- 806              		.loc 1 514 3 view .LVU178
- 515:USB_HOST/Target/usbh_conf.c ****   pHandle = phost->pData;
- 807              		.loc 1 515 3 view .LVU179
- 808              		.loc 1 515 11 is_stmt 0 view .LVU180
- 809 0000 D0F8D033 		ldr	r3, [r0, #976]
- 810              	.LVL68:
+ 728              	USBH_LL_SetToggle:
+ 729              	.LVL58:
+ 730              	.LFB158:
+ 495:USB_HOST/Target/usbh_conf.c **** 
+ 496:USB_HOST/Target/usbh_conf.c **** /**
+ 497:USB_HOST/Target/usbh_conf.c ****   * @brief  Set toggle for a pipe.
+ 498:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 499:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 500:USB_HOST/Target/usbh_conf.c ****   * @param  toggle: toggle (0/1)
+ 501:USB_HOST/Target/usbh_conf.c ****   * @retval Status
+ 502:USB_HOST/Target/usbh_conf.c ****   */
+ 503:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_LL_SetToggle(USBH_HandleTypeDef *phost, uint8_t pipe, uint8_t toggle)
+ 504:USB_HOST/Target/usbh_conf.c **** {
+ 731              		.loc 1 504 1 is_stmt 1 view -0
+ 732              		.cfi_startproc
+ 733              		@ args = 0, pretend = 0, frame = 0
+ 734              		@ frame_needed = 0, uses_anonymous_args = 0
+ 735              		@ link register save eliminated.
+ 505:USB_HOST/Target/usbh_conf.c ****   HCD_HandleTypeDef *pHandle;
+ 736              		.loc 1 505 3 view .LVU158
+ 506:USB_HOST/Target/usbh_conf.c ****   pHandle = phost->pData;
+ 737              		.loc 1 506 3 view .LVU159
+ 738              		.loc 1 506 11 is_stmt 0 view .LVU160
+ 739 0000 D0F8D033 		ldr	r3, [r0, #976]
+ 740              	.LVL59:
+ 507:USB_HOST/Target/usbh_conf.c **** 
+ 508:USB_HOST/Target/usbh_conf.c ****   if(pHandle->hc[pipe].ep_is_in)
+ 741              		.loc 1 508 3 is_stmt 1 view .LVU161
+ 742              		.loc 1 508 23 is_stmt 0 view .LVU162
+ 743 0004 C1EB0110 		rsb	r0, r1, r1, lsl #4
+ 744              	.LVL60:
+ 745              		.loc 1 508 23 view .LVU163
+ 746 0008 03EB8000 		add	r0, r3, r0, lsl #2
+ 747 000c C07D     		ldrb	r0, [r0, #23]	@ zero_extendqisi2
+ 748              		.loc 1 508 5 view .LVU164
+ 749 000e 38B1     		cbz	r0, .L50
+ 509:USB_HOST/Target/usbh_conf.c ****   {
+ 510:USB_HOST/Target/usbh_conf.c ****     pHandle->hc[pipe].toggle_in = toggle;
+ 750              		.loc 1 510 5 is_stmt 1 view .LVU165
+ 751              		.loc 1 510 33 is_stmt 0 view .LVU166
+ 752 0010 C1EB0111 		rsb	r1, r1, r1, lsl #4
+ 753              	.LVL61:
+ 754              		.loc 1 510 33 view .LVU167
+ 755 0014 03EB8101 		add	r1, r3, r1, lsl #2
+ 756 0018 81F83C20 		strb	r2, [r1, #60]
+ 757              	.L51:
+ 511:USB_HOST/Target/usbh_conf.c ****   }
+ 512:USB_HOST/Target/usbh_conf.c ****   else
+ 513:USB_HOST/Target/usbh_conf.c ****   {
+ 514:USB_HOST/Target/usbh_conf.c ****     pHandle->hc[pipe].toggle_out = toggle;
+ 515:USB_HOST/Target/usbh_conf.c ****   }
  516:USB_HOST/Target/usbh_conf.c **** 
- 517:USB_HOST/Target/usbh_conf.c ****   if(pHandle->hc[pipe].ep_is_in)
- 811              		.loc 1 517 3 is_stmt 1 view .LVU181
- 812              		.loc 1 517 23 is_stmt 0 view .LVU182
- 813 0004 C1EB0112 		rsb	r2, r1, r1, lsl #4
- 814 0008 03EB8202 		add	r2, r3, r2, lsl #2
-ARM GAS  /tmp/ccROToq2.s 			page 25
+ 517:USB_HOST/Target/usbh_conf.c ****   return USBH_OK;
+ 758              		.loc 1 517 3 is_stmt 1 view .LVU168
+ 518:USB_HOST/Target/usbh_conf.c **** }
+ 759              		.loc 1 518 1 is_stmt 0 view .LVU169
+ 760 001c 0020     		movs	r0, #0
+ARM GAS  /tmp/ccWCZXdv.s 			page 24
 
 
- 815 000c D27D     		ldrb	r2, [r2, #23]	@ zero_extendqisi2
- 816              		.loc 1 517 5 view .LVU183
- 817 000e 32B1     		cbz	r2, .L55
- 518:USB_HOST/Target/usbh_conf.c ****   {
- 519:USB_HOST/Target/usbh_conf.c ****     toggle = pHandle->hc[pipe].toggle_in;
- 818              		.loc 1 519 5 is_stmt 1 view .LVU184
- 819              		.loc 1 519 12 is_stmt 0 view .LVU185
- 820 0010 C1EB0111 		rsb	r1, r1, r1, lsl #4
- 821              	.LVL69:
- 822              		.loc 1 519 12 view .LVU186
- 823 0014 03EB8101 		add	r1, r3, r1, lsl #2
- 824 0018 91F83C00 		ldrb	r0, [r1, #60]	@ zero_extendqisi2
- 825              	.LVL70:
- 826              		.loc 1 519 12 view .LVU187
- 827 001c 7047     		bx	lr
- 828              	.LVL71:
- 829              	.L55:
- 520:USB_HOST/Target/usbh_conf.c ****   }
- 521:USB_HOST/Target/usbh_conf.c ****   else
- 522:USB_HOST/Target/usbh_conf.c ****   {
- 523:USB_HOST/Target/usbh_conf.c ****     toggle = pHandle->hc[pipe].toggle_out;
- 830              		.loc 1 523 5 is_stmt 1 view .LVU188
- 831              		.loc 1 523 12 is_stmt 0 view .LVU189
- 832 001e C1EB0111 		rsb	r1, r1, r1, lsl #4
- 833              	.LVL72:
- 834              		.loc 1 523 12 view .LVU190
- 835 0022 03EB8101 		add	r1, r3, r1, lsl #2
- 836 0026 91F83D00 		ldrb	r0, [r1, #61]	@ zero_extendqisi2
- 837              	.LVL73:
- 524:USB_HOST/Target/usbh_conf.c ****   }
- 525:USB_HOST/Target/usbh_conf.c ****   return toggle;
- 838              		.loc 1 525 3 is_stmt 1 view .LVU191
- 526:USB_HOST/Target/usbh_conf.c **** }
- 839              		.loc 1 526 1 is_stmt 0 view .LVU192
- 840 002a 7047     		bx	lr
- 841              		.cfi_endproc
- 842              	.LFE159:
- 844              		.section	.text.USBH_Delay,"ax",%progbits
- 845              		.align	1
- 846              		.global	USBH_Delay
- 847              		.syntax unified
- 848              		.thumb
- 849              		.thumb_func
- 850              		.fpu fpv4-sp-d16
- 852              	USBH_Delay:
- 853              	.LVL74:
- 854              	.LFB160:
- 527:USB_HOST/Target/usbh_conf.c **** 
- 528:USB_HOST/Target/usbh_conf.c **** /**
- 529:USB_HOST/Target/usbh_conf.c ****   * @brief  Delay routine for the USB Host Library
- 530:USB_HOST/Target/usbh_conf.c ****   * @param  Delay: Delay in ms
- 531:USB_HOST/Target/usbh_conf.c ****   * @retval None
- 532:USB_HOST/Target/usbh_conf.c ****   */
- 533:USB_HOST/Target/usbh_conf.c **** void USBH_Delay(uint32_t Delay)
- 534:USB_HOST/Target/usbh_conf.c **** {
- 855              		.loc 1 534 1 is_stmt 1 view -0
- 856              		.cfi_startproc
-ARM GAS  /tmp/ccROToq2.s 			page 26
+ 761 001e 7047     		bx	lr
+ 762              	.LVL62:
+ 763              	.L50:
+ 514:USB_HOST/Target/usbh_conf.c ****   }
+ 764              		.loc 1 514 5 is_stmt 1 view .LVU170
+ 514:USB_HOST/Target/usbh_conf.c ****   }
+ 765              		.loc 1 514 34 is_stmt 0 view .LVU171
+ 766 0020 C1EB0111 		rsb	r1, r1, r1, lsl #4
+ 767              	.LVL63:
+ 514:USB_HOST/Target/usbh_conf.c ****   }
+ 768              		.loc 1 514 34 view .LVU172
+ 769 0024 03EB8101 		add	r1, r3, r1, lsl #2
+ 770 0028 81F83D20 		strb	r2, [r1, #61]
+ 771 002c F6E7     		b	.L51
+ 772              		.cfi_endproc
+ 773              	.LFE158:
+ 775              		.section	.text.USBH_LL_GetToggle,"ax",%progbits
+ 776              		.align	1
+ 777              		.global	USBH_LL_GetToggle
+ 778              		.syntax unified
+ 779              		.thumb
+ 780              		.thumb_func
+ 781              		.fpu fpv4-sp-d16
+ 783              	USBH_LL_GetToggle:
+ 784              	.LVL64:
+ 785              	.LFB159:
+ 519:USB_HOST/Target/usbh_conf.c **** 
+ 520:USB_HOST/Target/usbh_conf.c **** /**
+ 521:USB_HOST/Target/usbh_conf.c ****   * @brief  Return the current toggle of a pipe.
+ 522:USB_HOST/Target/usbh_conf.c ****   * @param  phost: Host handle
+ 523:USB_HOST/Target/usbh_conf.c ****   * @param  pipe: Pipe index
+ 524:USB_HOST/Target/usbh_conf.c ****   * @retval toggle (0/1)
+ 525:USB_HOST/Target/usbh_conf.c ****   */
+ 526:USB_HOST/Target/usbh_conf.c **** uint8_t USBH_LL_GetToggle(USBH_HandleTypeDef *phost, uint8_t pipe)
+ 527:USB_HOST/Target/usbh_conf.c **** {
+ 786              		.loc 1 527 1 is_stmt 1 view -0
+ 787              		.cfi_startproc
+ 788              		@ args = 0, pretend = 0, frame = 0
+ 789              		@ frame_needed = 0, uses_anonymous_args = 0
+ 790              		@ link register save eliminated.
+ 528:USB_HOST/Target/usbh_conf.c ****   uint8_t toggle = 0;
+ 791              		.loc 1 528 3 view .LVU174
+ 529:USB_HOST/Target/usbh_conf.c ****   HCD_HandleTypeDef *pHandle;
+ 792              		.loc 1 529 3 view .LVU175
+ 530:USB_HOST/Target/usbh_conf.c ****   pHandle = phost->pData;
+ 793              		.loc 1 530 3 view .LVU176
+ 794              		.loc 1 530 11 is_stmt 0 view .LVU177
+ 795 0000 D0F8D033 		ldr	r3, [r0, #976]
+ 796              	.LVL65:
+ 531:USB_HOST/Target/usbh_conf.c **** 
+ 532:USB_HOST/Target/usbh_conf.c ****   if(pHandle->hc[pipe].ep_is_in)
+ 797              		.loc 1 532 3 is_stmt 1 view .LVU178
+ 798              		.loc 1 532 23 is_stmt 0 view .LVU179
+ 799 0004 C1EB0112 		rsb	r2, r1, r1, lsl #4
+ 800 0008 03EB8202 		add	r2, r3, r2, lsl #2
+ 801 000c D27D     		ldrb	r2, [r2, #23]	@ zero_extendqisi2
+ 802              		.loc 1 532 5 view .LVU180
+ARM GAS  /tmp/ccWCZXdv.s 			page 25
 
 
- 857              		@ args = 0, pretend = 0, frame = 0
- 858              		@ frame_needed = 0, uses_anonymous_args = 0
- 859              		.loc 1 534 1 is_stmt 0 view .LVU194
- 860 0000 08B5     		push	{r3, lr}
- 861              	.LCFI15:
- 862              		.cfi_def_cfa_offset 8
- 863              		.cfi_offset 3, -8
- 864              		.cfi_offset 14, -4
- 535:USB_HOST/Target/usbh_conf.c ****   HAL_Delay(Delay);
- 865              		.loc 1 535 3 is_stmt 1 view .LVU195
- 866 0002 FFF7FEFF 		bl	HAL_Delay
- 867              	.LVL75:
- 536:USB_HOST/Target/usbh_conf.c **** }
- 868              		.loc 1 536 1 is_stmt 0 view .LVU196
- 869 0006 08BD     		pop	{r3, pc}
- 870              		.cfi_endproc
- 871              	.LFE160:
- 873              		.section	.text.USBH_Get_USB_Status,"ax",%progbits
- 874              		.align	1
- 875              		.global	USBH_Get_USB_Status
- 876              		.syntax unified
- 877              		.thumb
- 878              		.thumb_func
- 879              		.fpu fpv4-sp-d16
- 881              	USBH_Get_USB_Status:
- 882              	.LVL76:
- 883              	.LFB161:
- 537:USB_HOST/Target/usbh_conf.c **** 
- 538:USB_HOST/Target/usbh_conf.c **** /**
- 539:USB_HOST/Target/usbh_conf.c ****   * @brief  Returns the USB status depending on the HAL status:
- 540:USB_HOST/Target/usbh_conf.c ****   * @param  hal_status: HAL status
- 541:USB_HOST/Target/usbh_conf.c ****   * @retval USB status
- 542:USB_HOST/Target/usbh_conf.c ****   */
- 543:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_Get_USB_Status(HAL_StatusTypeDef hal_status)
- 544:USB_HOST/Target/usbh_conf.c **** {
- 884              		.loc 1 544 1 is_stmt 1 view -0
- 885              		.cfi_startproc
- 886              		@ args = 0, pretend = 0, frame = 0
- 887              		@ frame_needed = 0, uses_anonymous_args = 0
- 888              		@ link register save eliminated.
- 545:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 889              		.loc 1 545 3 view .LVU198
- 546:USB_HOST/Target/usbh_conf.c **** 
- 547:USB_HOST/Target/usbh_conf.c ****   switch (hal_status)
- 890              		.loc 1 547 3 view .LVU199
- 891 0000 0228     		cmp	r0, #2
- 892 0002 05D8     		bhi	.L64
- 893 0004 DFE800F0 		tbb	[pc, r0]
- 894              	.L62:
- 895 0008 05       		.byte	(.L60-.L62)/2
- 896 0009 04       		.byte	(.L64-.L62)/2
- 897 000a 02       		.byte	(.L61-.L62)/2
- 898 000b 00       		.p2align 1
- 899              	.L61:
- 548:USB_HOST/Target/usbh_conf.c ****   {
- 549:USB_HOST/Target/usbh_conf.c ****     case HAL_OK :
- 550:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_OK;
-ARM GAS  /tmp/ccROToq2.s 			page 27
+ 803 000e 32B1     		cbz	r2, .L53
+ 533:USB_HOST/Target/usbh_conf.c ****   {
+ 534:USB_HOST/Target/usbh_conf.c ****     toggle = pHandle->hc[pipe].toggle_in;
+ 804              		.loc 1 534 5 is_stmt 1 view .LVU181
+ 805              		.loc 1 534 12 is_stmt 0 view .LVU182
+ 806 0010 C1EB0111 		rsb	r1, r1, r1, lsl #4
+ 807              	.LVL66:
+ 808              		.loc 1 534 12 view .LVU183
+ 809 0014 03EB8101 		add	r1, r3, r1, lsl #2
+ 810 0018 91F83C00 		ldrb	r0, [r1, #60]	@ zero_extendqisi2
+ 811              	.LVL67:
+ 812              		.loc 1 534 12 view .LVU184
+ 813 001c 7047     		bx	lr
+ 814              	.LVL68:
+ 815              	.L53:
+ 535:USB_HOST/Target/usbh_conf.c ****   }
+ 536:USB_HOST/Target/usbh_conf.c ****   else
+ 537:USB_HOST/Target/usbh_conf.c ****   {
+ 538:USB_HOST/Target/usbh_conf.c ****     toggle = pHandle->hc[pipe].toggle_out;
+ 816              		.loc 1 538 5 is_stmt 1 view .LVU185
+ 817              		.loc 1 538 12 is_stmt 0 view .LVU186
+ 818 001e C1EB0111 		rsb	r1, r1, r1, lsl #4
+ 819              	.LVL69:
+ 820              		.loc 1 538 12 view .LVU187
+ 821 0022 03EB8101 		add	r1, r3, r1, lsl #2
+ 822 0026 91F83D00 		ldrb	r0, [r1, #61]	@ zero_extendqisi2
+ 823              	.LVL70:
+ 539:USB_HOST/Target/usbh_conf.c ****   }
+ 540:USB_HOST/Target/usbh_conf.c ****   return toggle;
+ 824              		.loc 1 540 3 is_stmt 1 view .LVU188
+ 541:USB_HOST/Target/usbh_conf.c **** }
+ 825              		.loc 1 541 1 is_stmt 0 view .LVU189
+ 826 002a 7047     		bx	lr
+ 827              		.cfi_endproc
+ 828              	.LFE159:
+ 830              		.section	.text.USBH_Delay,"ax",%progbits
+ 831              		.align	1
+ 832              		.global	USBH_Delay
+ 833              		.syntax unified
+ 834              		.thumb
+ 835              		.thumb_func
+ 836              		.fpu fpv4-sp-d16
+ 838              	USBH_Delay:
+ 839              	.LVL71:
+ 840              	.LFB160:
+ 542:USB_HOST/Target/usbh_conf.c **** 
+ 543:USB_HOST/Target/usbh_conf.c **** /**
+ 544:USB_HOST/Target/usbh_conf.c ****   * @brief  Delay routine for the USB Host Library
+ 545:USB_HOST/Target/usbh_conf.c ****   * @param  Delay: Delay in ms
+ 546:USB_HOST/Target/usbh_conf.c ****   * @retval None
+ 547:USB_HOST/Target/usbh_conf.c ****   */
+ 548:USB_HOST/Target/usbh_conf.c **** void USBH_Delay(uint32_t Delay)
+ 549:USB_HOST/Target/usbh_conf.c **** {
+ 841              		.loc 1 549 1 is_stmt 1 view -0
+ 842              		.cfi_startproc
+ 843              		@ args = 0, pretend = 0, frame = 0
+ 844              		@ frame_needed = 0, uses_anonymous_args = 0
+ARM GAS  /tmp/ccWCZXdv.s 			page 26
 
 
- 551:USB_HOST/Target/usbh_conf.c ****     break;
- 552:USB_HOST/Target/usbh_conf.c ****     case HAL_ERROR :
- 553:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_FAIL;
- 554:USB_HOST/Target/usbh_conf.c ****     break;
- 555:USB_HOST/Target/usbh_conf.c ****     case HAL_BUSY :
- 556:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_BUSY;
- 900              		.loc 1 556 7 view .LVU200
- 901              	.LVL77:
- 557:USB_HOST/Target/usbh_conf.c ****     break;
- 902              		.loc 1 557 5 view .LVU201
- 556:USB_HOST/Target/usbh_conf.c ****     break;
- 903              		.loc 1 556 18 is_stmt 0 view .LVU202
- 904 000c 0120     		movs	r0, #1
- 905              	.LVL78:
- 906              		.loc 1 557 5 view .LVU203
- 907 000e 7047     		bx	lr
- 908              	.LVL79:
- 909              	.L64:
- 553:USB_HOST/Target/usbh_conf.c ****     break;
- 910              		.loc 1 553 18 view .LVU204
- 911 0010 0220     		movs	r0, #2
- 912              	.LVL80:
- 913              	.L60:
- 558:USB_HOST/Target/usbh_conf.c ****     case HAL_TIMEOUT :
- 559:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_FAIL;
- 560:USB_HOST/Target/usbh_conf.c ****     break;
- 561:USB_HOST/Target/usbh_conf.c ****     default :
- 562:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_FAIL;
- 563:USB_HOST/Target/usbh_conf.c ****     break;
- 564:USB_HOST/Target/usbh_conf.c ****   }
- 565:USB_HOST/Target/usbh_conf.c ****   return usb_status;
- 914              		.loc 1 565 3 is_stmt 1 view .LVU205
- 566:USB_HOST/Target/usbh_conf.c **** }
- 915              		.loc 1 566 1 is_stmt 0 view .LVU206
- 916 0012 7047     		bx	lr
- 917              		.cfi_endproc
- 918              	.LFE161:
- 920              		.section	.text.USBH_LL_DeInit,"ax",%progbits
- 921              		.align	1
- 922              		.global	USBH_LL_DeInit
- 923              		.syntax unified
- 924              		.thumb
- 925              		.thumb_func
- 926              		.fpu fpv4-sp-d16
- 928              	USBH_LL_DeInit:
- 929              	.LVL81:
- 930              	.LFB146:
- 233:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 931              		.loc 1 233 1 is_stmt 1 view -0
- 932              		.cfi_startproc
- 933              		@ args = 0, pretend = 0, frame = 0
- 934              		@ frame_needed = 0, uses_anonymous_args = 0
- 233:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 935              		.loc 1 233 1 is_stmt 0 view .LVU208
- 936 0000 08B5     		push	{r3, lr}
- 937              	.LCFI16:
- 938              		.cfi_def_cfa_offset 8
-ARM GAS  /tmp/ccROToq2.s 			page 28
+ 845              		.loc 1 549 1 is_stmt 0 view .LVU191
+ 846 0000 08B5     		push	{r3, lr}
+ 847              	.LCFI15:
+ 848              		.cfi_def_cfa_offset 8
+ 849              		.cfi_offset 3, -8
+ 850              		.cfi_offset 14, -4
+ 550:USB_HOST/Target/usbh_conf.c ****   HAL_Delay(Delay);
+ 851              		.loc 1 550 3 is_stmt 1 view .LVU192
+ 852 0002 FFF7FEFF 		bl	HAL_Delay
+ 853              	.LVL72:
+ 551:USB_HOST/Target/usbh_conf.c **** }
+ 854              		.loc 1 551 1 is_stmt 0 view .LVU193
+ 855 0006 08BD     		pop	{r3, pc}
+ 856              		.cfi_endproc
+ 857              	.LFE160:
+ 859              		.section	.text.USBH_Get_USB_Status,"ax",%progbits
+ 860              		.align	1
+ 861              		.global	USBH_Get_USB_Status
+ 862              		.syntax unified
+ 863              		.thumb
+ 864              		.thumb_func
+ 865              		.fpu fpv4-sp-d16
+ 867              	USBH_Get_USB_Status:
+ 868              	.LVL73:
+ 869              	.LFB161:
+ 552:USB_HOST/Target/usbh_conf.c **** 
+ 553:USB_HOST/Target/usbh_conf.c **** /**
+ 554:USB_HOST/Target/usbh_conf.c ****   * @brief  Returns the USB status depending on the HAL status:
+ 555:USB_HOST/Target/usbh_conf.c ****   * @param  hal_status: HAL status
+ 556:USB_HOST/Target/usbh_conf.c ****   * @retval USB status
+ 557:USB_HOST/Target/usbh_conf.c ****   */
+ 558:USB_HOST/Target/usbh_conf.c **** USBH_StatusTypeDef USBH_Get_USB_Status(HAL_StatusTypeDef hal_status)
+ 559:USB_HOST/Target/usbh_conf.c **** {
+ 870              		.loc 1 559 1 is_stmt 1 view -0
+ 871              		.cfi_startproc
+ 872              		@ args = 0, pretend = 0, frame = 0
+ 873              		@ frame_needed = 0, uses_anonymous_args = 0
+ 874              		@ link register save eliminated.
+ 560:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 875              		.loc 1 560 3 view .LVU195
+ 561:USB_HOST/Target/usbh_conf.c **** 
+ 562:USB_HOST/Target/usbh_conf.c ****   switch (hal_status)
+ 876              		.loc 1 562 3 view .LVU196
+ 877 0000 0228     		cmp	r0, #2
+ 878 0002 05D8     		bhi	.L62
+ 879 0004 DFE800F0 		tbb	[pc, r0]
+ 880              	.L60:
+ 881 0008 05       		.byte	(.L58-.L60)/2
+ 882 0009 04       		.byte	(.L62-.L60)/2
+ 883 000a 02       		.byte	(.L59-.L60)/2
+ 884 000b 00       		.p2align 1
+ 885              	.L59:
+ 563:USB_HOST/Target/usbh_conf.c ****   {
+ 564:USB_HOST/Target/usbh_conf.c ****     case HAL_OK :
+ 565:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_OK;
+ 566:USB_HOST/Target/usbh_conf.c ****     break;
+ 567:USB_HOST/Target/usbh_conf.c ****     case HAL_ERROR :
+ARM GAS  /tmp/ccWCZXdv.s 			page 27
 
 
- 939              		.cfi_offset 3, -8
- 940              		.cfi_offset 14, -4
- 234:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 941              		.loc 1 234 3 is_stmt 1 view .LVU209
- 942              	.LVL82:
- 235:USB_HOST/Target/usbh_conf.c **** 
- 943              		.loc 1 235 3 view .LVU210
- 237:USB_HOST/Target/usbh_conf.c **** 
- 944              		.loc 1 237 3 view .LVU211
- 237:USB_HOST/Target/usbh_conf.c **** 
- 945              		.loc 1 237 16 is_stmt 0 view .LVU212
- 946 0002 D0F8D003 		ldr	r0, [r0, #976]
- 947              	.LVL83:
- 237:USB_HOST/Target/usbh_conf.c **** 
- 948              		.loc 1 237 16 view .LVU213
- 949 0006 FFF7FEFF 		bl	HAL_HCD_DeInit
- 950              	.LVL84:
- 239:USB_HOST/Target/usbh_conf.c **** 
- 951              		.loc 1 239 3 is_stmt 1 view .LVU214
- 239:USB_HOST/Target/usbh_conf.c **** 
- 952              		.loc 1 239 16 is_stmt 0 view .LVU215
- 953 000a FFF7FEFF 		bl	USBH_Get_USB_Status
- 954              	.LVL85:
- 241:USB_HOST/Target/usbh_conf.c **** }
- 955              		.loc 1 241 3 is_stmt 1 view .LVU216
- 242:USB_HOST/Target/usbh_conf.c **** 
- 956              		.loc 1 242 1 is_stmt 0 view .LVU217
- 957 000e 08BD     		pop	{r3, pc}
- 958              		.cfi_endproc
- 959              	.LFE146:
- 961              		.section	.text.USBH_LL_Start,"ax",%progbits
- 962              		.align	1
- 963              		.global	USBH_LL_Start
- 964              		.syntax unified
- 965              		.thumb
- 966              		.thumb_func
- 967              		.fpu fpv4-sp-d16
- 969              	USBH_LL_Start:
- 970              	.LVL86:
- 971              	.LFB147:
- 250:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 972              		.loc 1 250 1 is_stmt 1 view -0
- 973              		.cfi_startproc
- 974              		@ args = 0, pretend = 0, frame = 0
- 975              		@ frame_needed = 0, uses_anonymous_args = 0
- 250:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 976              		.loc 1 250 1 is_stmt 0 view .LVU219
- 977 0000 08B5     		push	{r3, lr}
- 978              	.LCFI17:
- 979              		.cfi_def_cfa_offset 8
- 980              		.cfi_offset 3, -8
- 981              		.cfi_offset 14, -4
- 251:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 982              		.loc 1 251 3 is_stmt 1 view .LVU220
- 983              	.LVL87:
- 252:USB_HOST/Target/usbh_conf.c **** 
- 984              		.loc 1 252 3 view .LVU221
-ARM GAS  /tmp/ccROToq2.s 			page 29
+ 568:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_FAIL;
+ 569:USB_HOST/Target/usbh_conf.c ****     break;
+ 570:USB_HOST/Target/usbh_conf.c ****     case HAL_BUSY :
+ 571:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_BUSY;
+ 886              		.loc 1 571 7 view .LVU197
+ 887              	.LVL74:
+ 572:USB_HOST/Target/usbh_conf.c ****     break;
+ 888              		.loc 1 572 5 view .LVU198
+ 571:USB_HOST/Target/usbh_conf.c ****     break;
+ 889              		.loc 1 571 18 is_stmt 0 view .LVU199
+ 890 000c 0120     		movs	r0, #1
+ 891              	.LVL75:
+ 892              		.loc 1 572 5 view .LVU200
+ 893 000e 7047     		bx	lr
+ 894              	.LVL76:
+ 895              	.L62:
+ 568:USB_HOST/Target/usbh_conf.c ****     break;
+ 896              		.loc 1 568 18 view .LVU201
+ 897 0010 0220     		movs	r0, #2
+ 898              	.LVL77:
+ 899              	.L58:
+ 573:USB_HOST/Target/usbh_conf.c ****     case HAL_TIMEOUT :
+ 574:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_FAIL;
+ 575:USB_HOST/Target/usbh_conf.c ****     break;
+ 576:USB_HOST/Target/usbh_conf.c ****     default :
+ 577:USB_HOST/Target/usbh_conf.c ****       usb_status = USBH_FAIL;
+ 578:USB_HOST/Target/usbh_conf.c ****     break;
+ 579:USB_HOST/Target/usbh_conf.c ****   }
+ 580:USB_HOST/Target/usbh_conf.c ****   return usb_status;
+ 900              		.loc 1 580 3 is_stmt 1 view .LVU202
+ 581:USB_HOST/Target/usbh_conf.c **** }
+ 901              		.loc 1 581 1 is_stmt 0 view .LVU203
+ 902 0012 7047     		bx	lr
+ 903              		.cfi_endproc
+ 904              	.LFE161:
+ 906              		.section	.text.USBH_LL_DeInit,"ax",%progbits
+ 907              		.align	1
+ 908              		.global	USBH_LL_DeInit
+ 909              		.syntax unified
+ 910              		.thumb
+ 911              		.thumb_func
+ 912              		.fpu fpv4-sp-d16
+ 914              	USBH_LL_DeInit:
+ 915              	.LVL78:
+ 916              	.LFB146:
+ 232:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 917              		.loc 1 232 1 is_stmt 1 view -0
+ 918              		.cfi_startproc
+ 919              		@ args = 0, pretend = 0, frame = 0
+ 920              		@ frame_needed = 0, uses_anonymous_args = 0
+ 232:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 921              		.loc 1 232 1 is_stmt 0 view .LVU205
+ 922 0000 08B5     		push	{r3, lr}
+ 923              	.LCFI16:
+ 924              		.cfi_def_cfa_offset 8
+ 925              		.cfi_offset 3, -8
+ 926              		.cfi_offset 14, -4
+ARM GAS  /tmp/ccWCZXdv.s 			page 28
 
 
- 254:USB_HOST/Target/usbh_conf.c **** 
- 985              		.loc 1 254 3 view .LVU222
- 254:USB_HOST/Target/usbh_conf.c **** 
- 986              		.loc 1 254 16 is_stmt 0 view .LVU223
- 987 0002 D0F8D003 		ldr	r0, [r0, #976]
- 988              	.LVL88:
- 254:USB_HOST/Target/usbh_conf.c **** 
- 989              		.loc 1 254 16 view .LVU224
- 990 0006 FFF7FEFF 		bl	HAL_HCD_Start
- 991              	.LVL89:
- 256:USB_HOST/Target/usbh_conf.c **** 
- 992              		.loc 1 256 3 is_stmt 1 view .LVU225
- 256:USB_HOST/Target/usbh_conf.c **** 
- 993              		.loc 1 256 16 is_stmt 0 view .LVU226
- 994 000a FFF7FEFF 		bl	USBH_Get_USB_Status
- 995              	.LVL90:
- 258:USB_HOST/Target/usbh_conf.c **** }
- 996              		.loc 1 258 3 is_stmt 1 view .LVU227
- 259:USB_HOST/Target/usbh_conf.c **** 
- 997              		.loc 1 259 1 is_stmt 0 view .LVU228
- 998 000e 08BD     		pop	{r3, pc}
- 999              		.cfi_endproc
- 1000              	.LFE147:
- 1002              		.section	.text.USBH_LL_Stop,"ax",%progbits
- 1003              		.align	1
- 1004              		.global	USBH_LL_Stop
- 1005              		.syntax unified
- 1006              		.thumb
- 1007              		.thumb_func
- 1008              		.fpu fpv4-sp-d16
- 1010              	USBH_LL_Stop:
- 1011              	.LVL91:
- 1012              	.LFB148:
- 267:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1013              		.loc 1 267 1 is_stmt 1 view -0
- 1014              		.cfi_startproc
- 1015              		@ args = 0, pretend = 0, frame = 0
- 1016              		@ frame_needed = 0, uses_anonymous_args = 0
- 267:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1017              		.loc 1 267 1 is_stmt 0 view .LVU230
- 1018 0000 08B5     		push	{r3, lr}
- 1019              	.LCFI18:
- 1020              		.cfi_def_cfa_offset 8
- 1021              		.cfi_offset 3, -8
- 1022              		.cfi_offset 14, -4
- 268:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 1023              		.loc 1 268 3 is_stmt 1 view .LVU231
- 1024              	.LVL92:
- 269:USB_HOST/Target/usbh_conf.c **** 
- 1025              		.loc 1 269 3 view .LVU232
- 271:USB_HOST/Target/usbh_conf.c **** 
- 1026              		.loc 1 271 3 view .LVU233
- 271:USB_HOST/Target/usbh_conf.c **** 
- 1027              		.loc 1 271 16 is_stmt 0 view .LVU234
- 1028 0002 D0F8D003 		ldr	r0, [r0, #976]
- 1029              	.LVL93:
- 271:USB_HOST/Target/usbh_conf.c **** 
-ARM GAS  /tmp/ccROToq2.s 			page 30
+ 233:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 927              		.loc 1 233 3 is_stmt 1 view .LVU206
+ 928              	.LVL79:
+ 234:USB_HOST/Target/usbh_conf.c **** 
+ 929              		.loc 1 234 3 view .LVU207
+ 236:USB_HOST/Target/usbh_conf.c **** 
+ 930              		.loc 1 236 3 view .LVU208
+ 236:USB_HOST/Target/usbh_conf.c **** 
+ 931              		.loc 1 236 16 is_stmt 0 view .LVU209
+ 932 0002 D0F8D003 		ldr	r0, [r0, #976]
+ 933              	.LVL80:
+ 236:USB_HOST/Target/usbh_conf.c **** 
+ 934              		.loc 1 236 16 view .LVU210
+ 935 0006 FFF7FEFF 		bl	HAL_HCD_DeInit
+ 936              	.LVL81:
+ 238:USB_HOST/Target/usbh_conf.c **** 
+ 937              		.loc 1 238 3 is_stmt 1 view .LVU211
+ 238:USB_HOST/Target/usbh_conf.c **** 
+ 938              		.loc 1 238 16 is_stmt 0 view .LVU212
+ 939 000a FFF7FEFF 		bl	USBH_Get_USB_Status
+ 940              	.LVL82:
+ 240:USB_HOST/Target/usbh_conf.c **** }
+ 941              		.loc 1 240 3 is_stmt 1 view .LVU213
+ 241:USB_HOST/Target/usbh_conf.c **** 
+ 942              		.loc 1 241 1 is_stmt 0 view .LVU214
+ 943 000e 08BD     		pop	{r3, pc}
+ 944              		.cfi_endproc
+ 945              	.LFE146:
+ 947              		.section	.text.USBH_LL_Start,"ax",%progbits
+ 948              		.align	1
+ 949              		.global	USBH_LL_Start
+ 950              		.syntax unified
+ 951              		.thumb
+ 952              		.thumb_func
+ 953              		.fpu fpv4-sp-d16
+ 955              	USBH_LL_Start:
+ 956              	.LVL83:
+ 957              	.LFB147:
+ 249:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 958              		.loc 1 249 1 is_stmt 1 view -0
+ 959              		.cfi_startproc
+ 960              		@ args = 0, pretend = 0, frame = 0
+ 961              		@ frame_needed = 0, uses_anonymous_args = 0
+ 249:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 962              		.loc 1 249 1 is_stmt 0 view .LVU216
+ 963 0000 08B5     		push	{r3, lr}
+ 964              	.LCFI17:
+ 965              		.cfi_def_cfa_offset 8
+ 966              		.cfi_offset 3, -8
+ 967              		.cfi_offset 14, -4
+ 250:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 968              		.loc 1 250 3 is_stmt 1 view .LVU217
+ 969              	.LVL84:
+ 251:USB_HOST/Target/usbh_conf.c **** 
+ 970              		.loc 1 251 3 view .LVU218
+ 253:USB_HOST/Target/usbh_conf.c **** 
+ 971              		.loc 1 253 3 view .LVU219
+ARM GAS  /tmp/ccWCZXdv.s 			page 29
 
 
- 1030              		.loc 1 271 16 view .LVU235
- 1031 0006 FFF7FEFF 		bl	HAL_HCD_Stop
- 1032              	.LVL94:
- 273:USB_HOST/Target/usbh_conf.c **** 
- 1033              		.loc 1 273 3 is_stmt 1 view .LVU236
- 273:USB_HOST/Target/usbh_conf.c **** 
- 1034              		.loc 1 273 16 is_stmt 0 view .LVU237
- 1035 000a FFF7FEFF 		bl	USBH_Get_USB_Status
- 1036              	.LVL95:
- 275:USB_HOST/Target/usbh_conf.c **** }
- 1037              		.loc 1 275 3 is_stmt 1 view .LVU238
- 276:USB_HOST/Target/usbh_conf.c **** 
- 1038              		.loc 1 276 1 is_stmt 0 view .LVU239
- 1039 000e 08BD     		pop	{r3, pc}
- 1040              		.cfi_endproc
- 1041              	.LFE148:
- 1043              		.section	.text.USBH_LL_ResetPort,"ax",%progbits
- 1044              		.align	1
- 1045              		.global	USBH_LL_ResetPort
- 1046              		.syntax unified
- 1047              		.thumb
- 1048              		.thumb_func
- 1049              		.fpu fpv4-sp-d16
- 1051              	USBH_LL_ResetPort:
- 1052              	.LVL96:
- 1053              	.LFB150:
- 314:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1054              		.loc 1 314 1 is_stmt 1 view -0
- 1055              		.cfi_startproc
- 1056              		@ args = 0, pretend = 0, frame = 0
- 1057              		@ frame_needed = 0, uses_anonymous_args = 0
- 314:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1058              		.loc 1 314 1 is_stmt 0 view .LVU241
- 1059 0000 08B5     		push	{r3, lr}
- 1060              	.LCFI19:
- 1061              		.cfi_def_cfa_offset 8
- 1062              		.cfi_offset 3, -8
- 1063              		.cfi_offset 14, -4
- 315:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 1064              		.loc 1 315 3 is_stmt 1 view .LVU242
- 1065              	.LVL97:
- 316:USB_HOST/Target/usbh_conf.c **** 
- 1066              		.loc 1 316 3 view .LVU243
- 318:USB_HOST/Target/usbh_conf.c **** 
- 1067              		.loc 1 318 3 view .LVU244
- 318:USB_HOST/Target/usbh_conf.c **** 
- 1068              		.loc 1 318 16 is_stmt 0 view .LVU245
- 1069 0002 D0F8D003 		ldr	r0, [r0, #976]
- 1070              	.LVL98:
- 318:USB_HOST/Target/usbh_conf.c **** 
- 1071              		.loc 1 318 16 view .LVU246
- 1072 0006 FFF7FEFF 		bl	HAL_HCD_ResetPort
- 1073              	.LVL99:
- 320:USB_HOST/Target/usbh_conf.c **** 
- 1074              		.loc 1 320 3 is_stmt 1 view .LVU247
- 320:USB_HOST/Target/usbh_conf.c **** 
- 1075              		.loc 1 320 16 is_stmt 0 view .LVU248
-ARM GAS  /tmp/ccROToq2.s 			page 31
+ 253:USB_HOST/Target/usbh_conf.c **** 
+ 972              		.loc 1 253 16 is_stmt 0 view .LVU220
+ 973 0002 D0F8D003 		ldr	r0, [r0, #976]
+ 974              	.LVL85:
+ 253:USB_HOST/Target/usbh_conf.c **** 
+ 975              		.loc 1 253 16 view .LVU221
+ 976 0006 FFF7FEFF 		bl	HAL_HCD_Start
+ 977              	.LVL86:
+ 255:USB_HOST/Target/usbh_conf.c **** 
+ 978              		.loc 1 255 3 is_stmt 1 view .LVU222
+ 255:USB_HOST/Target/usbh_conf.c **** 
+ 979              		.loc 1 255 16 is_stmt 0 view .LVU223
+ 980 000a FFF7FEFF 		bl	USBH_Get_USB_Status
+ 981              	.LVL87:
+ 257:USB_HOST/Target/usbh_conf.c **** }
+ 982              		.loc 1 257 3 is_stmt 1 view .LVU224
+ 258:USB_HOST/Target/usbh_conf.c **** 
+ 983              		.loc 1 258 1 is_stmt 0 view .LVU225
+ 984 000e 08BD     		pop	{r3, pc}
+ 985              		.cfi_endproc
+ 986              	.LFE147:
+ 988              		.section	.text.USBH_LL_Stop,"ax",%progbits
+ 989              		.align	1
+ 990              		.global	USBH_LL_Stop
+ 991              		.syntax unified
+ 992              		.thumb
+ 993              		.thumb_func
+ 994              		.fpu fpv4-sp-d16
+ 996              	USBH_LL_Stop:
+ 997              	.LVL88:
+ 998              	.LFB148:
+ 266:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 999              		.loc 1 266 1 is_stmt 1 view -0
+ 1000              		.cfi_startproc
+ 1001              		@ args = 0, pretend = 0, frame = 0
+ 1002              		@ frame_needed = 0, uses_anonymous_args = 0
+ 266:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 1003              		.loc 1 266 1 is_stmt 0 view .LVU227
+ 1004 0000 08B5     		push	{r3, lr}
+ 1005              	.LCFI18:
+ 1006              		.cfi_def_cfa_offset 8
+ 1007              		.cfi_offset 3, -8
+ 1008              		.cfi_offset 14, -4
+ 267:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 1009              		.loc 1 267 3 is_stmt 1 view .LVU228
+ 1010              	.LVL89:
+ 268:USB_HOST/Target/usbh_conf.c **** 
+ 1011              		.loc 1 268 3 view .LVU229
+ 270:USB_HOST/Target/usbh_conf.c **** 
+ 1012              		.loc 1 270 3 view .LVU230
+ 270:USB_HOST/Target/usbh_conf.c **** 
+ 1013              		.loc 1 270 16 is_stmt 0 view .LVU231
+ 1014 0002 D0F8D003 		ldr	r0, [r0, #976]
+ 1015              	.LVL90:
+ 270:USB_HOST/Target/usbh_conf.c **** 
+ 1016              		.loc 1 270 16 view .LVU232
+ 1017 0006 FFF7FEFF 		bl	HAL_HCD_Stop
+ARM GAS  /tmp/ccWCZXdv.s 			page 30
 
 
- 1076 000a FFF7FEFF 		bl	USBH_Get_USB_Status
- 1077              	.LVL100:
- 322:USB_HOST/Target/usbh_conf.c **** }
- 1078              		.loc 1 322 3 is_stmt 1 view .LVU249
- 323:USB_HOST/Target/usbh_conf.c **** 
- 1079              		.loc 1 323 1 is_stmt 0 view .LVU250
- 1080 000e 08BD     		pop	{r3, pc}
- 1081              		.cfi_endproc
- 1082              	.LFE150:
- 1084              		.section	.text.USBH_LL_OpenPipe,"ax",%progbits
- 1085              		.align	1
- 1086              		.global	USBH_LL_OpenPipe
- 1087              		.syntax unified
- 1088              		.thumb
- 1089              		.thumb_func
- 1090              		.fpu fpv4-sp-d16
- 1092              	USBH_LL_OpenPipe:
- 1093              	.LVL101:
- 1094              	.LFB152:
- 354:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1095              		.loc 1 354 1 is_stmt 1 view -0
- 1096              		.cfi_startproc
- 1097              		@ args = 12, pretend = 0, frame = 0
- 1098              		@ frame_needed = 0, uses_anonymous_args = 0
- 354:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1099              		.loc 1 354 1 is_stmt 0 view .LVU252
- 1100 0000 10B5     		push	{r4, lr}
- 1101              	.LCFI20:
- 1102              		.cfi_def_cfa_offset 8
- 1103              		.cfi_offset 4, -8
- 1104              		.cfi_offset 14, -4
- 1105 0002 84B0     		sub	sp, sp, #16
- 1106              	.LCFI21:
- 1107              		.cfi_def_cfa_offset 24
- 355:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 1108              		.loc 1 355 3 is_stmt 1 view .LVU253
- 1109              	.LVL102:
- 356:USB_HOST/Target/usbh_conf.c **** 
- 1110              		.loc 1 356 3 view .LVU254
- 358:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
- 1111              		.loc 1 358 3 view .LVU255
- 358:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
- 1112              		.loc 1 358 37 is_stmt 0 view .LVU256
- 1113 0004 D0F8D003 		ldr	r0, [r0, #976]
- 1114              	.LVL103:
- 358:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
- 1115              		.loc 1 358 16 view .LVU257
- 1116 0008 BDF82040 		ldrh	r4, [sp, #32]
- 1117 000c 0294     		str	r4, [sp, #8]
- 1118 000e 9DF81C40 		ldrb	r4, [sp, #28]	@ zero_extendqisi2
- 1119 0012 0194     		str	r4, [sp, #4]
- 1120 0014 9DF81840 		ldrb	r4, [sp, #24]	@ zero_extendqisi2
- 1121 0018 0094     		str	r4, [sp]
- 1122 001a FFF7FEFF 		bl	HAL_HCD_HC_Init
- 1123              	.LVL104:
- 361:USB_HOST/Target/usbh_conf.c **** 
- 1124              		.loc 1 361 3 is_stmt 1 view .LVU258
-ARM GAS  /tmp/ccROToq2.s 			page 32
+ 1018              	.LVL91:
+ 272:USB_HOST/Target/usbh_conf.c **** 
+ 1019              		.loc 1 272 3 is_stmt 1 view .LVU233
+ 272:USB_HOST/Target/usbh_conf.c **** 
+ 1020              		.loc 1 272 16 is_stmt 0 view .LVU234
+ 1021 000a FFF7FEFF 		bl	USBH_Get_USB_Status
+ 1022              	.LVL92:
+ 274:USB_HOST/Target/usbh_conf.c **** }
+ 1023              		.loc 1 274 3 is_stmt 1 view .LVU235
+ 275:USB_HOST/Target/usbh_conf.c **** 
+ 1024              		.loc 1 275 1 is_stmt 0 view .LVU236
+ 1025 000e 08BD     		pop	{r3, pc}
+ 1026              		.cfi_endproc
+ 1027              	.LFE148:
+ 1029              		.section	.text.USBH_LL_ResetPort,"ax",%progbits
+ 1030              		.align	1
+ 1031              		.global	USBH_LL_ResetPort
+ 1032              		.syntax unified
+ 1033              		.thumb
+ 1034              		.thumb_func
+ 1035              		.fpu fpv4-sp-d16
+ 1037              	USBH_LL_ResetPort:
+ 1038              	.LVL93:
+ 1039              	.LFB150:
+ 313:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 1040              		.loc 1 313 1 is_stmt 1 view -0
+ 1041              		.cfi_startproc
+ 1042              		@ args = 0, pretend = 0, frame = 0
+ 1043              		@ frame_needed = 0, uses_anonymous_args = 0
+ 313:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 1044              		.loc 1 313 1 is_stmt 0 view .LVU238
+ 1045 0000 08B5     		push	{r3, lr}
+ 1046              	.LCFI19:
+ 1047              		.cfi_def_cfa_offset 8
+ 1048              		.cfi_offset 3, -8
+ 1049              		.cfi_offset 14, -4
+ 314:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 1050              		.loc 1 314 3 is_stmt 1 view .LVU239
+ 1051              	.LVL94:
+ 315:USB_HOST/Target/usbh_conf.c **** 
+ 1052              		.loc 1 315 3 view .LVU240
+ 317:USB_HOST/Target/usbh_conf.c **** 
+ 1053              		.loc 1 317 3 view .LVU241
+ 317:USB_HOST/Target/usbh_conf.c **** 
+ 1054              		.loc 1 317 16 is_stmt 0 view .LVU242
+ 1055 0002 D0F8D003 		ldr	r0, [r0, #976]
+ 1056              	.LVL95:
+ 317:USB_HOST/Target/usbh_conf.c **** 
+ 1057              		.loc 1 317 16 view .LVU243
+ 1058 0006 FFF7FEFF 		bl	HAL_HCD_ResetPort
+ 1059              	.LVL96:
+ 319:USB_HOST/Target/usbh_conf.c **** 
+ 1060              		.loc 1 319 3 is_stmt 1 view .LVU244
+ 319:USB_HOST/Target/usbh_conf.c **** 
+ 1061              		.loc 1 319 16 is_stmt 0 view .LVU245
+ 1062 000a FFF7FEFF 		bl	USBH_Get_USB_Status
+ 1063              	.LVL97:
+ARM GAS  /tmp/ccWCZXdv.s 			page 31
 
 
- 361:USB_HOST/Target/usbh_conf.c **** 
- 1125              		.loc 1 361 16 is_stmt 0 view .LVU259
- 1126 001e FFF7FEFF 		bl	USBH_Get_USB_Status
- 1127              	.LVL105:
- 363:USB_HOST/Target/usbh_conf.c **** }
- 1128              		.loc 1 363 3 is_stmt 1 view .LVU260
- 364:USB_HOST/Target/usbh_conf.c **** 
- 1129              		.loc 1 364 1 is_stmt 0 view .LVU261
- 1130 0022 04B0     		add	sp, sp, #16
- 1131              	.LCFI22:
- 1132              		.cfi_def_cfa_offset 8
- 1133              		@ sp needed
- 1134 0024 10BD     		pop	{r4, pc}
- 364:USB_HOST/Target/usbh_conf.c **** 
- 1135              		.loc 1 364 1 view .LVU262
- 1136              		.cfi_endproc
- 1137              	.LFE152:
- 1139              		.section	.text.USBH_LL_SubmitURB,"ax",%progbits
- 1140              		.align	1
- 1141              		.global	USBH_LL_SubmitURB
- 1142              		.syntax unified
- 1143              		.thumb
- 1144              		.thumb_func
- 1145              		.fpu fpv4-sp-d16
- 1147              	USBH_LL_SubmitURB:
- 1148              	.LVL106:
- 1149              	.LFB155:
- 427:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1150              		.loc 1 427 1 is_stmt 1 view -0
- 1151              		.cfi_startproc
- 1152              		@ args = 16, pretend = 0, frame = 0
- 1153              		@ frame_needed = 0, uses_anonymous_args = 0
- 427:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
- 1154              		.loc 1 427 1 is_stmt 0 view .LVU264
- 1155 0000 10B5     		push	{r4, lr}
- 1156              	.LCFI23:
- 1157              		.cfi_def_cfa_offset 8
- 1158              		.cfi_offset 4, -8
- 1159              		.cfi_offset 14, -4
- 1160 0002 84B0     		sub	sp, sp, #16
- 1161              	.LCFI24:
- 1162              		.cfi_def_cfa_offset 24
- 428:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
- 1163              		.loc 1 428 3 is_stmt 1 view .LVU265
- 1164              	.LVL107:
- 429:USB_HOST/Target/usbh_conf.c **** 
- 1165              		.loc 1 429 3 view .LVU266
- 431:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
- 1166              		.loc 1 431 3 view .LVU267
- 431:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
- 1167              		.loc 1 431 46 is_stmt 0 view .LVU268
- 1168 0004 D0F8D003 		ldr	r0, [r0, #976]
- 1169              	.LVL108:
- 431:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
- 1170              		.loc 1 431 16 view .LVU269
- 1171 0008 9DF82440 		ldrb	r4, [sp, #36]	@ zero_extendqisi2
- 1172 000c 0394     		str	r4, [sp, #12]
-ARM GAS  /tmp/ccROToq2.s 			page 33
+ 321:USB_HOST/Target/usbh_conf.c **** }
+ 1064              		.loc 1 321 3 is_stmt 1 view .LVU246
+ 322:USB_HOST/Target/usbh_conf.c **** 
+ 1065              		.loc 1 322 1 is_stmt 0 view .LVU247
+ 1066 000e 08BD     		pop	{r3, pc}
+ 1067              		.cfi_endproc
+ 1068              	.LFE150:
+ 1070              		.section	.text.USBH_LL_OpenPipe,"ax",%progbits
+ 1071              		.align	1
+ 1072              		.global	USBH_LL_OpenPipe
+ 1073              		.syntax unified
+ 1074              		.thumb
+ 1075              		.thumb_func
+ 1076              		.fpu fpv4-sp-d16
+ 1078              	USBH_LL_OpenPipe:
+ 1079              	.LVL98:
+ 1080              	.LFB152:
+ 353:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 1081              		.loc 1 353 1 is_stmt 1 view -0
+ 1082              		.cfi_startproc
+ 1083              		@ args = 12, pretend = 0, frame = 0
+ 1084              		@ frame_needed = 0, uses_anonymous_args = 0
+ 353:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 1085              		.loc 1 353 1 is_stmt 0 view .LVU249
+ 1086 0000 10B5     		push	{r4, lr}
+ 1087              	.LCFI20:
+ 1088              		.cfi_def_cfa_offset 8
+ 1089              		.cfi_offset 4, -8
+ 1090              		.cfi_offset 14, -4
+ 1091 0002 84B0     		sub	sp, sp, #16
+ 1092              	.LCFI21:
+ 1093              		.cfi_def_cfa_offset 24
+ 354:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 1094              		.loc 1 354 3 is_stmt 1 view .LVU250
+ 1095              	.LVL99:
+ 355:USB_HOST/Target/usbh_conf.c **** 
+ 1096              		.loc 1 355 3 view .LVU251
+ 357:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
+ 1097              		.loc 1 357 3 view .LVU252
+ 357:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
+ 1098              		.loc 1 357 37 is_stmt 0 view .LVU253
+ 1099 0004 D0F8D003 		ldr	r0, [r0, #976]
+ 1100              	.LVL100:
+ 357:USB_HOST/Target/usbh_conf.c ****                                dev_address, speed, ep_type, mps);
+ 1101              		.loc 1 357 16 view .LVU254
+ 1102 0008 BDF82040 		ldrh	r4, [sp, #32]
+ 1103 000c 0294     		str	r4, [sp, #8]
+ 1104 000e 9DF81C40 		ldrb	r4, [sp, #28]	@ zero_extendqisi2
+ 1105 0012 0194     		str	r4, [sp, #4]
+ 1106 0014 9DF81840 		ldrb	r4, [sp, #24]	@ zero_extendqisi2
+ 1107 0018 0094     		str	r4, [sp]
+ 1108 001a FFF7FEFF 		bl	HAL_HCD_HC_Init
+ 1109              	.LVL101:
+ 360:USB_HOST/Target/usbh_conf.c **** 
+ 1110              		.loc 1 360 3 is_stmt 1 view .LVU255
+ 360:USB_HOST/Target/usbh_conf.c **** 
+ 1111              		.loc 1 360 16 is_stmt 0 view .LVU256
+ARM GAS  /tmp/ccWCZXdv.s 			page 32
 
 
- 1173 000e BDF82040 		ldrh	r4, [sp, #32]
- 1174 0012 0294     		str	r4, [sp, #8]
- 1175 0014 079C     		ldr	r4, [sp, #28]
- 1176 0016 0194     		str	r4, [sp, #4]
- 1177 0018 9DF81840 		ldrb	r4, [sp, #24]	@ zero_extendqisi2
- 1178 001c 0094     		str	r4, [sp]
- 1179 001e FFF7FEFF 		bl	HAL_HCD_HC_SubmitRequest
- 1180              	.LVL109:
- 434:USB_HOST/Target/usbh_conf.c **** 
- 1181              		.loc 1 434 3 is_stmt 1 view .LVU270
- 434:USB_HOST/Target/usbh_conf.c **** 
- 1182              		.loc 1 434 17 is_stmt 0 view .LVU271
- 1183 0022 FFF7FEFF 		bl	USBH_Get_USB_Status
- 1184              	.LVL110:
- 436:USB_HOST/Target/usbh_conf.c **** }
- 1185              		.loc 1 436 3 is_stmt 1 view .LVU272
- 437:USB_HOST/Target/usbh_conf.c **** 
- 1186              		.loc 1 437 1 is_stmt 0 view .LVU273
- 1187 0026 04B0     		add	sp, sp, #16
- 1188              	.LCFI25:
- 1189              		.cfi_def_cfa_offset 8
- 1190              		@ sp needed
- 1191 0028 10BD     		pop	{r4, pc}
- 437:USB_HOST/Target/usbh_conf.c **** 
- 1192              		.loc 1 437 1 view .LVU274
- 1193              		.cfi_endproc
- 1194              	.LFE155:
- 1196              		.global	hhcd_USB_OTG_FS
- 1197              		.section	.bss.hhcd_USB_OTG_FS,"aw",%nobits
- 1198              		.align	2
- 1199              		.set	.LANCHOR0,. + 0
- 1202              	hhcd_USB_OTG_FS:
- 1203 0000 00000000 		.space	992
- 1203      00000000 
- 1203      00000000 
- 1203      00000000 
- 1203      00000000 
- 1204              		.text
- 1205              	.Letext0:
- 1206              		.file 2 "/usr/include/newlib/machine/_default_types.h"
- 1207              		.file 3 "/usr/include/newlib/sys/_stdint.h"
- 1208              		.file 4 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h"
- 1209              		.file 5 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h"
- 1210              		.file 6 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h"
- 1211              		.file 7 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h"
- 1212              		.file 8 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h"
- 1213              		.file 9 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_hcd.h"
- 1214              		.file 10 "Middlewares/ST/STM32_USB_Host_Library/Core/Inc/usbh_def.h"
- 1215              		.file 11 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h"
- 1216              		.file 12 "USB_HOST/Target/usbh_platform.h"
- 1217              		.file 13 "Middlewares/ST/STM32_USB_Host_Library/Core/Inc/usbh_core.h"
- 1218              		.file 14 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h"
-ARM GAS  /tmp/ccROToq2.s 			page 34
+ 1112 001e FFF7FEFF 		bl	USBH_Get_USB_Status
+ 1113              	.LVL102:
+ 362:USB_HOST/Target/usbh_conf.c **** }
+ 1114              		.loc 1 362 3 is_stmt 1 view .LVU257
+ 363:USB_HOST/Target/usbh_conf.c **** 
+ 1115              		.loc 1 363 1 is_stmt 0 view .LVU258
+ 1116 0022 04B0     		add	sp, sp, #16
+ 1117              	.LCFI22:
+ 1118              		.cfi_def_cfa_offset 8
+ 1119              		@ sp needed
+ 1120 0024 10BD     		pop	{r4, pc}
+ 363:USB_HOST/Target/usbh_conf.c **** 
+ 1121              		.loc 1 363 1 view .LVU259
+ 1122              		.cfi_endproc
+ 1123              	.LFE152:
+ 1125              		.section	.text.USBH_LL_SubmitURB,"ax",%progbits
+ 1126              		.align	1
+ 1127              		.global	USBH_LL_SubmitURB
+ 1128              		.syntax unified
+ 1129              		.thumb
+ 1130              		.thumb_func
+ 1131              		.fpu fpv4-sp-d16
+ 1133              	USBH_LL_SubmitURB:
+ 1134              	.LVL103:
+ 1135              	.LFB155:
+ 426:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 1136              		.loc 1 426 1 is_stmt 1 view -0
+ 1137              		.cfi_startproc
+ 1138              		@ args = 16, pretend = 0, frame = 0
+ 1139              		@ frame_needed = 0, uses_anonymous_args = 0
+ 426:USB_HOST/Target/usbh_conf.c ****   HAL_StatusTypeDef hal_status = HAL_OK;
+ 1140              		.loc 1 426 1 is_stmt 0 view .LVU261
+ 1141 0000 10B5     		push	{r4, lr}
+ 1142              	.LCFI23:
+ 1143              		.cfi_def_cfa_offset 8
+ 1144              		.cfi_offset 4, -8
+ 1145              		.cfi_offset 14, -4
+ 1146 0002 84B0     		sub	sp, sp, #16
+ 1147              	.LCFI24:
+ 1148              		.cfi_def_cfa_offset 24
+ 427:USB_HOST/Target/usbh_conf.c ****   USBH_StatusTypeDef usb_status = USBH_OK;
+ 1149              		.loc 1 427 3 is_stmt 1 view .LVU262
+ 1150              	.LVL104:
+ 428:USB_HOST/Target/usbh_conf.c **** 
+ 1151              		.loc 1 428 3 view .LVU263
+ 430:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
+ 1152              		.loc 1 430 3 view .LVU264
+ 430:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
+ 1153              		.loc 1 430 46 is_stmt 0 view .LVU265
+ 1154 0004 D0F8D003 		ldr	r0, [r0, #976]
+ 1155              	.LVL105:
+ 430:USB_HOST/Target/usbh_conf.c ****                                         ep_type, token, pbuff, length,
+ 1156              		.loc 1 430 16 view .LVU266
+ 1157 0008 9DF82440 		ldrb	r4, [sp, #36]	@ zero_extendqisi2
+ 1158 000c 0394     		str	r4, [sp, #12]
+ 1159 000e BDF82040 		ldrh	r4, [sp, #32]
+ 1160 0012 0294     		str	r4, [sp, #8]
+ARM GAS  /tmp/ccWCZXdv.s 			page 33
+
+
+ 1161 0014 079C     		ldr	r4, [sp, #28]
+ 1162 0016 0194     		str	r4, [sp, #4]
+ 1163 0018 9DF81840 		ldrb	r4, [sp, #24]	@ zero_extendqisi2
+ 1164 001c 0094     		str	r4, [sp]
+ 1165 001e FFF7FEFF 		bl	HAL_HCD_HC_SubmitRequest
+ 1166              	.LVL106:
+ 433:USB_HOST/Target/usbh_conf.c **** 
+ 1167              		.loc 1 433 3 is_stmt 1 view .LVU267
+ 433:USB_HOST/Target/usbh_conf.c **** 
+ 1168              		.loc 1 433 17 is_stmt 0 view .LVU268
+ 1169 0022 FFF7FEFF 		bl	USBH_Get_USB_Status
+ 1170              	.LVL107:
+ 435:USB_HOST/Target/usbh_conf.c **** }
+ 1171              		.loc 1 435 3 is_stmt 1 view .LVU269
+ 436:USB_HOST/Target/usbh_conf.c **** 
+ 1172              		.loc 1 436 1 is_stmt 0 view .LVU270
+ 1173 0026 04B0     		add	sp, sp, #16
+ 1174              	.LCFI25:
+ 1175              		.cfi_def_cfa_offset 8
+ 1176              		@ sp needed
+ 1177 0028 10BD     		pop	{r4, pc}
+ 436:USB_HOST/Target/usbh_conf.c **** 
+ 1178              		.loc 1 436 1 view .LVU271
+ 1179              		.cfi_endproc
+ 1180              	.LFE155:
+ 1182              		.global	hhcd_USB_OTG_FS
+ 1183              		.section	.bss.hhcd_USB_OTG_FS,"aw",%nobits
+ 1184              		.align	2
+ 1185              		.set	.LANCHOR0,. + 0
+ 1188              	hhcd_USB_OTG_FS:
+ 1189 0000 00000000 		.space	992
+ 1189      00000000 
+ 1189      00000000 
+ 1189      00000000 
+ 1189      00000000 
+ 1190              		.text
+ 1191              	.Letext0:
+ 1192              		.file 2 "/usr/include/newlib/machine/_default_types.h"
+ 1193              		.file 3 "/usr/include/newlib/sys/_stdint.h"
+ 1194              		.file 4 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h"
+ 1195              		.file 5 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h"
+ 1196              		.file 6 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h"
+ 1197              		.file 7 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h"
+ 1198              		.file 8 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h"
+ 1199              		.file 9 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_hcd.h"
+ 1200              		.file 10 "Middlewares/ST/STM32_USB_Host_Library/Core/Inc/usbh_def.h"
+ 1201              		.file 11 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h"
+ 1202              		.file 12 "Middlewares/ST/STM32_USB_Host_Library/Core/Inc/usbh_core.h"
+ 1203              		.file 13 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h"
+ARM GAS  /tmp/ccWCZXdv.s 			page 34
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 usbh_conf.c
-     /tmp/ccROToq2.s:18     .text.HAL_HCD_MspInit:0000000000000000 $t
-     /tmp/ccROToq2.s:26     .text.HAL_HCD_MspInit:0000000000000000 HAL_HCD_MspInit
-     /tmp/ccROToq2.s:164    .text.HAL_HCD_MspInit:000000000000008c $d
-     /tmp/ccROToq2.s:170    .text.HAL_HCD_MspDeInit:0000000000000000 $t
-     /tmp/ccROToq2.s:177    .text.HAL_HCD_MspDeInit:0000000000000000 HAL_HCD_MspDeInit
-     /tmp/ccROToq2.s:223    .text.HAL_HCD_MspDeInit:0000000000000028 $d
-     /tmp/ccROToq2.s:229    .text.HAL_HCD_SOF_Callback:0000000000000000 $t
-     /tmp/ccROToq2.s:236    .text.HAL_HCD_SOF_Callback:0000000000000000 HAL_HCD_SOF_Callback
-     /tmp/ccROToq2.s:261    .text.HAL_HCD_Connect_Callback:0000000000000000 $t
-     /tmp/ccROToq2.s:268    .text.HAL_HCD_Connect_Callback:0000000000000000 HAL_HCD_Connect_Callback
-     /tmp/ccROToq2.s:293    .text.HAL_HCD_Disconnect_Callback:0000000000000000 $t
-     /tmp/ccROToq2.s:300    .text.HAL_HCD_Disconnect_Callback:0000000000000000 HAL_HCD_Disconnect_Callback
-     /tmp/ccROToq2.s:325    .text.HAL_HCD_HC_NotifyURBChange_Callback:0000000000000000 $t
-     /tmp/ccROToq2.s:332    .text.HAL_HCD_HC_NotifyURBChange_Callback:0000000000000000 HAL_HCD_HC_NotifyURBChange_Callback
-     /tmp/ccROToq2.s:346    .text.HAL_HCD_PortEnabled_Callback:0000000000000000 $t
-     /tmp/ccROToq2.s:353    .text.HAL_HCD_PortEnabled_Callback:0000000000000000 HAL_HCD_PortEnabled_Callback
-     /tmp/ccROToq2.s:378    .text.HAL_HCD_PortDisabled_Callback:0000000000000000 $t
-     /tmp/ccROToq2.s:385    .text.HAL_HCD_PortDisabled_Callback:0000000000000000 HAL_HCD_PortDisabled_Callback
-     /tmp/ccROToq2.s:410    .text.USBH_LL_Init:0000000000000000 $t
-     /tmp/ccROToq2.s:417    .text.USBH_LL_Init:0000000000000000 USBH_LL_Init
-     /tmp/ccROToq2.s:505    .text.USBH_LL_Init:0000000000000050 $d
-     /tmp/ccROToq2.s:510    .text.USBH_LL_GetSpeed:0000000000000000 $t
-     /tmp/ccROToq2.s:517    .text.USBH_LL_GetSpeed:0000000000000000 USBH_LL_GetSpeed
-     /tmp/ccROToq2.s:565    .text.USBH_LL_GetLastXferSize:0000000000000000 $t
-     /tmp/ccROToq2.s:572    .text.USBH_LL_GetLastXferSize:0000000000000000 USBH_LL_GetLastXferSize
-     /tmp/ccROToq2.s:598    .text.USBH_LL_ClosePipe:0000000000000000 $t
-     /tmp/ccROToq2.s:605    .text.USBH_LL_ClosePipe:0000000000000000 USBH_LL_ClosePipe
-     /tmp/ccROToq2.s:625    .text.USBH_LL_ActivatePipe:0000000000000000 $t
-     /tmp/ccROToq2.s:632    .text.USBH_LL_ActivatePipe:0000000000000000 USBH_LL_ActivatePipe
-     /tmp/ccROToq2.s:652    .text.USBH_LL_GetURBState:0000000000000000 $t
-     /tmp/ccROToq2.s:659    .text.USBH_LL_GetURBState:0000000000000000 USBH_LL_GetURBState
-     /tmp/ccROToq2.s:685    .text.USBH_LL_DriverVBUS:0000000000000000 $t
-     /tmp/ccROToq2.s:692    .text.USBH_LL_DriverVBUS:0000000000000000 USBH_LL_DriverVBUS
-     /tmp/ccROToq2.s:735    .text.USBH_LL_SetToggle:0000000000000000 $t
-     /tmp/ccROToq2.s:742    .text.USBH_LL_SetToggle:0000000000000000 USBH_LL_SetToggle
-     /tmp/ccROToq2.s:790    .text.USBH_LL_GetToggle:0000000000000000 $t
-     /tmp/ccROToq2.s:797    .text.USBH_LL_GetToggle:0000000000000000 USBH_LL_GetToggle
-     /tmp/ccROToq2.s:845    .text.USBH_Delay:0000000000000000 $t
-     /tmp/ccROToq2.s:852    .text.USBH_Delay:0000000000000000 USBH_Delay
-     /tmp/ccROToq2.s:874    .text.USBH_Get_USB_Status:0000000000000000 $t
-     /tmp/ccROToq2.s:881    .text.USBH_Get_USB_Status:0000000000000000 USBH_Get_USB_Status
-     /tmp/ccROToq2.s:895    .text.USBH_Get_USB_Status:0000000000000008 $d
-     /tmp/ccROToq2.s:921    .text.USBH_LL_DeInit:0000000000000000 $t
-     /tmp/ccROToq2.s:928    .text.USBH_LL_DeInit:0000000000000000 USBH_LL_DeInit
-     /tmp/ccROToq2.s:962    .text.USBH_LL_Start:0000000000000000 $t
-     /tmp/ccROToq2.s:969    .text.USBH_LL_Start:0000000000000000 USBH_LL_Start
-     /tmp/ccROToq2.s:1003   .text.USBH_LL_Stop:0000000000000000 $t
-     /tmp/ccROToq2.s:1010   .text.USBH_LL_Stop:0000000000000000 USBH_LL_Stop
-     /tmp/ccROToq2.s:1044   .text.USBH_LL_ResetPort:0000000000000000 $t
-     /tmp/ccROToq2.s:1051   .text.USBH_LL_ResetPort:0000000000000000 USBH_LL_ResetPort
-     /tmp/ccROToq2.s:1085   .text.USBH_LL_OpenPipe:0000000000000000 $t
-     /tmp/ccROToq2.s:1092   .text.USBH_LL_OpenPipe:0000000000000000 USBH_LL_OpenPipe
-     /tmp/ccROToq2.s:1140   .text.USBH_LL_SubmitURB:0000000000000000 $t
-     /tmp/ccROToq2.s:1147   .text.USBH_LL_SubmitURB:0000000000000000 USBH_LL_SubmitURB
-     /tmp/ccROToq2.s:1202   .bss.hhcd_USB_OTG_FS:0000000000000000 hhcd_USB_OTG_FS
-ARM GAS  /tmp/ccROToq2.s 			page 35
+     /tmp/ccWCZXdv.s:18     .text.HAL_HCD_MspInit:0000000000000000 $t
+     /tmp/ccWCZXdv.s:26     .text.HAL_HCD_MspInit:0000000000000000 HAL_HCD_MspInit
+     /tmp/ccWCZXdv.s:164    .text.HAL_HCD_MspInit:000000000000008c $d
+     /tmp/ccWCZXdv.s:170    .text.HAL_HCD_MspDeInit:0000000000000000 $t
+     /tmp/ccWCZXdv.s:177    .text.HAL_HCD_MspDeInit:0000000000000000 HAL_HCD_MspDeInit
+     /tmp/ccWCZXdv.s:223    .text.HAL_HCD_MspDeInit:0000000000000028 $d
+     /tmp/ccWCZXdv.s:229    .text.HAL_HCD_SOF_Callback:0000000000000000 $t
+     /tmp/ccWCZXdv.s:236    .text.HAL_HCD_SOF_Callback:0000000000000000 HAL_HCD_SOF_Callback
+     /tmp/ccWCZXdv.s:261    .text.HAL_HCD_Connect_Callback:0000000000000000 $t
+     /tmp/ccWCZXdv.s:268    .text.HAL_HCD_Connect_Callback:0000000000000000 HAL_HCD_Connect_Callback
+     /tmp/ccWCZXdv.s:293    .text.HAL_HCD_Disconnect_Callback:0000000000000000 $t
+     /tmp/ccWCZXdv.s:300    .text.HAL_HCD_Disconnect_Callback:0000000000000000 HAL_HCD_Disconnect_Callback
+     /tmp/ccWCZXdv.s:325    .text.HAL_HCD_HC_NotifyURBChange_Callback:0000000000000000 $t
+     /tmp/ccWCZXdv.s:332    .text.HAL_HCD_HC_NotifyURBChange_Callback:0000000000000000 HAL_HCD_HC_NotifyURBChange_Callback
+     /tmp/ccWCZXdv.s:346    .text.HAL_HCD_PortEnabled_Callback:0000000000000000 $t
+     /tmp/ccWCZXdv.s:353    .text.HAL_HCD_PortEnabled_Callback:0000000000000000 HAL_HCD_PortEnabled_Callback
+     /tmp/ccWCZXdv.s:378    .text.HAL_HCD_PortDisabled_Callback:0000000000000000 $t
+     /tmp/ccWCZXdv.s:385    .text.HAL_HCD_PortDisabled_Callback:0000000000000000 HAL_HCD_PortDisabled_Callback
+     /tmp/ccWCZXdv.s:410    .text.USBH_LL_Init:0000000000000000 $t
+     /tmp/ccWCZXdv.s:417    .text.USBH_LL_Init:0000000000000000 USBH_LL_Init
+     /tmp/ccWCZXdv.s:505    .text.USBH_LL_Init:0000000000000050 $d
+     /tmp/ccWCZXdv.s:510    .text.USBH_LL_GetSpeed:0000000000000000 $t
+     /tmp/ccWCZXdv.s:517    .text.USBH_LL_GetSpeed:0000000000000000 USBH_LL_GetSpeed
+     /tmp/ccWCZXdv.s:565    .text.USBH_LL_GetLastXferSize:0000000000000000 $t
+     /tmp/ccWCZXdv.s:572    .text.USBH_LL_GetLastXferSize:0000000000000000 USBH_LL_GetLastXferSize
+     /tmp/ccWCZXdv.s:598    .text.USBH_LL_ClosePipe:0000000000000000 $t
+     /tmp/ccWCZXdv.s:605    .text.USBH_LL_ClosePipe:0000000000000000 USBH_LL_ClosePipe
+     /tmp/ccWCZXdv.s:625    .text.USBH_LL_ActivatePipe:0000000000000000 $t
+     /tmp/ccWCZXdv.s:632    .text.USBH_LL_ActivatePipe:0000000000000000 USBH_LL_ActivatePipe
+     /tmp/ccWCZXdv.s:652    .text.USBH_LL_GetURBState:0000000000000000 $t
+     /tmp/ccWCZXdv.s:659    .text.USBH_LL_GetURBState:0000000000000000 USBH_LL_GetURBState
+     /tmp/ccWCZXdv.s:685    .text.USBH_LL_DriverVBUS:0000000000000000 $t
+     /tmp/ccWCZXdv.s:692    .text.USBH_LL_DriverVBUS:0000000000000000 USBH_LL_DriverVBUS
+     /tmp/ccWCZXdv.s:721    .text.USBH_LL_SetToggle:0000000000000000 $t
+     /tmp/ccWCZXdv.s:728    .text.USBH_LL_SetToggle:0000000000000000 USBH_LL_SetToggle
+     /tmp/ccWCZXdv.s:776    .text.USBH_LL_GetToggle:0000000000000000 $t
+     /tmp/ccWCZXdv.s:783    .text.USBH_LL_GetToggle:0000000000000000 USBH_LL_GetToggle
+     /tmp/ccWCZXdv.s:831    .text.USBH_Delay:0000000000000000 $t
+     /tmp/ccWCZXdv.s:838    .text.USBH_Delay:0000000000000000 USBH_Delay
+     /tmp/ccWCZXdv.s:860    .text.USBH_Get_USB_Status:0000000000000000 $t
+     /tmp/ccWCZXdv.s:867    .text.USBH_Get_USB_Status:0000000000000000 USBH_Get_USB_Status
+     /tmp/ccWCZXdv.s:881    .text.USBH_Get_USB_Status:0000000000000008 $d
+     /tmp/ccWCZXdv.s:907    .text.USBH_LL_DeInit:0000000000000000 $t
+     /tmp/ccWCZXdv.s:914    .text.USBH_LL_DeInit:0000000000000000 USBH_LL_DeInit
+     /tmp/ccWCZXdv.s:948    .text.USBH_LL_Start:0000000000000000 $t
+     /tmp/ccWCZXdv.s:955    .text.USBH_LL_Start:0000000000000000 USBH_LL_Start
+     /tmp/ccWCZXdv.s:989    .text.USBH_LL_Stop:0000000000000000 $t
+     /tmp/ccWCZXdv.s:996    .text.USBH_LL_Stop:0000000000000000 USBH_LL_Stop
+     /tmp/ccWCZXdv.s:1030   .text.USBH_LL_ResetPort:0000000000000000 $t
+     /tmp/ccWCZXdv.s:1037   .text.USBH_LL_ResetPort:0000000000000000 USBH_LL_ResetPort
+     /tmp/ccWCZXdv.s:1071   .text.USBH_LL_OpenPipe:0000000000000000 $t
+     /tmp/ccWCZXdv.s:1078   .text.USBH_LL_OpenPipe:0000000000000000 USBH_LL_OpenPipe
+     /tmp/ccWCZXdv.s:1126   .text.USBH_LL_SubmitURB:0000000000000000 $t
+     /tmp/ccWCZXdv.s:1133   .text.USBH_LL_SubmitURB:0000000000000000 USBH_LL_SubmitURB
+     /tmp/ccWCZXdv.s:1188   .bss.hhcd_USB_OTG_FS:0000000000000000 hhcd_USB_OTG_FS
+ARM GAS  /tmp/ccWCZXdv.s 			page 35
 
 
-     /tmp/ccROToq2.s:1198   .bss.hhcd_USB_OTG_FS:0000000000000000 $d
-     /tmp/ccROToq2.s:898    .text.USBH_Get_USB_Status:000000000000000b $d
-     /tmp/ccROToq2.s:898    .text.USBH_Get_USB_Status:000000000000000c $t
+     /tmp/ccWCZXdv.s:1184   .bss.hhcd_USB_OTG_FS:0000000000000000 $d
+     /tmp/ccWCZXdv.s:884    .text.USBH_Get_USB_Status:000000000000000b $d
+     /tmp/ccWCZXdv.s:884    .text.USBH_Get_USB_Status:000000000000000c $t
 
 UNDEFINED SYMBOLS
 HAL_GPIO_Init
@@ -2059,7 +2056,6 @@ HAL_HCD_GetCurrentSpeed
 HAL_HCD_HC_GetXferCount
 HAL_HCD_HC_GetURBState
 HAL_Delay
-MX_DriverVbusFS
 HAL_HCD_DeInit
 HAL_HCD_Start
 HAL_HCD_Stop

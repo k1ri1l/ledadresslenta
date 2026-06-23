@@ -1,4 +1,4 @@
-ARM GAS  /tmp/ccOYCfBW.s 			page 1
+ARM GAS  /tmp/ccOX2nxv.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
   28:Core/Src/i2c.c **** 
   29:Core/Src/i2c.c **** /* I2C1 init function */
   30:Core/Src/i2c.c **** void MX_I2C1_Init(void)
-ARM GAS  /tmp/ccOYCfBW.s 			page 2
+ARM GAS  /tmp/ccOX2nxv.s 			page 2
 
 
   31:Core/Src/i2c.c **** {
@@ -118,7 +118,7 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
   66 001c C361     		str	r3, [r0, #28]
   48:Core/Src/i2c.c ****   hi2c1.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
   67              		.loc 1 48 3 is_stmt 1 view .LVU17
-ARM GAS  /tmp/ccOYCfBW.s 			page 3
+ARM GAS  /tmp/ccOX2nxv.s 			page 3
 
 
   68              		.loc 1 48 28 is_stmt 0 view .LVU18
@@ -178,7 +178,7 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
  111              	.LCFI1:
  112              		.cfi_def_cfa_offset 12
  113              		.cfi_offset 4, -12
-ARM GAS  /tmp/ccOYCfBW.s 			page 4
+ARM GAS  /tmp/ccOX2nxv.s 			page 4
 
 
  114              		.cfi_offset 5, -8
@@ -214,7 +214,7 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
   69:Core/Src/i2c.c ****     __HAL_RCC_GPIOB_CLK_ENABLE();
   70:Core/Src/i2c.c ****     /**I2C1 GPIO Configuration
   71:Core/Src/i2c.c ****     PB6     ------> I2C1_SCL
-  72:Core/Src/i2c.c ****     PB9     ------> I2C1_SDA
+  72:Core/Src/i2c.c ****     PB7     ------> I2C1_SDA
   73:Core/Src/i2c.c ****     */
   74:Core/Src/i2c.c ****     GPIO_InitStruct.Pin = Audio_SCL_Pin|Audio_SDA_Pin;
   75:Core/Src/i2c.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_OD;
@@ -238,7 +238,7 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
  141              		@ sp needed
  142 001a 30BD     		pop	{r4, r5, pc}
  143              	.LVL4:
-ARM GAS  /tmp/ccOYCfBW.s 			page 5
+ARM GAS  /tmp/ccOX2nxv.s 			page 5
 
 
  144              	.L10:
@@ -272,66 +272,66 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
  165              		.loc 1 74 5 view .LVU39
   74:Core/Src/i2c.c ****     GPIO_InitStruct.Mode = GPIO_MODE_AF_OD;
  166              		.loc 1 74 25 is_stmt 0 view .LVU40
- 167 0034 4FF41073 		mov	r3, #576
- 168 0038 0393     		str	r3, [sp, #12]
+ 167 0034 C023     		movs	r3, #192
+ 168 0036 0393     		str	r3, [sp, #12]
   75:Core/Src/i2c.c ****     GPIO_InitStruct.Pull = GPIO_PULLUP;
  169              		.loc 1 75 5 is_stmt 1 view .LVU41
   75:Core/Src/i2c.c ****     GPIO_InitStruct.Pull = GPIO_PULLUP;
  170              		.loc 1 75 26 is_stmt 0 view .LVU42
- 171 003a 1223     		movs	r3, #18
- 172 003c 0493     		str	r3, [sp, #16]
+ 171 0038 1223     		movs	r3, #18
+ 172 003a 0493     		str	r3, [sp, #16]
   76:Core/Src/i2c.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
  173              		.loc 1 76 5 is_stmt 1 view .LVU43
   76:Core/Src/i2c.c ****     GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
  174              		.loc 1 76 26 is_stmt 0 view .LVU44
- 175 003e 0123     		movs	r3, #1
- 176 0040 0593     		str	r3, [sp, #20]
+ 175 003c 0123     		movs	r3, #1
+ 176 003e 0593     		str	r3, [sp, #20]
   77:Core/Src/i2c.c ****     GPIO_InitStruct.Alternate = GPIO_AF4_I2C1;
  177              		.loc 1 77 5 is_stmt 1 view .LVU45
   78:Core/Src/i2c.c ****     HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
  178              		.loc 1 78 5 view .LVU46
   78:Core/Src/i2c.c ****     HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
  179              		.loc 1 78 31 is_stmt 0 view .LVU47
- 180 0042 0423     		movs	r3, #4
- 181 0044 0793     		str	r3, [sp, #28]
+ 180 0040 0423     		movs	r3, #4
+ 181 0042 0793     		str	r3, [sp, #28]
   79:Core/Src/i2c.c **** 
  182              		.loc 1 79 5 is_stmt 1 view .LVU48
- 183 0046 03A9     		add	r1, sp, #12
- 184 0048 0848     		ldr	r0, .L11+8
-ARM GAS  /tmp/ccOYCfBW.s 			page 6
+ 183 0044 03A9     		add	r1, sp, #12
+ 184 0046 0948     		ldr	r0, .L11+8
+ARM GAS  /tmp/ccOX2nxv.s 			page 6
 
 
  185              	.LVL5:
   79:Core/Src/i2c.c **** 
  186              		.loc 1 79 5 is_stmt 0 view .LVU49
- 187 004a FFF7FEFF 		bl	HAL_GPIO_Init
+ 187 0048 FFF7FEFF 		bl	HAL_GPIO_Init
  188              	.LVL6:
   82:Core/Src/i2c.c ****   /* USER CODE BEGIN I2C1_MspInit 1 */
  189              		.loc 1 82 5 is_stmt 1 view .LVU50
  190              	.LBB3:
   82:Core/Src/i2c.c ****   /* USER CODE BEGIN I2C1_MspInit 1 */
  191              		.loc 1 82 5 view .LVU51
- 192 004e 0295     		str	r5, [sp, #8]
+ 192 004c 0295     		str	r5, [sp, #8]
   82:Core/Src/i2c.c ****   /* USER CODE BEGIN I2C1_MspInit 1 */
  193              		.loc 1 82 5 view .LVU52
- 194 0050 236C     		ldr	r3, [r4, #64]
- 195 0052 43F40013 		orr	r3, r3, #2097152
- 196 0056 2364     		str	r3, [r4, #64]
+ 194 004e 236C     		ldr	r3, [r4, #64]
+ 195 0050 43F40013 		orr	r3, r3, #2097152
+ 196 0054 2364     		str	r3, [r4, #64]
   82:Core/Src/i2c.c ****   /* USER CODE BEGIN I2C1_MspInit 1 */
  197              		.loc 1 82 5 view .LVU53
- 198 0058 236C     		ldr	r3, [r4, #64]
- 199 005a 03F40013 		and	r3, r3, #2097152
- 200 005e 0293     		str	r3, [sp, #8]
+ 198 0056 236C     		ldr	r3, [r4, #64]
+ 199 0058 03F40013 		and	r3, r3, #2097152
+ 200 005c 0293     		str	r3, [sp, #8]
   82:Core/Src/i2c.c ****   /* USER CODE BEGIN I2C1_MspInit 1 */
  201              		.loc 1 82 5 view .LVU54
- 202 0060 029B     		ldr	r3, [sp, #8]
+ 202 005e 029B     		ldr	r3, [sp, #8]
  203              	.LBE3:
   82:Core/Src/i2c.c ****   /* USER CODE BEGIN I2C1_MspInit 1 */
  204              		.loc 1 82 5 view .LVU55
  205              		.loc 1 87 1 is_stmt 0 view .LVU56
- 206 0062 D9E7     		b	.L7
+ 206 0060 DAE7     		b	.L7
  207              	.L12:
- 208              		.align	2
+ 208 0062 00BF     		.align	2
  209              	.L11:
  210 0064 00540040 		.word	1073763328
  211 0068 00380240 		.word	1073887232
@@ -358,7 +358,7 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
   91:Core/Src/i2c.c **** 
   92:Core/Src/i2c.c ****   if(i2cHandle->Instance==I2C1)
  231              		.loc 1 92 3 view .LVU58
-ARM GAS  /tmp/ccOYCfBW.s 			page 7
+ARM GAS  /tmp/ccOX2nxv.s 			page 7
 
 
  232              		.loc 1 92 15 is_stmt 0 view .LVU59
@@ -390,7 +390,7 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
   99:Core/Src/i2c.c **** 
  100:Core/Src/i2c.c ****     /**I2C1 GPIO Configuration
  101:Core/Src/i2c.c ****     PB6     ------> I2C1_SCL
- 102:Core/Src/i2c.c ****     PB9     ------> I2C1_SDA
+ 102:Core/Src/i2c.c ****     PB7     ------> I2C1_SDA
  103:Core/Src/i2c.c ****     */
  104:Core/Src/i2c.c ****     HAL_GPIO_DeInit(Audio_SCL_GPIO_Port, Audio_SCL_Pin);
  251              		.loc 1 104 5 view .LVU63
@@ -404,9 +404,9 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
  105:Core/Src/i2c.c **** 
  106:Core/Src/i2c.c ****     HAL_GPIO_DeInit(Audio_SDA_GPIO_Port, Audio_SDA_Pin);
  259              		.loc 1 106 5 is_stmt 1 view .LVU65
- 260 0020 4FF40071 		mov	r1, #512
- 261 0024 2046     		mov	r0, r4
- 262 0026 FFF7FEFF 		bl	HAL_GPIO_DeInit
+ 260 0020 8021     		movs	r1, #128
+ 261 0022 2046     		mov	r0, r4
+ 262 0024 FFF7FEFF 		bl	HAL_GPIO_DeInit
  263              	.LVL10:
  107:Core/Src/i2c.c **** 
  108:Core/Src/i2c.c ****   /* USER CODE BEGIN I2C1_MspDeInit 1 */
@@ -415,10 +415,10 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
  111:Core/Src/i2c.c ****   }
  112:Core/Src/i2c.c **** }
  264              		.loc 1 112 1 is_stmt 0 view .LVU66
- 265 002a 10BD     		pop	{r4, pc}
+ 265 0028 10BD     		pop	{r4, pc}
  266              	.L21:
- 267              		.align	2
-ARM GAS  /tmp/ccOYCfBW.s 			page 8
+ 267 002a 00BF     		.align	2
+ARM GAS  /tmp/ccOX2nxv.s 			page 8
 
 
  268              	.L20:
@@ -447,22 +447,22 @@ ARM GAS  /tmp/ccOYCfBW.s 			page 1
  290              		.file 7 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h"
  291              		.file 8 "Core/Inc/main.h"
  292              		.file 9 "Core/Inc/i2c.h"
-ARM GAS  /tmp/ccOYCfBW.s 			page 9
+ARM GAS  /tmp/ccOX2nxv.s 			page 9
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 i2c.c
-     /tmp/ccOYCfBW.s:18     .text.MX_I2C1_Init:0000000000000000 $t
-     /tmp/ccOYCfBW.s:26     .text.MX_I2C1_Init:0000000000000000 MX_I2C1_Init
-     /tmp/ccOYCfBW.s:88     .text.MX_I2C1_Init:0000000000000030 $d
-     /tmp/ccOYCfBW.s:95     .text.HAL_I2C_MspInit:0000000000000000 $t
-     /tmp/ccOYCfBW.s:102    .text.HAL_I2C_MspInit:0000000000000000 HAL_I2C_MspInit
-     /tmp/ccOYCfBW.s:210    .text.HAL_I2C_MspInit:0000000000000064 $d
-     /tmp/ccOYCfBW.s:217    .text.HAL_I2C_MspDeInit:0000000000000000 $t
-     /tmp/ccOYCfBW.s:224    .text.HAL_I2C_MspDeInit:0000000000000000 HAL_I2C_MspDeInit
-     /tmp/ccOYCfBW.s:269    .text.HAL_I2C_MspDeInit:000000000000002c $d
-     /tmp/ccOYCfBW.s:281    .bss.hi2c1:0000000000000000 hi2c1
-     /tmp/ccOYCfBW.s:277    .bss.hi2c1:0000000000000000 $d
+     /tmp/ccOX2nxv.s:18     .text.MX_I2C1_Init:0000000000000000 $t
+     /tmp/ccOX2nxv.s:26     .text.MX_I2C1_Init:0000000000000000 MX_I2C1_Init
+     /tmp/ccOX2nxv.s:88     .text.MX_I2C1_Init:0000000000000030 $d
+     /tmp/ccOX2nxv.s:95     .text.HAL_I2C_MspInit:0000000000000000 $t
+     /tmp/ccOX2nxv.s:102    .text.HAL_I2C_MspInit:0000000000000000 HAL_I2C_MspInit
+     /tmp/ccOX2nxv.s:210    .text.HAL_I2C_MspInit:0000000000000064 $d
+     /tmp/ccOX2nxv.s:217    .text.HAL_I2C_MspDeInit:0000000000000000 $t
+     /tmp/ccOX2nxv.s:224    .text.HAL_I2C_MspDeInit:0000000000000000 HAL_I2C_MspDeInit
+     /tmp/ccOX2nxv.s:269    .text.HAL_I2C_MspDeInit:000000000000002c $d
+     /tmp/ccOX2nxv.s:281    .bss.hi2c1:0000000000000000 hi2c1
+     /tmp/ccOX2nxv.s:277    .bss.hi2c1:0000000000000000 $d
 
 UNDEFINED SYMBOLS
 HAL_I2C_Init
