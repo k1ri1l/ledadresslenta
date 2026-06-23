@@ -83,6 +83,7 @@ const char *menuText[MENU_COUNT] =
     "Blue",
     "Brightness"
 };
+volatile uint8_t menuUpdate = 0;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -184,6 +185,8 @@ void DrawMenu(void)
 }
 uint8_t lastCLK = 0;
 
+
+
 void Encoder_Process(void)
 {
     uint8_t clk = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
@@ -191,12 +194,16 @@ void Encoder_Process(void)
     if(clk != lastCLK)
     {
         if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_1) != clk)
+        {
             encoderDir = 1;
+        }
         else
+        {
             encoderDir = -1;
-    }
+        }
 
-    lastCLK = clk;
+        lastCLK = clk;   // 🔥 ВАЖНО: перенос сюда
+    }
 
     if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
     {
@@ -205,22 +212,23 @@ void Encoder_Process(void)
         if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
         {
             buttonPressed = 1;
-
             while(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET);
         }
     }
 }
+
+
 void Menu_Process(void)
 {
     if(encoderDir > 0)
     {
-        menuIndex++;
-
-        if(menuIndex >= MENU_COUNT)
+        if(menuIndex < MENU_COUNT - 1)
+            menuIndex++;
+        else
             menuIndex = 0;
 
         encoderDir = 0;
-        DrawMenu();
+        
     }
 
     if(encoderDir < 0)
@@ -231,7 +239,7 @@ void Menu_Process(void)
             menuIndex--;
 
         encoderDir = 0;
-        DrawMenu();
+        menuUpdate = 1;
     }
 
     if(buttonPressed)
@@ -245,25 +253,26 @@ void Menu_Process(void)
                 break;
 
             case MENU_RED:
-    menuActive = MENU_RED;
-    Set_All_LED(255,0,0);
-    WS2812_Send();
-    break;
+                menuActive = MENU_RED;
+                Set_All_LED(255,0,0);
+                WS2812_Send();
+                break;
 
-case MENU_GREEN:
-    menuActive = MENU_GREEN;
-    Set_All_LED(0,255,0);
-    WS2812_Send();
-    break;
+            case MENU_GREEN:
+                menuActive = MENU_GREEN;
+                Set_All_LED(0,255,0);
+                WS2812_Send();
+                break;
 
-case MENU_BLUE:
-    menuActive = MENU_BLUE;
-    Set_All_LED(0,0,255);
-    WS2812_Send();
-    break;
-    case MENU_BRIGHTNESS:
-    menuActive = MENU_BRIGHTNESS;
-    break;
+            case MENU_BLUE:
+                menuActive = MENU_BLUE;
+                Set_All_LED(0,0,255);
+                WS2812_Send();
+                break;
+
+            case MENU_BRIGHTNESS:
+                menuActive = MENU_BRIGHTNESS;
+                break;
         }
     }
 }
@@ -322,7 +331,7 @@ Set_All_LED(120, 0, 0);     // R G B
 ssd1306_Fill(Black);
 ssd1306_UpdateScreen();
 
-DrawMenu();
+menuUpdate = 1;
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -333,14 +342,15 @@ DrawMenu();
     MX_USB_HOST_Process();
 
     /* USER CODE BEGIN 3 */
-     Encoder_Process();
+    Encoder_Process();
     Menu_Process();
 
     if(menuActive == MENU_RAINBOW)
     {
         Rainbow_Cycle(2);
-        HAL_Delay(10);
     }
+
+    HAL_Delay(2); 
   }
   /* USER CODE END 3 */
 }

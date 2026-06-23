@@ -1,4 +1,4 @@
-ARM GAS  /tmp/cciGwDrf.s 			page 1
+ARM GAS  /tmp/cc5YMFgy.s 			page 1
 
 
    1              		.cpu cortex-m4
@@ -58,7 +58,7 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
   27:Core/Src/main.c **** 
   28:Core/Src/main.c **** /* Private includes ----------------------------------------------------------*/
   29:Core/Src/main.c **** /* USER CODE BEGIN Includes */
-ARM GAS  /tmp/cciGwDrf.s 			page 2
+ARM GAS  /tmp/cc5YMFgy.s 			page 2
 
 
   30:Core/Src/main.c **** #include "ssd1306_fonts.h"
@@ -117,130 +117,131 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
   83:Core/Src/main.c ****     "Blue",
   84:Core/Src/main.c ****     "Brightness"
   85:Core/Src/main.c **** };
-  86:Core/Src/main.c **** /* USER CODE END PV */
-ARM GAS  /tmp/cciGwDrf.s 			page 3
+  86:Core/Src/main.c **** volatile uint8_t menuUpdate = 0;
+ARM GAS  /tmp/cc5YMFgy.s 			page 3
 
 
-  87:Core/Src/main.c **** 
-  88:Core/Src/main.c **** /* Private function prototypes -----------------------------------------------*/
-  89:Core/Src/main.c **** void SystemClock_Config(void);
-  90:Core/Src/main.c **** void MX_USB_HOST_Process(void);
-  91:Core/Src/main.c **** 
-  92:Core/Src/main.c **** /* USER CODE BEGIN PFP */
-  93:Core/Src/main.c **** void WS2812_Send(void);
-  94:Core/Src/main.c **** void Set_LED(uint16_t LEDnum, uint8_t R, uint8_t G, uint8_t B);
-  95:Core/Src/main.c **** void Set_All_LED(uint8_t R, uint8_t G, uint8_t B);
-  96:Core/Src/main.c **** void Rainbow_Cycle(uint8_t speed);
-  97:Core/Src/main.c **** /* USER CODE END PFP */
-  98:Core/Src/main.c **** 
-  99:Core/Src/main.c **** /* Private user code ---------------------------------------------------------*/
- 100:Core/Src/main.c **** /* USER CODE BEGIN 0 */
- 101:Core/Src/main.c **** void Set_LED(uint16_t LEDnum, uint8_t R, uint8_t G, uint8_t B)
- 102:Core/Src/main.c **** {
-  30              		.loc 1 102 1 view -0
+  87:Core/Src/main.c **** /* USER CODE END PV */
+  88:Core/Src/main.c **** 
+  89:Core/Src/main.c **** /* Private function prototypes -----------------------------------------------*/
+  90:Core/Src/main.c **** void SystemClock_Config(void);
+  91:Core/Src/main.c **** void MX_USB_HOST_Process(void);
+  92:Core/Src/main.c **** 
+  93:Core/Src/main.c **** /* USER CODE BEGIN PFP */
+  94:Core/Src/main.c **** void WS2812_Send(void);
+  95:Core/Src/main.c **** void Set_LED(uint16_t LEDnum, uint8_t R, uint8_t G, uint8_t B);
+  96:Core/Src/main.c **** void Set_All_LED(uint8_t R, uint8_t G, uint8_t B);
+  97:Core/Src/main.c **** void Rainbow_Cycle(uint8_t speed);
+  98:Core/Src/main.c **** /* USER CODE END PFP */
+  99:Core/Src/main.c **** 
+ 100:Core/Src/main.c **** /* Private user code ---------------------------------------------------------*/
+ 101:Core/Src/main.c **** /* USER CODE BEGIN 0 */
+ 102:Core/Src/main.c **** void Set_LED(uint16_t LEDnum, uint8_t R, uint8_t G, uint8_t B)
+ 103:Core/Src/main.c **** {
+  30              		.loc 1 103 1 view -0
   31              		.cfi_startproc
   32              		@ args = 0, pretend = 0, frame = 0
   33              		@ frame_needed = 0, uses_anonymous_args = 0
- 103:Core/Src/main.c ****     if (LEDnum >= MAX_LED) return;
-  34              		.loc 1 103 5 view .LVU1
-  35              		.loc 1 103 8 is_stmt 0 view .LVU2
+ 104:Core/Src/main.c ****     if (LEDnum >= MAX_LED) return;
+  34              		.loc 1 104 5 view .LVU1
+  35              		.loc 1 104 8 is_stmt 0 view .LVU2
   36 0000 0328     		cmp	r0, #3
   37 0002 1FD8     		bhi	.L8
- 102:Core/Src/main.c ****     if (LEDnum >= MAX_LED) return;
-  38              		.loc 1 102 1 view .LVU3
+ 103:Core/Src/main.c ****     if (LEDnum >= MAX_LED) return;
+  38              		.loc 1 103 1 view .LVU3
   39 0004 00B5     		push	{lr}
   40              	.LCFI0:
   41              		.cfi_def_cfa_offset 4
   42              		.cfi_offset 14, -4
- 104:Core/Src/main.c **** 
- 105:Core/Src/main.c ****     uint32_t color = ((G << 16) | (R << 8) | B);
-  43              		.loc 1 105 5 is_stmt 1 view .LVU4
-  44              		.loc 1 105 38 is_stmt 0 view .LVU5
+ 105:Core/Src/main.c **** 
+ 106:Core/Src/main.c ****     uint32_t color = ((G << 16) | (R << 8) | B);
+  43              		.loc 1 106 5 is_stmt 1 view .LVU4
+  44              		.loc 1 106 38 is_stmt 0 view .LVU5
   45 0006 0902     		lsls	r1, r1, #8
   46              	.LVL1:
-  47              		.loc 1 105 33 view .LVU6
+  47              		.loc 1 106 33 view .LVU6
   48 0008 41EA024E 		orr	lr, r1, r2, lsl #16
-  49              		.loc 1 105 44 view .LVU7
+  49              		.loc 1 106 44 view .LVU7
   50 000c 43EA0E0E 		orr	lr, r3, lr
   51              	.LVL2:
- 106:Core/Src/main.c ****     uint16_t offset = LEDnum * 24;
-  52              		.loc 1 106 5 is_stmt 1 view .LVU8
-  53              		.loc 1 106 14 is_stmt 0 view .LVU9
+ 107:Core/Src/main.c ****     uint16_t offset = LEDnum * 24;
+  52              		.loc 1 107 5 is_stmt 1 view .LVU8
+  53              		.loc 1 107 14 is_stmt 0 view .LVU9
   54 0010 00EB4000 		add	r0, r0, r0, lsl #1
   55              	.LVL3:
-  56              		.loc 1 106 14 view .LVU10
+  56              		.loc 1 107 14 view .LVU10
   57 0014 C100     		lsls	r1, r0, #3
   58 0016 89B2     		uxth	r1, r1
   59              	.LVL4:
- 107:Core/Src/main.c **** 
- 108:Core/Src/main.c ****     for (int i = 23; i >= 0; i--)
-  60              		.loc 1 108 5 is_stmt 1 view .LVU11
+ 108:Core/Src/main.c **** 
+ 109:Core/Src/main.c ****     for (int i = 23; i >= 0; i--)
+  60              		.loc 1 109 5 is_stmt 1 view .LVU11
   61              	.LBB4:
-  62              		.loc 1 108 10 view .LVU12
-  63              		.loc 1 108 14 is_stmt 0 view .LVU13
-ARM GAS  /tmp/cciGwDrf.s 			page 4
+  62              		.loc 1 109 10 view .LVU12
+ARM GAS  /tmp/cc5YMFgy.s 			page 4
 
 
+  63              		.loc 1 109 14 is_stmt 0 view .LVU13
   64 0018 1723     		movs	r3, #23
   65              	.LVL5:
-  66              		.loc 1 108 5 view .LVU14
+  66              		.loc 1 109 5 view .LVU14
   67 001a 07E0     		b	.L3
   68              	.LVL6:
   69              	.L6:
- 109:Core/Src/main.c ****     {
- 110:Core/Src/main.c ****         ws2812_buffer[offset++] = (color & (1 << i)) ? 0b110 : 0b100;   // 2.5 Мбит/с
-  70              		.loc 1 110 33 view .LVU15
+ 110:Core/Src/main.c ****     {
+ 111:Core/Src/main.c ****         ws2812_buffer[offset++] = (color & (1 << i)) ? 0b110 : 0b100;   // 2.5 Мбит/с
+  70              		.loc 1 111 33 view .LVU15
   71 001c 4FF0040C 		mov	ip, #4
   72              	.L4:
-  73              		.loc 1 110 29 discriminator 4 view .LVU16
+  73              		.loc 1 111 29 discriminator 4 view .LVU16
   74 0020 4A1C     		adds	r2, r1, #1
   75              	.LVL7:
-  76              		.loc 1 110 33 discriminator 4 view .LVU17
+  76              		.loc 1 111 33 discriminator 4 view .LVU17
   77 0022 0948     		ldr	r0, .L12
   78 0024 00F801C0 		strb	ip, [r0, r1]
- 108:Core/Src/main.c ****     {
-  79              		.loc 1 108 30 is_stmt 1 discriminator 4 view .LVU18
- 108:Core/Src/main.c ****     {
-  80              		.loc 1 108 31 is_stmt 0 discriminator 4 view .LVU19
+ 109:Core/Src/main.c ****     {
+  79              		.loc 1 109 30 is_stmt 1 discriminator 4 view .LVU18
+ 109:Core/Src/main.c ****     {
+  80              		.loc 1 109 31 is_stmt 0 discriminator 4 view .LVU19
   81 0028 013B     		subs	r3, r3, #1
   82              	.LVL8:
-  83              		.loc 1 110 29 discriminator 4 view .LVU20
+  83              		.loc 1 111 29 discriminator 4 view .LVU20
   84 002a 91B2     		uxth	r1, r2
   85              	.LVL9:
   86              	.L3:
- 108:Core/Src/main.c ****     {
-  87              		.loc 1 108 22 is_stmt 1 discriminator 2 view .LVU21
- 108:Core/Src/main.c ****     {
-  88              		.loc 1 108 5 is_stmt 0 discriminator 2 view .LVU22
+ 109:Core/Src/main.c ****     {
+  87              		.loc 1 109 22 is_stmt 1 discriminator 2 view .LVU21
+ 109:Core/Src/main.c ****     {
+  88              		.loc 1 109 5 is_stmt 0 discriminator 2 view .LVU22
   89 002c 002B     		cmp	r3, #0
   90 002e 07DB     		blt	.L11
-  91              		.loc 1 110 9 is_stmt 1 view .LVU23
-  92              		.loc 1 110 47 is_stmt 0 view .LVU24
+  91              		.loc 1 111 9 is_stmt 1 view .LVU23
+  92              		.loc 1 111 47 is_stmt 0 view .LVU24
   93 0030 0122     		movs	r2, #1
   94 0032 9A40     		lsls	r2, r2, r3
-  95              		.loc 1 110 33 view .LVU25
+  95              		.loc 1 111 33 view .LVU25
   96 0034 12EA0E0F 		tst	r2, lr
   97 0038 F0D0     		beq	.L6
   98 003a 4FF0060C 		mov	ip, #6
   99 003e EFE7     		b	.L4
  100              	.L11:
- 101              		.loc 1 110 33 view .LVU26
+ 101              		.loc 1 111 33 view .LVU26
  102              	.LBE4:
- 111:Core/Src/main.c ****     }
- 112:Core/Src/main.c **** }
- 103              		.loc 1 112 1 view .LVU27
+ 112:Core/Src/main.c ****     }
+ 113:Core/Src/main.c **** }
+ 103              		.loc 1 113 1 view .LVU27
  104 0040 5DF804FB 		ldr	pc, [sp], #4
  105              	.LVL10:
  106              	.L8:
  107              	.LCFI1:
  108              		.cfi_def_cfa_offset 0
  109              		.cfi_restore 14
- 110              		.loc 1 112 1 view .LVU28
+ 110              		.loc 1 113 1 view .LVU28
  111 0044 7047     		bx	lr
+ARM GAS  /tmp/cc5YMFgy.s 			page 5
+
+
  112              	.L13:
-ARM GAS  /tmp/cciGwDrf.s 			page 5
-
-
  113 0046 00BF     		.align	2
  114              	.L12:
  115 0048 00000000 		.word	.LANCHOR0
@@ -256,14 +257,14 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  127              	Set_All_LED:
  128              	.LVL11:
  129              	.LFB138:
- 113:Core/Src/main.c **** 
- 114:Core/Src/main.c **** void Set_All_LED(uint8_t R, uint8_t G, uint8_t B)
- 115:Core/Src/main.c **** {
- 130              		.loc 1 115 1 is_stmt 1 view -0
+ 114:Core/Src/main.c **** 
+ 115:Core/Src/main.c **** void Set_All_LED(uint8_t R, uint8_t G, uint8_t B)
+ 116:Core/Src/main.c **** {
+ 130              		.loc 1 116 1 is_stmt 1 view -0
  131              		.cfi_startproc
  132              		@ args = 0, pretend = 0, frame = 0
  133              		@ frame_needed = 0, uses_anonymous_args = 0
- 134              		.loc 1 115 1 is_stmt 0 view .LVU30
+ 134              		.loc 1 116 1 is_stmt 0 view .LVU30
  135 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
  136              	.LCFI2:
  137              		.cfi_def_cfa_offset 24
@@ -276,50 +277,50 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  144 0002 0746     		mov	r7, r0
  145 0004 0E46     		mov	r6, r1
  146 0006 1546     		mov	r5, r2
- 116:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
- 147              		.loc 1 116 5 is_stmt 1 view .LVU31
+ 117:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
+ 147              		.loc 1 117 5 is_stmt 1 view .LVU31
  148              	.LBB5:
- 149              		.loc 1 116 10 view .LVU32
+ 149              		.loc 1 117 10 view .LVU32
  150              	.LVL12:
- 151              		.loc 1 116 19 is_stmt 0 view .LVU33
+ 151              		.loc 1 117 19 is_stmt 0 view .LVU33
  152 0008 0024     		movs	r4, #0
- 153              		.loc 1 116 5 view .LVU34
+ 153              		.loc 1 117 5 view .LVU34
  154 000a 07E0     		b	.L15
  155              	.LVL13:
  156              	.L16:
- 117:Core/Src/main.c ****         Set_LED(i, R, G, B);
- 157              		.loc 1 117 9 is_stmt 1 discriminator 3 view .LVU35
+ 118:Core/Src/main.c ****         Set_LED(i, R, G, B);
+ 157              		.loc 1 118 9 is_stmt 1 discriminator 3 view .LVU35
  158 000c 2B46     		mov	r3, r5
  159 000e 3246     		mov	r2, r6
  160 0010 3946     		mov	r1, r7
  161 0012 2046     		mov	r0, r4
  162 0014 FFF7FEFF 		bl	Set_LED
  163              	.LVL14:
- 116:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
- 164              		.loc 1 116 39 discriminator 3 view .LVU36
- 116:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
-ARM GAS  /tmp/cciGwDrf.s 			page 6
+ 117:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
+ 164              		.loc 1 117 39 discriminator 3 view .LVU36
+ARM GAS  /tmp/cc5YMFgy.s 			page 6
 
 
- 165              		.loc 1 116 40 is_stmt 0 discriminator 3 view .LVU37
+ 117:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
+ 165              		.loc 1 117 40 is_stmt 0 discriminator 3 view .LVU37
  166 0018 0134     		adds	r4, r4, #1
  167              	.LVL15:
- 116:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
- 168              		.loc 1 116 40 discriminator 3 view .LVU38
+ 117:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
+ 168              		.loc 1 117 40 discriminator 3 view .LVU38
  169 001a A4B2     		uxth	r4, r4
  170              	.LVL16:
  171              	.L15:
- 116:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
- 172              		.loc 1 116 26 is_stmt 1 discriminator 1 view .LVU39
- 116:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
- 173              		.loc 1 116 5 is_stmt 0 discriminator 1 view .LVU40
+ 117:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
+ 172              		.loc 1 117 26 is_stmt 1 discriminator 1 view .LVU39
+ 117:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
+ 173              		.loc 1 117 5 is_stmt 0 discriminator 1 view .LVU40
  174 001c 032C     		cmp	r4, #3
  175 001e F5D9     		bls	.L16
  176              	.LBE5:
- 118:Core/Src/main.c **** }
- 177              		.loc 1 118 1 view .LVU41
+ 119:Core/Src/main.c **** }
+ 177              		.loc 1 119 1 view .LVU41
  178 0020 F8BD     		pop	{r3, r4, r5, r6, r7, pc}
- 179              		.loc 1 118 1 view .LVU42
+ 179              		.loc 1 119 1 view .LVU42
  180              		.cfi_endproc
  181              	.LFE138:
  183              		.section	.text.WS2812_Send,"ax",%progbits
@@ -331,10 +332,10 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  189              		.fpu fpv4-sp-d16
  191              	WS2812_Send:
  192              	.LFB139:
- 119:Core/Src/main.c **** 
- 120:Core/Src/main.c **** void WS2812_Send(void)
- 121:Core/Src/main.c **** {
- 193              		.loc 1 121 1 is_stmt 1 view -0
+ 120:Core/Src/main.c **** 
+ 121:Core/Src/main.c **** void WS2812_Send(void)
+ 122:Core/Src/main.c **** {
+ 193              		.loc 1 122 1 is_stmt 1 view -0
  194              		.cfi_startproc
  195              		@ args = 0, pretend = 0, frame = 0
  196              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -343,53 +344,53 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  199              		.cfi_def_cfa_offset 8
  200              		.cfi_offset 3, -8
  201              		.cfi_offset 14, -4
- 122:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
- 202              		.loc 1 122 5 view .LVU44
+ 123:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
+ 202              		.loc 1 123 5 view .LVU44
  203              	.LBB6:
- 204              		.loc 1 122 10 view .LVU45
+ 204              		.loc 1 123 10 view .LVU45
  205              	.LVL17:
- 206              		.loc 1 122 14 is_stmt 0 view .LVU46
+ 206              		.loc 1 123 14 is_stmt 0 view .LVU46
  207 0002 6023     		movs	r3, #96
- 208              		.loc 1 122 5 view .LVU47
+ 208              		.loc 1 123 5 view .LVU47
  209 0004 03E0     		b	.L19
  210              	.LVL18:
  211              	.L20:
- 123:Core/Src/main.c ****         ws2812_buffer[i] = 0x00;
- 212              		.loc 1 123 9 is_stmt 1 discriminator 3 view .LVU48
- 213              		.loc 1 123 26 is_stmt 0 discriminator 3 view .LVU49
+ 124:Core/Src/main.c ****         ws2812_buffer[i] = 0x00;
+ 212              		.loc 1 124 9 is_stmt 1 discriminator 3 view .LVU48
+ 213              		.loc 1 124 26 is_stmt 0 discriminator 3 view .LVU49
+ARM GAS  /tmp/cc5YMFgy.s 			page 7
+
+
  214 0006 074A     		ldr	r2, .L22
-ARM GAS  /tmp/cciGwDrf.s 			page 7
-
-
  215 0008 0021     		movs	r1, #0
  216 000a D154     		strb	r1, [r2, r3]
- 122:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
- 217              		.loc 1 122 57 is_stmt 1 discriminator 3 view .LVU50
- 122:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
- 218              		.loc 1 122 58 is_stmt 0 discriminator 3 view .LVU51
+ 123:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
+ 217              		.loc 1 123 57 is_stmt 1 discriminator 3 view .LVU50
+ 123:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
+ 218              		.loc 1 123 58 is_stmt 0 discriminator 3 view .LVU51
  219 000c 0133     		adds	r3, r3, #1
  220              	.LVL19:
  221              	.L19:
- 122:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
- 222              		.loc 1 122 32 is_stmt 1 discriminator 1 view .LVU52
- 122:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
- 223              		.loc 1 122 5 is_stmt 0 discriminator 1 view .LVU53
+ 123:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
+ 222              		.loc 1 123 32 is_stmt 1 discriminator 1 view .LVU52
+ 123:Core/Src/main.c ****     for (int i = 24 * MAX_LED; i < (24 * MAX_LED + 50); i++)
+ 223              		.loc 1 123 5 is_stmt 0 discriminator 1 view .LVU53
  224 000e 912B     		cmp	r3, #145
  225 0010 F9DD     		ble	.L20
  226              	.LBE6:
- 124:Core/Src/main.c **** 
- 125:Core/Src/main.c ****     HAL_SPI_Transmit(&hspi1, ws2812_buffer, 24*MAX_LED + 50, HAL_MAX_DELAY);
- 227              		.loc 1 125 5 is_stmt 1 view .LVU54
+ 125:Core/Src/main.c **** 
+ 126:Core/Src/main.c ****     HAL_SPI_Transmit(&hspi1, ws2812_buffer, 24*MAX_LED + 50, HAL_MAX_DELAY);
+ 227              		.loc 1 126 5 is_stmt 1 view .LVU54
  228 0012 4FF0FF33 		mov	r3, #-1
  229              	.LVL20:
- 230              		.loc 1 125 5 is_stmt 0 view .LVU55
+ 230              		.loc 1 126 5 is_stmt 0 view .LVU55
  231 0016 9222     		movs	r2, #146
  232 0018 0249     		ldr	r1, .L22
  233 001a 0348     		ldr	r0, .L22+4
  234 001c FFF7FEFF 		bl	HAL_SPI_Transmit
  235              	.LVL21:
- 126:Core/Src/main.c **** }
- 236              		.loc 1 126 1 view .LVU56
+ 127:Core/Src/main.c **** }
+ 236              		.loc 1 127 1 view .LVU56
  237 0020 08BD     		pop	{r3, pc}
  238              	.L23:
  239 0022 00BF     		.align	2
@@ -408,139 +409,139 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  254              	Wheel:
  255              	.LVL22:
  256              	.LFB140:
- 127:Core/Src/main.c **** 
- 128:Core/Src/main.c **** // Плавная радуга (Wheel)
- 129:Core/Src/main.c **** void Wheel(uint8_t pos, uint8_t *r, uint8_t *g, uint8_t *b)
- 130:Core/Src/main.c **** {
- 257              		.loc 1 130 1 is_stmt 1 view -0
+ 128:Core/Src/main.c **** 
+ 129:Core/Src/main.c **** // Плавная радуга (Wheel)
+ 130:Core/Src/main.c **** void Wheel(uint8_t pos, uint8_t *r, uint8_t *g, uint8_t *b)
+ 131:Core/Src/main.c **** {
+ 257              		.loc 1 131 1 is_stmt 1 view -0
  258              		.cfi_startproc
  259              		@ args = 0, pretend = 0, frame = 0
  260              		@ frame_needed = 0, uses_anonymous_args = 0
  261              		@ link register save eliminated.
- 131:Core/Src/main.c ****     pos = 255 - pos;
-ARM GAS  /tmp/cciGwDrf.s 			page 8
+ARM GAS  /tmp/cc5YMFgy.s 			page 8
 
 
- 262              		.loc 1 131 5 view .LVU58
- 263              		.loc 1 131 9 is_stmt 0 view .LVU59
+ 132:Core/Src/main.c ****     pos = 255 - pos;
+ 262              		.loc 1 132 5 view .LVU58
+ 263              		.loc 1 132 9 is_stmt 0 view .LVU59
  264 0000 C043     		mvns	r0, r0
  265              	.LVL23:
- 266              		.loc 1 131 9 view .LVU60
+ 266              		.loc 1 132 9 view .LVU60
  267 0002 C0B2     		uxtb	r0, r0
  268              	.LVL24:
- 132:Core/Src/main.c ****     if (pos < 85)
- 269              		.loc 1 132 5 is_stmt 1 view .LVU61
- 270              		.loc 1 132 8 is_stmt 0 view .LVU62
+ 133:Core/Src/main.c ****     if (pos < 85)
+ 269              		.loc 1 133 5 is_stmt 1 view .LVU61
+ 270              		.loc 1 133 8 is_stmt 0 view .LVU62
  271 0004 5428     		cmp	r0, #84
  272 0006 0BD8     		bhi	.L25
- 133:Core/Src/main.c ****     {
- 134:Core/Src/main.c ****         *r = 255 - pos * 3;
- 273              		.loc 1 134 9 is_stmt 1 view .LVU63
- 274              		.loc 1 134 18 is_stmt 0 view .LVU64
+ 134:Core/Src/main.c ****     {
+ 135:Core/Src/main.c ****         *r = 255 - pos * 3;
+ 273              		.loc 1 135 9 is_stmt 1 view .LVU63
+ 274              		.loc 1 135 18 is_stmt 0 view .LVU64
  275 0008 A0EB800C 		sub	ip, r0, r0, lsl #2
  276 000c 0CF1FF3C 		add	ip, ip, #-1
- 277              		.loc 1 134 12 view .LVU65
+ 277              		.loc 1 135 12 view .LVU65
  278 0010 81F800C0 		strb	ip, [r1]
- 135:Core/Src/main.c ****         *g = 0;
- 279              		.loc 1 135 9 is_stmt 1 view .LVU66
- 280              		.loc 1 135 12 is_stmt 0 view .LVU67
+ 136:Core/Src/main.c ****         *g = 0;
+ 279              		.loc 1 136 9 is_stmt 1 view .LVU66
+ 280              		.loc 1 136 12 is_stmt 0 view .LVU67
  281 0014 0021     		movs	r1, #0
  282              	.LVL25:
- 283              		.loc 1 135 12 view .LVU68
+ 283              		.loc 1 136 12 view .LVU68
  284 0016 1170     		strb	r1, [r2]
- 136:Core/Src/main.c ****         *b = pos * 3;
- 285              		.loc 1 136 9 is_stmt 1 view .LVU69
- 286              		.loc 1 136 12 is_stmt 0 view .LVU70
+ 137:Core/Src/main.c ****         *b = pos * 3;
+ 285              		.loc 1 137 9 is_stmt 1 view .LVU69
+ 286              		.loc 1 137 12 is_stmt 0 view .LVU70
  287 0018 00EB4000 		add	r0, r0, r0, lsl #1
  288              	.LVL26:
- 289              		.loc 1 136 12 view .LVU71
+ 289              		.loc 1 137 12 view .LVU71
  290 001c 1870     		strb	r0, [r3]
  291 001e 7047     		bx	lr
  292              	.LVL27:
  293              	.L25:
- 137:Core/Src/main.c ****     }
- 138:Core/Src/main.c ****     else if (pos < 170)
- 294              		.loc 1 138 10 is_stmt 1 view .LVU72
- 295              		.loc 1 138 13 is_stmt 0 view .LVU73
+ 138:Core/Src/main.c ****     }
+ 139:Core/Src/main.c ****     else if (pos < 170)
+ 294              		.loc 1 139 10 is_stmt 1 view .LVU72
+ 295              		.loc 1 139 13 is_stmt 0 view .LVU73
  296 0020 A928     		cmp	r0, #169
  297 0022 0DD8     		bhi	.L27
- 139:Core/Src/main.c ****     {
- 140:Core/Src/main.c ****         pos -= 85;
- 298              		.loc 1 140 9 is_stmt 1 view .LVU74
- 299              		.loc 1 140 13 is_stmt 0 view .LVU75
+ 140:Core/Src/main.c ****     {
+ 141:Core/Src/main.c ****         pos -= 85;
+ 298              		.loc 1 141 9 is_stmt 1 view .LVU74
+ 299              		.loc 1 141 13 is_stmt 0 view .LVU75
  300 0024 5538     		subs	r0, r0, #85
  301              	.LVL28:
- 302              		.loc 1 140 13 view .LVU76
+ 302              		.loc 1 141 13 view .LVU76
  303 0026 C0B2     		uxtb	r0, r0
  304              	.LVL29:
- 141:Core/Src/main.c ****         *r = 0;
- 305              		.loc 1 141 9 is_stmt 1 view .LVU77
- 306              		.loc 1 141 12 is_stmt 0 view .LVU78
+ 142:Core/Src/main.c ****         *r = 0;
+ 305              		.loc 1 142 9 is_stmt 1 view .LVU77
+ 306              		.loc 1 142 12 is_stmt 0 view .LVU78
  307 0028 4FF0000C 		mov	ip, #0
+ARM GAS  /tmp/cc5YMFgy.s 			page 9
+
+
  308 002c 81F800C0 		strb	ip, [r1]
-ARM GAS  /tmp/cciGwDrf.s 			page 9
-
-
- 142:Core/Src/main.c ****         *g = pos * 3;
- 309              		.loc 1 142 9 is_stmt 1 view .LVU79
- 310              		.loc 1 142 12 is_stmt 0 view .LVU80
+ 143:Core/Src/main.c ****         *g = pos * 3;
+ 309              		.loc 1 143 9 is_stmt 1 view .LVU79
+ 310              		.loc 1 143 12 is_stmt 0 view .LVU80
  311 0030 00EB4001 		add	r1, r0, r0, lsl #1
  312              	.LVL30:
- 313              		.loc 1 142 12 view .LVU81
+ 313              		.loc 1 143 12 view .LVU81
  314 0034 1170     		strb	r1, [r2]
- 143:Core/Src/main.c ****         *b = 255 - pos * 3;
- 315              		.loc 1 143 9 is_stmt 1 view .LVU82
- 316              		.loc 1 143 18 is_stmt 0 view .LVU83
+ 144:Core/Src/main.c ****         *b = 255 - pos * 3;
+ 315              		.loc 1 144 9 is_stmt 1 view .LVU82
+ 316              		.loc 1 144 18 is_stmt 0 view .LVU83
  317 0036 A0EB8000 		sub	r0, r0, r0, lsl #2
  318              	.LVL31:
- 319              		.loc 1 143 18 view .LVU84
+ 319              		.loc 1 144 18 view .LVU84
  320 003a 0138     		subs	r0, r0, #1
- 321              		.loc 1 143 12 view .LVU85
+ 321              		.loc 1 144 12 view .LVU85
  322 003c 1870     		strb	r0, [r3]
  323 003e 7047     		bx	lr
  324              	.LVL32:
  325              	.L27:
- 144:Core/Src/main.c ****     }
- 145:Core/Src/main.c ****     else
- 146:Core/Src/main.c ****     {
- 147:Core/Src/main.c ****         pos -= 170;
- 326              		.loc 1 147 9 is_stmt 1 view .LVU86
- 327              		.loc 1 147 13 is_stmt 0 view .LVU87
+ 145:Core/Src/main.c ****     }
+ 146:Core/Src/main.c ****     else
+ 147:Core/Src/main.c ****     {
+ 148:Core/Src/main.c ****         pos -= 170;
+ 326              		.loc 1 148 9 is_stmt 1 view .LVU86
+ 327              		.loc 1 148 13 is_stmt 0 view .LVU87
  328 0040 5630     		adds	r0, r0, #86
  329              	.LVL33:
- 330              		.loc 1 147 13 view .LVU88
+ 330              		.loc 1 148 13 view .LVU88
  331 0042 C0B2     		uxtb	r0, r0
  332              	.LVL34:
- 148:Core/Src/main.c ****         *r = pos * 3;
- 333              		.loc 1 148 9 is_stmt 1 view .LVU89
- 334              		.loc 1 148 12 is_stmt 0 view .LVU90
+ 149:Core/Src/main.c ****         *r = pos * 3;
+ 333              		.loc 1 149 9 is_stmt 1 view .LVU89
+ 334              		.loc 1 149 12 is_stmt 0 view .LVU90
  335 0044 00EB400C 		add	ip, r0, r0, lsl #1
  336 0048 81F800C0 		strb	ip, [r1]
- 149:Core/Src/main.c ****         *g = 255 - pos * 3;
- 337              		.loc 1 149 9 is_stmt 1 view .LVU91
- 338              		.loc 1 149 18 is_stmt 0 view .LVU92
+ 150:Core/Src/main.c ****         *g = 255 - pos * 3;
+ 337              		.loc 1 150 9 is_stmt 1 view .LVU91
+ 338              		.loc 1 150 18 is_stmt 0 view .LVU92
  339 004c A0EB8000 		sub	r0, r0, r0, lsl #2
  340              	.LVL35:
- 341              		.loc 1 149 18 view .LVU93
+ 341              		.loc 1 150 18 view .LVU93
  342 0050 0138     		subs	r0, r0, #1
- 343              		.loc 1 149 12 view .LVU94
+ 343              		.loc 1 150 12 view .LVU94
  344 0052 1070     		strb	r0, [r2]
- 150:Core/Src/main.c ****         *b = 0;
- 345              		.loc 1 150 9 is_stmt 1 view .LVU95
- 346              		.loc 1 150 12 is_stmt 0 view .LVU96
+ 151:Core/Src/main.c ****         *b = 0;
+ 345              		.loc 1 151 9 is_stmt 1 view .LVU95
+ 346              		.loc 1 151 12 is_stmt 0 view .LVU96
  347 0054 0022     		movs	r2, #0
  348              	.LVL36:
- 349              		.loc 1 150 12 view .LVU97
+ 349              		.loc 1 151 12 view .LVU97
  350 0056 1A70     		strb	r2, [r3]
- 151:Core/Src/main.c ****     }
- 152:Core/Src/main.c **** }
- 351              		.loc 1 152 1 view .LVU98
+ 152:Core/Src/main.c ****     }
+ 153:Core/Src/main.c **** }
+ 351              		.loc 1 153 1 view .LVU98
  352 0058 7047     		bx	lr
  353              		.cfi_endproc
+ARM GAS  /tmp/cc5YMFgy.s 			page 10
+
+
  354              	.LFE140:
-ARM GAS  /tmp/cciGwDrf.s 			page 10
-
-
  356              		.section	.text.Rainbow_Cycle,"ax",%progbits
  357              		.align	1
  358              		.global	Rainbow_Cycle
@@ -551,15 +552,15 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  364              	Rainbow_Cycle:
  365              	.LVL37:
  366              	.LFB141:
- 153:Core/Src/main.c **** 
- 154:Core/Src/main.c **** // Основная функция радуги
- 155:Core/Src/main.c **** void Rainbow_Cycle(uint8_t speed)
- 156:Core/Src/main.c **** {
- 367              		.loc 1 156 1 is_stmt 1 view -0
+ 154:Core/Src/main.c **** 
+ 155:Core/Src/main.c **** // Основная функция радуги
+ 156:Core/Src/main.c **** void Rainbow_Cycle(uint8_t speed)
+ 157:Core/Src/main.c **** {
+ 367              		.loc 1 157 1 is_stmt 1 view -0
  368              		.cfi_startproc
  369              		@ args = 0, pretend = 0, frame = 8
  370              		@ frame_needed = 0, uses_anonymous_args = 0
- 371              		.loc 1 156 1 is_stmt 0 view .LVU100
+ 371              		.loc 1 157 1 is_stmt 0 view .LVU100
  372 0000 30B5     		push	{r4, r5, lr}
  373              	.LCFI4:
  374              		.cfi_def_cfa_offset 12
@@ -570,23 +571,23 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  379              	.LCFI5:
  380              		.cfi_def_cfa_offset 24
  381 0004 0546     		mov	r5, r0
- 157:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
- 382              		.loc 1 157 5 is_stmt 1 view .LVU101
+ 158:Core/Src/main.c ****     for (uint16_t i = 0; i < MAX_LED; i++)
+ 382              		.loc 1 158 5 is_stmt 1 view .LVU101
  383              	.LBB7:
- 384              		.loc 1 157 10 view .LVU102
+ 384              		.loc 1 158 10 view .LVU102
  385              	.LVL38:
- 386              		.loc 1 157 19 is_stmt 0 view .LVU103
+ 386              		.loc 1 158 19 is_stmt 0 view .LVU103
  387 0006 0024     		movs	r4, #0
- 388              		.loc 1 157 5 view .LVU104
+ 388              		.loc 1 158 5 view .LVU104
  389 0008 17E0     		b	.L29
  390              	.LVL39:
  391              	.L30:
  392              	.LBB8:
- 158:Core/Src/main.c ****     {
- 159:Core/Src/main.c ****         uint8_t r, g, b;
- 393              		.loc 1 159 9 is_stmt 1 discriminator 3 view .LVU105
- 160:Core/Src/main.c ****         Wheel((i * 256 / MAX_LED + rainbow_offset) & 255, &r, &g, &b);
- 394              		.loc 1 160 9 discriminator 3 view .LVU106
+ 159:Core/Src/main.c ****     {
+ 160:Core/Src/main.c ****         uint8_t r, g, b;
+ 393              		.loc 1 160 9 is_stmt 1 discriminator 3 view .LVU105
+ 161:Core/Src/main.c ****         Wheel((i * 256 / MAX_LED + rainbow_offset) & 255, &r, &g, &b);
+ 394              		.loc 1 161 9 discriminator 3 view .LVU106
  395 000a 114B     		ldr	r3, .L32
  396 000c 1868     		ldr	r0, [r3]
  397 000e 00EB8410 		add	r0, r0, r4, lsl #6
@@ -596,11 +597,11 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  401 001e C0B2     		uxtb	r0, r0
  402 0020 FFF7FEFF 		bl	Wheel
  403              	.LVL40:
- 161:Core/Src/main.c ****         Set_LED(i, r, g, b);
- 404              		.loc 1 161 9 discriminator 3 view .LVU107
-ARM GAS  /tmp/cciGwDrf.s 			page 11
+ 162:Core/Src/main.c ****         Set_LED(i, r, g, b);
+ARM GAS  /tmp/cc5YMFgy.s 			page 11
 
 
+ 404              		.loc 1 162 9 discriminator 3 view .LVU107
  405 0024 9DF80730 		ldrb	r3, [sp, #7]	@ zero_extendqisi2
  406 0028 9DF80620 		ldrb	r2, [sp, #6]	@ zero_extendqisi2
  407 002c 9DF80510 		ldrb	r1, [sp, #5]	@ zero_extendqisi2
@@ -608,41 +609,41 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  409 0032 FFF7FEFF 		bl	Set_LED
  410              	.LVL41:
  411              	.LBE8:
- 157:Core/Src/main.c ****     {
- 412              		.loc 1 157 39 discriminator 3 view .LVU108
- 157:Core/Src/main.c ****     {
- 413              		.loc 1 157 40 is_stmt 0 discriminator 3 view .LVU109
+ 158:Core/Src/main.c ****     {
+ 412              		.loc 1 158 39 discriminator 3 view .LVU108
+ 158:Core/Src/main.c ****     {
+ 413              		.loc 1 158 40 is_stmt 0 discriminator 3 view .LVU109
  414 0036 0134     		adds	r4, r4, #1
  415              	.LVL42:
- 157:Core/Src/main.c ****     {
- 416              		.loc 1 157 40 discriminator 3 view .LVU110
+ 158:Core/Src/main.c ****     {
+ 416              		.loc 1 158 40 discriminator 3 view .LVU110
  417 0038 A4B2     		uxth	r4, r4
  418              	.LVL43:
  419              	.L29:
- 157:Core/Src/main.c ****     {
- 420              		.loc 1 157 26 is_stmt 1 discriminator 1 view .LVU111
- 157:Core/Src/main.c ****     {
- 421              		.loc 1 157 5 is_stmt 0 discriminator 1 view .LVU112
+ 158:Core/Src/main.c ****     {
+ 420              		.loc 1 158 26 is_stmt 1 discriminator 1 view .LVU111
+ 158:Core/Src/main.c ****     {
+ 421              		.loc 1 158 5 is_stmt 0 discriminator 1 view .LVU112
  422 003a 032C     		cmp	r4, #3
  423 003c E5D9     		bls	.L30
  424              	.LBE7:
- 162:Core/Src/main.c ****     }
- 163:Core/Src/main.c ****     WS2812_Send();
- 425              		.loc 1 163 5 is_stmt 1 view .LVU113
+ 163:Core/Src/main.c ****     }
+ 164:Core/Src/main.c ****     WS2812_Send();
+ 425              		.loc 1 164 5 is_stmt 1 view .LVU113
  426 003e FFF7FEFF 		bl	WS2812_Send
  427              	.LVL44:
- 164:Core/Src/main.c ****     rainbow_offset = (rainbow_offset + speed) % 256;   // скорость анимации
- 428              		.loc 1 164 5 view .LVU114
- 429              		.loc 1 164 38 is_stmt 0 view .LVU115
+ 165:Core/Src/main.c ****     rainbow_offset = (rainbow_offset + speed) % 256;   // скорость анимации
+ 428              		.loc 1 165 5 view .LVU114
+ 429              		.loc 1 165 38 is_stmt 0 view .LVU115
  430 0042 034B     		ldr	r3, .L32
  431 0044 1868     		ldr	r0, [r3]
  432 0046 0544     		add	r5, r5, r0
- 433              		.loc 1 164 47 view .LVU116
+ 433              		.loc 1 165 47 view .LVU116
  434 0048 EDB2     		uxtb	r5, r5
- 435              		.loc 1 164 20 view .LVU117
+ 435              		.loc 1 165 20 view .LVU117
  436 004a 1D60     		str	r5, [r3]
- 165:Core/Src/main.c **** }
- 437              		.loc 1 165 1 view .LVU118
+ 166:Core/Src/main.c **** }
+ 437              		.loc 1 166 1 view .LVU118
  438 004c 03B0     		add	sp, sp, #12
  439              	.LCFI6:
  440              		.cfi_def_cfa_offset 12
@@ -650,17 +651,17 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  442 004e 30BD     		pop	{r4, r5, pc}
  443              	.LVL45:
  444              	.L33:
- 445              		.loc 1 165 1 view .LVU119
+ 445              		.loc 1 166 1 view .LVU119
  446              		.align	2
  447              	.L32:
  448 0050 00000000 		.word	.LANCHOR1
  449              		.cfi_endproc
  450              	.LFE141:
  452              		.section	.rodata.DrawMenu.str1.4,"aMS",%progbits,1
+ARM GAS  /tmp/cc5YMFgy.s 			page 12
+
+
  453              		.align	2
-ARM GAS  /tmp/cciGwDrf.s 			page 12
-
-
  454              	.LC0:
  455 0000 3E202573 		.ascii	"> %s\000"
  455      00
@@ -677,9 +678,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  465              		.fpu fpv4-sp-d16
  467              	DrawMenu:
  468              	.LFB142:
- 166:Core/Src/main.c **** void DrawMenu(void)
- 167:Core/Src/main.c **** {
- 469              		.loc 1 167 1 is_stmt 1 view -0
+ 167:Core/Src/main.c **** void DrawMenu(void)
+ 168:Core/Src/main.c **** {
+ 469              		.loc 1 168 1 is_stmt 1 view -0
  470              		.cfi_startproc
  471              		@ args = 0, pretend = 0, frame = 24
  472              		@ frame_needed = 0, uses_anonymous_args = 0
@@ -691,52 +692,52 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  478 0002 88B0     		sub	sp, sp, #32
  479              	.LCFI8:
  480              		.cfi_def_cfa_offset 40
- 168:Core/Src/main.c ****     ssd1306_Fill(Black);
- 481              		.loc 1 168 5 view .LVU121
+ 169:Core/Src/main.c ****     ssd1306_Fill(Black);
+ 481              		.loc 1 169 5 view .LVU121
  482 0004 0020     		movs	r0, #0
  483 0006 FFF7FEFF 		bl	ssd1306_Fill
  484              	.LVL46:
- 169:Core/Src/main.c **** 
- 170:Core/Src/main.c ****     for(uint8_t i = 0; i < MENU_COUNT; i++)
- 485              		.loc 1 170 5 view .LVU122
+ 170:Core/Src/main.c **** 
+ 171:Core/Src/main.c ****     for(uint8_t i = 0; i < MENU_COUNT; i++)
+ 485              		.loc 1 171 5 view .LVU122
  486              	.LBB9:
- 487              		.loc 1 170 9 view .LVU123
- 488              		.loc 1 170 17 is_stmt 0 view .LVU124
+ 487              		.loc 1 171 9 view .LVU123
+ 488              		.loc 1 171 17 is_stmt 0 view .LVU124
  489 000a 0024     		movs	r4, #0
- 490              		.loc 1 170 5 view .LVU125
+ 490              		.loc 1 171 5 view .LVU125
  491 000c 17E0     		b	.L35
  492              	.LVL47:
  493              	.L41:
  494              	.LBB10:
- 171:Core/Src/main.c ****     {
- 172:Core/Src/main.c ****         char line[20];
- 173:Core/Src/main.c **** 
- 174:Core/Src/main.c ****         if(i == menuIndex)
- 175:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
- 495              		.loc 1 175 13 is_stmt 1 view .LVU126
+ 172:Core/Src/main.c ****     {
+ 173:Core/Src/main.c ****         char line[20];
+ 174:Core/Src/main.c **** 
+ 175:Core/Src/main.c ****         if(i == menuIndex)
+ 176:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
+ 495              		.loc 1 176 13 is_stmt 1 view .LVU126
  496 000e 154B     		ldr	r3, .L42
  497 0010 53F82420 		ldr	r2, [r3, r4, lsl #2]
  498 0014 1449     		ldr	r1, .L42+4
+ARM GAS  /tmp/cc5YMFgy.s 			page 13
+
+
  499 0016 03A8     		add	r0, sp, #12
-ARM GAS  /tmp/cciGwDrf.s 			page 13
-
-
  500 0018 FFF7FEFF 		bl	sprintf
  501              	.LVL48:
  502              	.L37:
- 176:Core/Src/main.c ****         else
- 177:Core/Src/main.c ****             sprintf(line, "  %s", menuText[i]);
- 178:Core/Src/main.c **** 
- 179:Core/Src/main.c ****         ssd1306_SetCursor(0, i * 12);
- 503              		.loc 1 179 9 discriminator 2 view .LVU127
+ 177:Core/Src/main.c ****         else
+ 178:Core/Src/main.c ****             sprintf(line, "  %s", menuText[i]);
+ 179:Core/Src/main.c **** 
+ 180:Core/Src/main.c ****         ssd1306_SetCursor(0, i * 12);
+ 503              		.loc 1 180 9 discriminator 2 view .LVU127
  504 001c 04EB4403 		add	r3, r4, r4, lsl #1
  505 0020 9900     		lsls	r1, r3, #2
  506 0022 01F0FC01 		and	r1, r1, #252
  507 0026 0020     		movs	r0, #0
  508 0028 FFF7FEFF 		bl	ssd1306_SetCursor
  509              	.LVL49:
- 180:Core/Src/main.c ****         ssd1306_WriteString(line, Font_7x10, White);
- 510              		.loc 1 180 9 discriminator 2 view .LVU128
+ 181:Core/Src/main.c ****         ssd1306_WriteString(line, Font_7x10, White);
+ 510              		.loc 1 181 9 discriminator 2 view .LVU128
  511 002c 0F4B     		ldr	r3, .L42+8
  512 002e 0122     		movs	r2, #1
  513 0030 0092     		str	r2, [sp]
@@ -745,42 +746,42 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  516 0036 FFF7FEFF 		bl	ssd1306_WriteString
  517              	.LVL50:
  518              	.LBE10:
- 170:Core/Src/main.c ****     {
- 519              		.loc 1 170 40 discriminator 2 view .LVU129
- 170:Core/Src/main.c ****     {
- 520              		.loc 1 170 41 is_stmt 0 discriminator 2 view .LVU130
+ 171:Core/Src/main.c ****     {
+ 519              		.loc 1 171 40 discriminator 2 view .LVU129
+ 171:Core/Src/main.c ****     {
+ 520              		.loc 1 171 41 is_stmt 0 discriminator 2 view .LVU130
  521 003a 0134     		adds	r4, r4, #1
  522              	.LVL51:
- 170:Core/Src/main.c ****     {
- 523              		.loc 1 170 41 discriminator 2 view .LVU131
+ 171:Core/Src/main.c ****     {
+ 523              		.loc 1 171 41 discriminator 2 view .LVU131
  524 003c E4B2     		uxtb	r4, r4
  525              	.LVL52:
  526              	.L35:
- 170:Core/Src/main.c ****     {
- 527              		.loc 1 170 24 is_stmt 1 discriminator 1 view .LVU132
- 170:Core/Src/main.c ****     {
- 528              		.loc 1 170 5 is_stmt 0 discriminator 1 view .LVU133
+ 171:Core/Src/main.c ****     {
+ 527              		.loc 1 171 24 is_stmt 1 discriminator 1 view .LVU132
+ 171:Core/Src/main.c ****     {
+ 528              		.loc 1 171 5 is_stmt 0 discriminator 1 view .LVU133
  529 003e 042C     		cmp	r4, #4
  530 0040 0BD8     		bhi	.L40
  531              	.LBB11:
- 172:Core/Src/main.c **** 
- 532              		.loc 1 172 9 is_stmt 1 view .LVU134
- 174:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
- 533              		.loc 1 174 9 view .LVU135
- 174:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
- 534              		.loc 1 174 14 is_stmt 0 view .LVU136
+ 173:Core/Src/main.c **** 
+ 532              		.loc 1 173 9 is_stmt 1 view .LVU134
+ 175:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
+ 533              		.loc 1 175 9 view .LVU135
+ 175:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
+ 534              		.loc 1 175 14 is_stmt 0 view .LVU136
  535 0042 0B4B     		ldr	r3, .L42+12
  536 0044 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 174:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
- 537              		.loc 1 174 11 view .LVU137
+ 175:Core/Src/main.c ****             sprintf(line, "> %s", menuText[i]);
+ 537              		.loc 1 175 11 view .LVU137
  538 0046 A342     		cmp	r3, r4
  539 0048 E1D0     		beq	.L41
- 177:Core/Src/main.c **** 
- 540              		.loc 1 177 13 is_stmt 1 view .LVU138
+ 178:Core/Src/main.c **** 
+ 540              		.loc 1 178 13 is_stmt 1 view .LVU138
+ARM GAS  /tmp/cc5YMFgy.s 			page 14
+
+
  541 004a 064B     		ldr	r3, .L42
-ARM GAS  /tmp/cciGwDrf.s 			page 14
-
-
  542 004c 53F82420 		ldr	r2, [r3, r4, lsl #2]
  543 0050 0849     		ldr	r1, .L42+16
  544 0052 03A8     		add	r0, sp, #12
@@ -790,14 +791,14 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  548              	.L40:
  549              	.LBE11:
  550              	.LBE9:
- 181:Core/Src/main.c ****     }
- 182:Core/Src/main.c **** 
- 183:Core/Src/main.c ****     ssd1306_UpdateScreen();
- 551              		.loc 1 183 5 view .LVU139
+ 182:Core/Src/main.c ****     }
+ 183:Core/Src/main.c **** 
+ 184:Core/Src/main.c ****     ssd1306_UpdateScreen();
+ 551              		.loc 1 184 5 view .LVU139
  552 005a FFF7FEFF 		bl	ssd1306_UpdateScreen
  553              	.LVL54:
- 184:Core/Src/main.c **** }
- 554              		.loc 1 184 1 is_stmt 0 view .LVU140
+ 185:Core/Src/main.c **** }
+ 554              		.loc 1 185 1 is_stmt 0 view .LVU140
  555 005e 08B0     		add	sp, sp, #32
  556              	.LCFI9:
  557              		.cfi_def_cfa_offset 8
@@ -805,7 +806,7 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  559 0060 10BD     		pop	{r4, pc}
  560              	.LVL55:
  561              	.L43:
- 562              		.loc 1 184 1 view .LVU141
+ 562              		.loc 1 185 1 view .LVU141
  563 0062 00BF     		.align	2
  564              	.L42:
  565 0064 00000000 		.word	.LANCHOR3
@@ -824,626 +825,644 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  579              		.fpu fpv4-sp-d16
  581              	Encoder_Process:
  582              	.LFB143:
- 185:Core/Src/main.c **** uint8_t lastCLK = 0;
- 186:Core/Src/main.c **** 
- 187:Core/Src/main.c **** void Encoder_Process(void)
- 188:Core/Src/main.c **** {
- 583              		.loc 1 188 1 is_stmt 1 view -0
+ 186:Core/Src/main.c **** uint8_t lastCLK = 0;
+ 187:Core/Src/main.c **** 
+ 188:Core/Src/main.c **** 
+ 189:Core/Src/main.c **** 
+ 190:Core/Src/main.c **** void Encoder_Process(void)
+ 191:Core/Src/main.c **** {
+ 583              		.loc 1 191 1 is_stmt 1 view -0
  584              		.cfi_startproc
  585              		@ args = 0, pretend = 0, frame = 0
  586              		@ frame_needed = 0, uses_anonymous_args = 0
  587 0000 10B5     		push	{r4, lr}
  588              	.LCFI10:
  589              		.cfi_def_cfa_offset 8
+ARM GAS  /tmp/cc5YMFgy.s 			page 15
+
+
  590              		.cfi_offset 4, -8
  591              		.cfi_offset 14, -4
- 189:Core/Src/main.c ****     uint8_t clk = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
-ARM GAS  /tmp/cciGwDrf.s 			page 15
-
-
- 592              		.loc 1 189 5 view .LVU143
- 593              		.loc 1 189 19 is_stmt 0 view .LVU144
+ 192:Core/Src/main.c ****     uint8_t clk = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
+ 592              		.loc 1 192 5 view .LVU143
+ 593              		.loc 1 192 19 is_stmt 0 view .LVU144
  594 0002 0121     		movs	r1, #1
- 595 0004 1848     		ldr	r0, .L52
+ 595 0004 1848     		ldr	r0, .L53
  596 0006 FFF7FEFF 		bl	HAL_GPIO_ReadPin
  597              	.LVL56:
- 598 000a 0446     		mov	r4, r0
- 599              	.LVL57:
- 190:Core/Src/main.c **** 
- 191:Core/Src/main.c ****     if(clk != lastCLK)
- 600              		.loc 1 191 5 is_stmt 1 view .LVU145
- 601              		.loc 1 191 12 is_stmt 0 view .LVU146
- 602 000c 174B     		ldr	r3, .L52+4
- 603 000e 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 604              		.loc 1 191 7 view .LVU147
- 605 0010 8342     		cmp	r3, r0
- 606 0012 07D1     		bne	.L50
- 607              	.LVL58:
- 608              	.L45:
- 192:Core/Src/main.c ****     {
- 193:Core/Src/main.c ****         if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_1) != clk)
- 194:Core/Src/main.c ****             encoderDir = 1;
- 195:Core/Src/main.c ****         else
- 196:Core/Src/main.c ****             encoderDir = -1;
- 197:Core/Src/main.c ****     }
- 198:Core/Src/main.c **** 
- 199:Core/Src/main.c ****     lastCLK = clk;
- 609              		.loc 1 199 5 is_stmt 1 view .LVU148
- 610              		.loc 1 199 13 is_stmt 0 view .LVU149
- 611 0014 154B     		ldr	r3, .L52+4
- 612 0016 1C70     		strb	r4, [r3]
- 200:Core/Src/main.c **** 
- 201:Core/Src/main.c ****     if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
- 613              		.loc 1 201 5 is_stmt 1 view .LVU150
- 614              		.loc 1 201 8 is_stmt 0 view .LVU151
- 615 0018 0421     		movs	r1, #4
- 616 001a 1348     		ldr	r0, .L52
- 617 001c FFF7FEFF 		bl	HAL_GPIO_ReadPin
- 618              	.LVL59:
- 619              		.loc 1 201 7 view .LVU152
- 620 0020 70B1     		cbz	r0, .L51
- 621              	.L44:
- 202:Core/Src/main.c ****     {
- 203:Core/Src/main.c ****         HAL_Delay(20);
+ 193:Core/Src/main.c **** 
+ 194:Core/Src/main.c ****     if(clk != lastCLK)
+ 598              		.loc 1 194 5 is_stmt 1 view .LVU145
+ 599              		.loc 1 194 12 is_stmt 0 view .LVU146
+ 600 000a 184B     		ldr	r3, .L53+4
+ 601 000c 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 602              		.loc 1 194 7 view .LVU147
+ 603 000e 8342     		cmp	r3, r0
+ 604 0010 05D1     		bne	.L51
+ 605              	.LVL57:
+ 606              	.L45:
+ 195:Core/Src/main.c ****     {
+ 196:Core/Src/main.c ****         if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_1) != clk)
+ 197:Core/Src/main.c ****         {
+ 198:Core/Src/main.c ****             encoderDir = 1;
+ 199:Core/Src/main.c ****         }
+ 200:Core/Src/main.c ****         else
+ 201:Core/Src/main.c ****         {
+ 202:Core/Src/main.c ****             encoderDir = -1;
+ 203:Core/Src/main.c ****         }
  204:Core/Src/main.c **** 
- 205:Core/Src/main.c ****         if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
- 206:Core/Src/main.c ****         {
- 207:Core/Src/main.c ****             buttonPressed = 1;
- 208:Core/Src/main.c **** 
- 209:Core/Src/main.c ****             while(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET);
- 210:Core/Src/main.c ****         }
- 211:Core/Src/main.c ****     }
- 212:Core/Src/main.c **** }
- 622              		.loc 1 212 1 view .LVU153
- 623 0022 10BD     		pop	{r4, pc}
- 624              	.LVL60:
- 625              	.L50:
-ARM GAS  /tmp/cciGwDrf.s 			page 16
-
-
- 193:Core/Src/main.c ****             encoderDir = 1;
- 626              		.loc 1 193 9 is_stmt 1 view .LVU154
- 193:Core/Src/main.c ****             encoderDir = 1;
- 627              		.loc 1 193 12 is_stmt 0 view .LVU155
- 628 0024 0221     		movs	r1, #2
- 629 0026 1048     		ldr	r0, .L52
- 630              	.LVL61:
- 193:Core/Src/main.c ****             encoderDir = 1;
- 631              		.loc 1 193 12 view .LVU156
- 632 0028 FFF7FEFF 		bl	HAL_GPIO_ReadPin
- 633              	.LVL62:
- 193:Core/Src/main.c ****             encoderDir = 1;
- 634              		.loc 1 193 11 view .LVU157
- 635 002c A042     		cmp	r0, r4
- 636 002e 03D0     		beq	.L46
- 194:Core/Src/main.c ****         else
- 637              		.loc 1 194 13 is_stmt 1 view .LVU158
- 194:Core/Src/main.c ****         else
- 638              		.loc 1 194 24 is_stmt 0 view .LVU159
- 639 0030 0F4B     		ldr	r3, .L52+8
- 640 0032 0122     		movs	r2, #1
- 641 0034 1A70     		strb	r2, [r3]
- 642 0036 EDE7     		b	.L45
- 643              	.L46:
- 196:Core/Src/main.c ****     }
- 644              		.loc 1 196 13 is_stmt 1 view .LVU160
- 196:Core/Src/main.c ****     }
- 645              		.loc 1 196 24 is_stmt 0 view .LVU161
- 646 0038 0D4B     		ldr	r3, .L52+8
- 647 003a FF22     		movs	r2, #255
- 648 003c 1A70     		strb	r2, [r3]
- 649 003e E9E7     		b	.L45
- 650              	.L51:
- 203:Core/Src/main.c **** 
- 651              		.loc 1 203 9 is_stmt 1 view .LVU162
- 652 0040 1420     		movs	r0, #20
- 653 0042 FFF7FEFF 		bl	HAL_Delay
- 654              	.LVL63:
- 205:Core/Src/main.c ****         {
- 655              		.loc 1 205 9 view .LVU163
- 205:Core/Src/main.c ****         {
- 656              		.loc 1 205 12 is_stmt 0 view .LVU164
- 657 0046 0421     		movs	r1, #4
- 658 0048 0748     		ldr	r0, .L52
- 659 004a FFF7FEFF 		bl	HAL_GPIO_ReadPin
- 660              	.LVL64:
- 205:Core/Src/main.c ****         {
- 661              		.loc 1 205 11 view .LVU165
- 662 004e 0028     		cmp	r0, #0
- 663 0050 E7D1     		bne	.L44
+ 205:Core/Src/main.c ****         lastCLK = clk;   // 🔥 ВАЖНО: перенос сюда
+ 206:Core/Src/main.c ****     }
  207:Core/Src/main.c **** 
- 664              		.loc 1 207 13 is_stmt 1 view .LVU166
- 207:Core/Src/main.c **** 
- 665              		.loc 1 207 27 is_stmt 0 view .LVU167
- 666 0052 084B     		ldr	r3, .L52+12
- 667 0054 0122     		movs	r2, #1
- 668 0056 1A70     		strb	r2, [r3]
-ARM GAS  /tmp/cciGwDrf.s 			page 17
+ 208:Core/Src/main.c ****     if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
+ 607              		.loc 1 208 5 is_stmt 1 view .LVU148
+ 608              		.loc 1 208 8 is_stmt 0 view .LVU149
+ 609 0012 0421     		movs	r1, #4
+ 610 0014 1448     		ldr	r0, .L53
+ 611 0016 FFF7FEFF 		bl	HAL_GPIO_ReadPin
+ 612              	.LVL58:
+ 613              		.loc 1 208 7 view .LVU150
+ 614 001a 88B1     		cbz	r0, .L52
+ 615              	.L44:
+ 209:Core/Src/main.c ****     {
+ 210:Core/Src/main.c ****         HAL_Delay(20);
+ 211:Core/Src/main.c **** 
+ 212:Core/Src/main.c ****         if(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET)
+ 213:Core/Src/main.c ****         {
+ 214:Core/Src/main.c ****             buttonPressed = 1;
+ 215:Core/Src/main.c ****             while(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET);
+ 216:Core/Src/main.c ****         }
+ 217:Core/Src/main.c ****     }
+ 218:Core/Src/main.c **** }
+ 616              		.loc 1 218 1 view .LVU151
+ 617 001c 10BD     		pop	{r4, pc}
+ 618              	.LVL59:
+ 619              	.L51:
+ARM GAS  /tmp/cc5YMFgy.s 			page 16
 
 
- 209:Core/Src/main.c ****         }
- 669              		.loc 1 209 13 is_stmt 1 view .LVU168
- 670              	.L48:
- 209:Core/Src/main.c ****         }
- 671              		.loc 1 209 73 discriminator 1 view .LVU169
- 209:Core/Src/main.c ****         }
- 672              		.loc 1 209 18 discriminator 1 view .LVU170
- 209:Core/Src/main.c ****         }
- 673              		.loc 1 209 19 is_stmt 0 discriminator 1 view .LVU171
- 674 0058 0421     		movs	r1, #4
- 675 005a 0348     		ldr	r0, .L52
- 676 005c FFF7FEFF 		bl	HAL_GPIO_ReadPin
- 677              	.LVL65:
- 209:Core/Src/main.c ****         }
- 678              		.loc 1 209 18 discriminator 1 view .LVU172
- 679 0060 0028     		cmp	r0, #0
- 680 0062 F9D0     		beq	.L48
- 681 0064 DDE7     		b	.L44
- 682              	.L53:
- 683 0066 00BF     		.align	2
- 684              	.L52:
- 685 0068 00080240 		.word	1073874944
- 686 006c 00000000 		.word	.LANCHOR4
- 687 0070 00000000 		.word	.LANCHOR5
- 688 0074 00000000 		.word	.LANCHOR6
- 689              		.cfi_endproc
- 690              	.LFE143:
- 692              		.section	.text.Menu_Process,"ax",%progbits
- 693              		.align	1
- 694              		.global	Menu_Process
- 695              		.syntax unified
- 696              		.thumb
- 697              		.thumb_func
- 698              		.fpu fpv4-sp-d16
- 700              	Menu_Process:
- 701              	.LFB144:
- 213:Core/Src/main.c **** void Menu_Process(void)
- 214:Core/Src/main.c **** {
- 702              		.loc 1 214 1 is_stmt 1 view -0
- 703              		.cfi_startproc
- 704              		@ args = 0, pretend = 0, frame = 0
- 705              		@ frame_needed = 0, uses_anonymous_args = 0
- 706 0000 08B5     		push	{r3, lr}
- 707              	.LCFI11:
- 708              		.cfi_def_cfa_offset 8
- 709              		.cfi_offset 3, -8
- 710              		.cfi_offset 14, -4
- 215:Core/Src/main.c ****     if(encoderDir > 0)
- 711              		.loc 1 215 5 view .LVU174
- 712              		.loc 1 215 19 is_stmt 0 view .LVU175
- 713 0002 304B     		ldr	r3, .L69
- 714 0004 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 715 0006 5BB2     		sxtb	r3, r3
- 716              		.loc 1 215 7 view .LVU176
- 717 0008 002B     		cmp	r3, #0
- 718 000a 0EDD     		ble	.L55
- 216:Core/Src/main.c ****     {
-ARM GAS  /tmp/cciGwDrf.s 			page 18
+ 620              		.loc 1 218 1 view .LVU152
+ 621 001e 0446     		mov	r4, r0
+ 196:Core/Src/main.c ****         {
+ 622              		.loc 1 196 9 is_stmt 1 view .LVU153
+ 196:Core/Src/main.c ****         {
+ 623              		.loc 1 196 12 is_stmt 0 view .LVU154
+ 624 0020 0221     		movs	r1, #2
+ 625 0022 1148     		ldr	r0, .L53
+ 626              	.LVL60:
+ 196:Core/Src/main.c ****         {
+ 627              		.loc 1 196 12 view .LVU155
+ 628 0024 FFF7FEFF 		bl	HAL_GPIO_ReadPin
+ 629              	.LVL61:
+ 196:Core/Src/main.c ****         {
+ 630              		.loc 1 196 11 view .LVU156
+ 631 0028 A042     		cmp	r0, r4
+ 632 002a 05D0     		beq	.L46
+ 198:Core/Src/main.c ****         }
+ 633              		.loc 1 198 13 is_stmt 1 view .LVU157
+ 198:Core/Src/main.c ****         }
+ 634              		.loc 1 198 24 is_stmt 0 view .LVU158
+ 635 002c 104B     		ldr	r3, .L53+8
+ 636 002e 0122     		movs	r2, #1
+ 637 0030 1A70     		strb	r2, [r3]
+ 638              	.L47:
+ 205:Core/Src/main.c ****     }
+ 639              		.loc 1 205 9 is_stmt 1 view .LVU159
+ 205:Core/Src/main.c ****     }
+ 640              		.loc 1 205 17 is_stmt 0 view .LVU160
+ 641 0032 0E4B     		ldr	r3, .L53+4
+ 642 0034 1C70     		strb	r4, [r3]
+ 643 0036 ECE7     		b	.L45
+ 644              	.L46:
+ 202:Core/Src/main.c ****         }
+ 645              		.loc 1 202 13 is_stmt 1 view .LVU161
+ 202:Core/Src/main.c ****         }
+ 646              		.loc 1 202 24 is_stmt 0 view .LVU162
+ 647 0038 0D4B     		ldr	r3, .L53+8
+ 648 003a FF22     		movs	r2, #255
+ 649 003c 1A70     		strb	r2, [r3]
+ 650 003e F8E7     		b	.L47
+ 651              	.L52:
+ 210:Core/Src/main.c **** 
+ 652              		.loc 1 210 9 is_stmt 1 view .LVU163
+ 653 0040 1420     		movs	r0, #20
+ 654 0042 FFF7FEFF 		bl	HAL_Delay
+ 655              	.LVL62:
+ 212:Core/Src/main.c ****         {
+ 656              		.loc 1 212 9 view .LVU164
+ 212:Core/Src/main.c ****         {
+ 657              		.loc 1 212 12 is_stmt 0 view .LVU165
+ 658 0046 0421     		movs	r1, #4
+ 659 0048 0748     		ldr	r0, .L53
+ 660 004a FFF7FEFF 		bl	HAL_GPIO_ReadPin
+ 661              	.LVL63:
+ 212:Core/Src/main.c ****         {
+ 662              		.loc 1 212 11 view .LVU166
+ARM GAS  /tmp/cc5YMFgy.s 			page 17
 
 
- 217:Core/Src/main.c ****         menuIndex++;
- 719              		.loc 1 217 9 is_stmt 1 view .LVU177
- 720              		.loc 1 217 18 is_stmt 0 view .LVU178
- 721 000c 2E4A     		ldr	r2, .L69+4
- 722 000e 1378     		ldrb	r3, [r2]	@ zero_extendqisi2
- 723 0010 0133     		adds	r3, r3, #1
- 724 0012 DBB2     		uxtb	r3, r3
- 725 0014 1370     		strb	r3, [r2]
- 218:Core/Src/main.c **** 
- 219:Core/Src/main.c ****         if(menuIndex >= MENU_COUNT)
- 726              		.loc 1 219 9 is_stmt 1 view .LVU179
- 727              		.loc 1 219 11 is_stmt 0 view .LVU180
- 728 0016 042B     		cmp	r3, #4
- 729 0018 02D9     		bls	.L56
- 220:Core/Src/main.c ****             menuIndex = 0;
- 730              		.loc 1 220 13 is_stmt 1 view .LVU181
- 731              		.loc 1 220 23 is_stmt 0 view .LVU182
- 732 001a 1346     		mov	r3, r2
- 733 001c 0022     		movs	r2, #0
- 734 001e 1A70     		strb	r2, [r3]
- 735              	.L56:
- 221:Core/Src/main.c **** 
- 222:Core/Src/main.c ****         encoderDir = 0;
- 736              		.loc 1 222 9 is_stmt 1 view .LVU183
- 737              		.loc 1 222 20 is_stmt 0 view .LVU184
- 738 0020 284B     		ldr	r3, .L69
- 739 0022 0022     		movs	r2, #0
- 740 0024 1A70     		strb	r2, [r3]
- 223:Core/Src/main.c ****         DrawMenu();
- 741              		.loc 1 223 9 is_stmt 1 view .LVU185
- 742 0026 FFF7FEFF 		bl	DrawMenu
- 743              	.LVL66:
- 744              	.L55:
- 224:Core/Src/main.c ****     }
- 225:Core/Src/main.c **** 
- 226:Core/Src/main.c ****     if(encoderDir < 0)
- 745              		.loc 1 226 5 view .LVU186
- 746              		.loc 1 226 19 is_stmt 0 view .LVU187
- 747 002a 264B     		ldr	r3, .L69
- 748 002c 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 749              		.loc 1 226 7 view .LVU188
- 750 002e 13F0800F 		tst	r3, #128
- 751 0032 0ED1     		bne	.L68
- 752              	.L57:
- 227:Core/Src/main.c ****     {
- 228:Core/Src/main.c ****         if(menuIndex == 0)
- 229:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
- 230:Core/Src/main.c ****         else
- 231:Core/Src/main.c ****             menuIndex--;
- 232:Core/Src/main.c **** 
- 233:Core/Src/main.c ****         encoderDir = 0;
- 234:Core/Src/main.c ****         DrawMenu();
- 235:Core/Src/main.c ****     }
- 236:Core/Src/main.c **** 
- 237:Core/Src/main.c ****     if(buttonPressed)
- 753              		.loc 1 237 5 is_stmt 1 view .LVU189
- 754              		.loc 1 237 8 is_stmt 0 view .LVU190
-ARM GAS  /tmp/cciGwDrf.s 			page 19
+ 663 004e 0028     		cmp	r0, #0
+ 664 0050 E4D1     		bne	.L44
+ 214:Core/Src/main.c ****             while(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET);
+ 665              		.loc 1 214 13 is_stmt 1 view .LVU167
+ 214:Core/Src/main.c ****             while(HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_2) == GPIO_PIN_RESET);
+ 666              		.loc 1 214 27 is_stmt 0 view .LVU168
+ 667 0052 084B     		ldr	r3, .L53+12
+ 668 0054 0122     		movs	r2, #1
+ 669 0056 1A70     		strb	r2, [r3]
+ 215:Core/Src/main.c ****         }
+ 670              		.loc 1 215 13 is_stmt 1 view .LVU169
+ 671              	.L49:
+ 215:Core/Src/main.c ****         }
+ 672              		.loc 1 215 73 discriminator 1 view .LVU170
+ 215:Core/Src/main.c ****         }
+ 673              		.loc 1 215 18 discriminator 1 view .LVU171
+ 215:Core/Src/main.c ****         }
+ 674              		.loc 1 215 19 is_stmt 0 discriminator 1 view .LVU172
+ 675 0058 0421     		movs	r1, #4
+ 676 005a 0348     		ldr	r0, .L53
+ 677 005c FFF7FEFF 		bl	HAL_GPIO_ReadPin
+ 678              	.LVL64:
+ 215:Core/Src/main.c ****         }
+ 679              		.loc 1 215 18 discriminator 1 view .LVU173
+ 680 0060 0028     		cmp	r0, #0
+ 681 0062 F9D0     		beq	.L49
+ 682 0064 DAE7     		b	.L44
+ 683              	.L54:
+ 684 0066 00BF     		.align	2
+ 685              	.L53:
+ 686 0068 00080240 		.word	1073874944
+ 687 006c 00000000 		.word	.LANCHOR4
+ 688 0070 00000000 		.word	.LANCHOR5
+ 689 0074 00000000 		.word	.LANCHOR6
+ 690              		.cfi_endproc
+ 691              	.LFE143:
+ 693              		.section	.text.Menu_Process,"ax",%progbits
+ 694              		.align	1
+ 695              		.global	Menu_Process
+ 696              		.syntax unified
+ 697              		.thumb
+ 698              		.thumb_func
+ 699              		.fpu fpv4-sp-d16
+ 701              	Menu_Process:
+ 702              	.LFB144:
+ 219:Core/Src/main.c **** 
+ 220:Core/Src/main.c **** 
+ 221:Core/Src/main.c **** void Menu_Process(void)
+ 222:Core/Src/main.c **** {
+ 703              		.loc 1 222 1 is_stmt 1 view -0
+ 704              		.cfi_startproc
+ 705              		@ args = 0, pretend = 0, frame = 0
+ 706              		@ frame_needed = 0, uses_anonymous_args = 0
+ 707 0000 08B5     		push	{r3, lr}
+ 708              	.LCFI11:
+ 709              		.cfi_def_cfa_offset 8
+ 710              		.cfi_offset 3, -8
+ARM GAS  /tmp/cc5YMFgy.s 			page 18
 
 
- 755 0034 254B     		ldr	r3, .L69+8
- 756 0036 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 757              		.loc 1 237 7 view .LVU191
- 758 0038 F3B1     		cbz	r3, .L54
- 238:Core/Src/main.c ****     {
- 239:Core/Src/main.c ****         buttonPressed = 0;
- 759              		.loc 1 239 9 is_stmt 1 view .LVU192
- 760              		.loc 1 239 23 is_stmt 0 view .LVU193
- 761 003a 244B     		ldr	r3, .L69+8
- 762 003c 0022     		movs	r2, #0
- 763 003e 1A70     		strb	r2, [r3]
+ 711              		.cfi_offset 14, -4
+ 223:Core/Src/main.c ****     if(encoderDir > 0)
+ 712              		.loc 1 223 5 view .LVU175
+ 713              		.loc 1 223 19 is_stmt 0 view .LVU176
+ 714 0002 304B     		ldr	r3, .L71
+ 715 0004 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 716 0006 5BB2     		sxtb	r3, r3
+ 717              		.loc 1 223 7 view .LVU177
+ 718 0008 002B     		cmp	r3, #0
+ 719 000a 09DD     		ble	.L56
+ 224:Core/Src/main.c ****     {
+ 225:Core/Src/main.c ****         if(menuIndex < MENU_COUNT - 1)
+ 720              		.loc 1 225 9 is_stmt 1 view .LVU178
+ 721              		.loc 1 225 22 is_stmt 0 view .LVU179
+ 722 000c 2E4B     		ldr	r3, .L71+4
+ 723 000e 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 724              		.loc 1 225 11 view .LVU180
+ 725 0010 032B     		cmp	r3, #3
+ 726 0012 19D8     		bhi	.L57
+ 226:Core/Src/main.c ****             menuIndex++;
+ 727              		.loc 1 226 13 is_stmt 1 view .LVU181
+ 728              		.loc 1 226 22 is_stmt 0 view .LVU182
+ 729 0014 0133     		adds	r3, r3, #1
+ 730 0016 2C4A     		ldr	r2, .L71+4
+ 731 0018 1370     		strb	r3, [r2]
+ 732              	.L58:
+ 227:Core/Src/main.c ****         else
+ 228:Core/Src/main.c ****             menuIndex = 0;
+ 229:Core/Src/main.c **** 
+ 230:Core/Src/main.c ****         encoderDir = 0;
+ 733              		.loc 1 230 9 is_stmt 1 view .LVU183
+ 734              		.loc 1 230 20 is_stmt 0 view .LVU184
+ 735 001a 2A4B     		ldr	r3, .L71
+ 736 001c 0022     		movs	r2, #0
+ 737 001e 1A70     		strb	r2, [r3]
+ 738              	.L56:
+ 231:Core/Src/main.c ****         
+ 232:Core/Src/main.c ****     }
+ 233:Core/Src/main.c **** 
+ 234:Core/Src/main.c ****     if(encoderDir < 0)
+ 739              		.loc 1 234 5 is_stmt 1 view .LVU185
+ 740              		.loc 1 234 19 is_stmt 0 view .LVU186
+ 741 0020 284B     		ldr	r3, .L71
+ 742 0022 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 743              		.loc 1 234 7 view .LVU187
+ 744 0024 13F0800F 		tst	r3, #128
+ 745 0028 12D1     		bne	.L70
+ 746              	.L59:
+ 235:Core/Src/main.c ****     {
+ 236:Core/Src/main.c ****         if(menuIndex == 0)
+ 237:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
+ 238:Core/Src/main.c ****         else
+ 239:Core/Src/main.c ****             menuIndex--;
  240:Core/Src/main.c **** 
- 241:Core/Src/main.c ****         switch(menuIndex)
- 764              		.loc 1 241 9 is_stmt 1 view .LVU194
- 765 0040 214B     		ldr	r3, .L69+4
- 766 0042 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 767 0044 042B     		cmp	r3, #4
- 768 0046 17D8     		bhi	.L54
- 769 0048 DFE803F0 		tbb	[pc, r3]
- 770              	.L62:
- 771 004c 13       		.byte	(.L66-.L62)/2
- 772 004d 17       		.byte	(.L65-.L62)/2
- 773 004e 22       		.byte	(.L64-.L62)/2
- 774 004f 2D       		.byte	(.L63-.L62)/2
- 775 0050 38       		.byte	(.L61-.L62)/2
- 776 0051 00       		.p2align 1
- 777              	.L68:
- 228:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
- 778              		.loc 1 228 9 view .LVU195
- 228:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
- 779              		.loc 1 228 22 is_stmt 0 view .LVU196
- 780 0052 1D4B     		ldr	r3, .L69+4
- 781 0054 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 228:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
- 782              		.loc 1 228 11 view .LVU197
- 783 0056 43B9     		cbnz	r3, .L58
- 229:Core/Src/main.c ****         else
- 784              		.loc 1 229 13 is_stmt 1 view .LVU198
- 229:Core/Src/main.c ****         else
- 785              		.loc 1 229 23 is_stmt 0 view .LVU199
- 786 0058 1B4B     		ldr	r3, .L69+4
- 787 005a 0422     		movs	r2, #4
- 788 005c 1A70     		strb	r2, [r3]
- 789              	.L59:
- 233:Core/Src/main.c ****         DrawMenu();
- 790              		.loc 1 233 9 is_stmt 1 view .LVU200
- 233:Core/Src/main.c ****         DrawMenu();
- 791              		.loc 1 233 20 is_stmt 0 view .LVU201
- 792 005e 194B     		ldr	r3, .L69
- 793 0060 0022     		movs	r2, #0
- 794 0062 1A70     		strb	r2, [r3]
- 234:Core/Src/main.c ****     }
- 795              		.loc 1 234 9 is_stmt 1 view .LVU202
- 796 0064 FFF7FEFF 		bl	DrawMenu
- 797              	.LVL67:
- 798 0068 E4E7     		b	.L57
- 799              	.L58:
-ARM GAS  /tmp/cciGwDrf.s 			page 20
+ 241:Core/Src/main.c ****         encoderDir = 0;
+ 242:Core/Src/main.c ****         menuUpdate = 1;
+ 243:Core/Src/main.c ****     }
+ARM GAS  /tmp/cc5YMFgy.s 			page 19
 
 
- 231:Core/Src/main.c **** 
- 800              		.loc 1 231 13 view .LVU203
- 231:Core/Src/main.c **** 
- 801              		.loc 1 231 22 is_stmt 0 view .LVU204
- 802 006a 013B     		subs	r3, r3, #1
- 803 006c 164A     		ldr	r2, .L69+4
- 804 006e 1370     		strb	r3, [r2]
- 805 0070 F5E7     		b	.L59
- 806              	.L66:
- 242:Core/Src/main.c ****         {
- 243:Core/Src/main.c ****             case MENU_RAINBOW:
- 244:Core/Src/main.c ****                 menuActive = MENU_RAINBOW;
- 807              		.loc 1 244 17 is_stmt 1 view .LVU205
- 808              		.loc 1 244 28 is_stmt 0 view .LVU206
- 809 0072 174B     		ldr	r3, .L69+12
- 810 0074 0022     		movs	r2, #0
- 811 0076 1A70     		strb	r2, [r3]
- 245:Core/Src/main.c ****                 break;
- 812              		.loc 1 245 17 is_stmt 1 view .LVU207
- 813              	.L54:
- 246:Core/Src/main.c **** 
- 247:Core/Src/main.c ****             case MENU_RED:
- 248:Core/Src/main.c ****     menuActive = MENU_RED;
- 249:Core/Src/main.c ****     Set_All_LED(255,0,0);
- 250:Core/Src/main.c ****     WS2812_Send();
- 251:Core/Src/main.c ****     break;
- 252:Core/Src/main.c **** 
- 253:Core/Src/main.c **** case MENU_GREEN:
- 254:Core/Src/main.c ****     menuActive = MENU_GREEN;
- 255:Core/Src/main.c ****     Set_All_LED(0,255,0);
- 256:Core/Src/main.c ****     WS2812_Send();
- 257:Core/Src/main.c ****     break;
- 258:Core/Src/main.c **** 
- 259:Core/Src/main.c **** case MENU_BLUE:
- 260:Core/Src/main.c ****     menuActive = MENU_BLUE;
- 261:Core/Src/main.c ****     Set_All_LED(0,0,255);
- 262:Core/Src/main.c ****     WS2812_Send();
- 263:Core/Src/main.c ****     break;
- 264:Core/Src/main.c ****     case MENU_BRIGHTNESS:
- 265:Core/Src/main.c ****     menuActive = MENU_BRIGHTNESS;
- 266:Core/Src/main.c ****     break;
- 267:Core/Src/main.c ****         }
- 268:Core/Src/main.c ****     }
- 269:Core/Src/main.c **** }
- 814              		.loc 1 269 1 is_stmt 0 view .LVU208
- 815 0078 08BD     		pop	{r3, pc}
- 816              	.L65:
- 248:Core/Src/main.c ****     Set_All_LED(255,0,0);
- 817              		.loc 1 248 5 is_stmt 1 view .LVU209
- 248:Core/Src/main.c ****     Set_All_LED(255,0,0);
- 818              		.loc 1 248 16 is_stmt 0 view .LVU210
- 819 007a 154B     		ldr	r3, .L69+12
- 820 007c 0122     		movs	r2, #1
- 821 007e 1A70     		strb	r2, [r3]
- 249:Core/Src/main.c ****     WS2812_Send();
- 822              		.loc 1 249 5 is_stmt 1 view .LVU211
- 823 0080 0022     		movs	r2, #0
-ARM GAS  /tmp/cciGwDrf.s 			page 21
+ 244:Core/Src/main.c **** 
+ 245:Core/Src/main.c ****     if(buttonPressed)
+ 747              		.loc 1 245 5 is_stmt 1 view .LVU188
+ 748              		.loc 1 245 8 is_stmt 0 view .LVU189
+ 749 002a 284B     		ldr	r3, .L71+8
+ 750 002c 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 751              		.loc 1 245 7 view .LVU190
+ 752 002e 1BB3     		cbz	r3, .L55
+ 246:Core/Src/main.c ****     {
+ 247:Core/Src/main.c ****         buttonPressed = 0;
+ 753              		.loc 1 247 9 is_stmt 1 view .LVU191
+ 754              		.loc 1 247 23 is_stmt 0 view .LVU192
+ 755 0030 264B     		ldr	r3, .L71+8
+ 756 0032 0022     		movs	r2, #0
+ 757 0034 1A70     		strb	r2, [r3]
+ 248:Core/Src/main.c **** 
+ 249:Core/Src/main.c ****         switch(menuIndex)
+ 758              		.loc 1 249 9 is_stmt 1 view .LVU193
+ 759 0036 244B     		ldr	r3, .L71+4
+ 760 0038 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 761 003a 042B     		cmp	r3, #4
+ 762 003c 1CD8     		bhi	.L55
+ 763 003e DFE803F0 		tbb	[pc, r3]
+ 764              	.L64:
+ 765 0042 18       		.byte	(.L68-.L64)/2
+ 766 0043 1C       		.byte	(.L67-.L64)/2
+ 767 0044 27       		.byte	(.L66-.L64)/2
+ 768 0045 32       		.byte	(.L65-.L64)/2
+ 769 0046 3D       		.byte	(.L63-.L64)/2
+ 770 0047 00       		.p2align 1
+ 771              	.L57:
+ 228:Core/Src/main.c **** 
+ 772              		.loc 1 228 13 view .LVU194
+ 228:Core/Src/main.c **** 
+ 773              		.loc 1 228 23 is_stmt 0 view .LVU195
+ 774 0048 1F4B     		ldr	r3, .L71+4
+ 775 004a 0022     		movs	r2, #0
+ 776 004c 1A70     		strb	r2, [r3]
+ 777 004e E4E7     		b	.L58
+ 778              	.L70:
+ 236:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
+ 779              		.loc 1 236 9 is_stmt 1 view .LVU196
+ 236:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
+ 780              		.loc 1 236 22 is_stmt 0 view .LVU197
+ 781 0050 1D4B     		ldr	r3, .L71+4
+ 782 0052 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 236:Core/Src/main.c ****             menuIndex = MENU_COUNT - 1;
+ 783              		.loc 1 236 11 view .LVU198
+ 784 0054 4BB9     		cbnz	r3, .L60
+ 237:Core/Src/main.c ****         else
+ 785              		.loc 1 237 13 is_stmt 1 view .LVU199
+ 237:Core/Src/main.c ****         else
+ 786              		.loc 1 237 23 is_stmt 0 view .LVU200
+ 787 0056 1C4B     		ldr	r3, .L71+4
+ 788 0058 0422     		movs	r2, #4
+ 789 005a 1A70     		strb	r2, [r3]
+ 790              	.L61:
+ARM GAS  /tmp/cc5YMFgy.s 			page 20
 
 
- 824 0082 1146     		mov	r1, r2
- 825 0084 FF20     		movs	r0, #255
- 826 0086 FFF7FEFF 		bl	Set_All_LED
- 827              	.LVL68:
- 250:Core/Src/main.c ****     break;
- 828              		.loc 1 250 5 view .LVU212
- 829 008a FFF7FEFF 		bl	WS2812_Send
- 830              	.LVL69:
- 251:Core/Src/main.c **** 
- 831              		.loc 1 251 5 view .LVU213
- 832 008e F3E7     		b	.L54
- 833              	.L64:
- 254:Core/Src/main.c ****     Set_All_LED(0,255,0);
- 834              		.loc 1 254 5 view .LVU214
- 254:Core/Src/main.c ****     Set_All_LED(0,255,0);
- 835              		.loc 1 254 16 is_stmt 0 view .LVU215
- 836 0090 0F4B     		ldr	r3, .L69+12
- 837 0092 0222     		movs	r2, #2
- 838 0094 1A70     		strb	r2, [r3]
- 255:Core/Src/main.c ****     WS2812_Send();
- 839              		.loc 1 255 5 is_stmt 1 view .LVU216
- 840 0096 0022     		movs	r2, #0
- 841 0098 FF21     		movs	r1, #255
- 842 009a 1046     		mov	r0, r2
- 843 009c FFF7FEFF 		bl	Set_All_LED
- 844              	.LVL70:
- 256:Core/Src/main.c ****     break;
- 845              		.loc 1 256 5 view .LVU217
- 846 00a0 FFF7FEFF 		bl	WS2812_Send
- 847              	.LVL71:
- 257:Core/Src/main.c **** 
- 848              		.loc 1 257 5 view .LVU218
- 849 00a4 E8E7     		b	.L54
- 850              	.L63:
- 260:Core/Src/main.c ****     Set_All_LED(0,0,255);
- 851              		.loc 1 260 5 view .LVU219
- 260:Core/Src/main.c ****     Set_All_LED(0,0,255);
- 852              		.loc 1 260 16 is_stmt 0 view .LVU220
- 853 00a6 0A4B     		ldr	r3, .L69+12
- 854 00a8 0322     		movs	r2, #3
- 855 00aa 1A70     		strb	r2, [r3]
- 261:Core/Src/main.c ****     WS2812_Send();
- 856              		.loc 1 261 5 is_stmt 1 view .LVU221
- 857 00ac FF22     		movs	r2, #255
- 858 00ae 0021     		movs	r1, #0
- 859 00b0 0846     		mov	r0, r1
- 860 00b2 FFF7FEFF 		bl	Set_All_LED
- 861              	.LVL72:
- 262:Core/Src/main.c ****     break;
- 862              		.loc 1 262 5 view .LVU222
- 863 00b6 FFF7FEFF 		bl	WS2812_Send
- 864              	.LVL73:
- 263:Core/Src/main.c ****     case MENU_BRIGHTNESS:
- 865              		.loc 1 263 5 view .LVU223
- 866 00ba DDE7     		b	.L54
- 867              	.L61:
- 265:Core/Src/main.c ****     break;
-ARM GAS  /tmp/cciGwDrf.s 			page 22
+ 241:Core/Src/main.c ****         menuUpdate = 1;
+ 791              		.loc 1 241 9 is_stmt 1 view .LVU201
+ 241:Core/Src/main.c ****         menuUpdate = 1;
+ 792              		.loc 1 241 20 is_stmt 0 view .LVU202
+ 793 005c 194B     		ldr	r3, .L71
+ 794 005e 0022     		movs	r2, #0
+ 795 0060 1A70     		strb	r2, [r3]
+ 242:Core/Src/main.c ****     }
+ 796              		.loc 1 242 9 is_stmt 1 view .LVU203
+ 242:Core/Src/main.c ****     }
+ 797              		.loc 1 242 20 is_stmt 0 view .LVU204
+ 798 0062 1B4B     		ldr	r3, .L71+12
+ 799 0064 0122     		movs	r2, #1
+ 800 0066 1A70     		strb	r2, [r3]
+ 801 0068 DFE7     		b	.L59
+ 802              	.L60:
+ 239:Core/Src/main.c **** 
+ 803              		.loc 1 239 13 is_stmt 1 view .LVU205
+ 239:Core/Src/main.c **** 
+ 804              		.loc 1 239 22 is_stmt 0 view .LVU206
+ 805 006a 013B     		subs	r3, r3, #1
+ 806 006c 164A     		ldr	r2, .L71+4
+ 807 006e 1370     		strb	r3, [r2]
+ 808 0070 F4E7     		b	.L61
+ 809              	.L68:
+ 250:Core/Src/main.c ****         {
+ 251:Core/Src/main.c ****             case MENU_RAINBOW:
+ 252:Core/Src/main.c ****                 menuActive = MENU_RAINBOW;
+ 810              		.loc 1 252 17 is_stmt 1 view .LVU207
+ 811              		.loc 1 252 28 is_stmt 0 view .LVU208
+ 812 0072 184B     		ldr	r3, .L71+16
+ 813 0074 0022     		movs	r2, #0
+ 814 0076 1A70     		strb	r2, [r3]
+ 253:Core/Src/main.c ****                 break;
+ 815              		.loc 1 253 17 is_stmt 1 view .LVU209
+ 816              	.L55:
+ 254:Core/Src/main.c **** 
+ 255:Core/Src/main.c ****             case MENU_RED:
+ 256:Core/Src/main.c ****                 menuActive = MENU_RED;
+ 257:Core/Src/main.c ****                 Set_All_LED(255,0,0);
+ 258:Core/Src/main.c ****                 WS2812_Send();
+ 259:Core/Src/main.c ****                 break;
+ 260:Core/Src/main.c **** 
+ 261:Core/Src/main.c ****             case MENU_GREEN:
+ 262:Core/Src/main.c ****                 menuActive = MENU_GREEN;
+ 263:Core/Src/main.c ****                 Set_All_LED(0,255,0);
+ 264:Core/Src/main.c ****                 WS2812_Send();
+ 265:Core/Src/main.c ****                 break;
+ 266:Core/Src/main.c **** 
+ 267:Core/Src/main.c ****             case MENU_BLUE:
+ 268:Core/Src/main.c ****                 menuActive = MENU_BLUE;
+ 269:Core/Src/main.c ****                 Set_All_LED(0,0,255);
+ 270:Core/Src/main.c ****                 WS2812_Send();
+ 271:Core/Src/main.c ****                 break;
+ 272:Core/Src/main.c **** 
+ 273:Core/Src/main.c ****             case MENU_BRIGHTNESS:
+ 274:Core/Src/main.c ****                 menuActive = MENU_BRIGHTNESS;
+ARM GAS  /tmp/cc5YMFgy.s 			page 21
 
 
- 868              		.loc 1 265 5 view .LVU224
- 265:Core/Src/main.c ****     break;
- 869              		.loc 1 265 16 is_stmt 0 view .LVU225
- 870 00bc 044B     		ldr	r3, .L69+12
- 871 00be 0422     		movs	r2, #4
- 872 00c0 1A70     		strb	r2, [r3]
- 266:Core/Src/main.c ****         }
- 873              		.loc 1 266 5 is_stmt 1 view .LVU226
- 874              		.loc 1 269 1 is_stmt 0 view .LVU227
- 875 00c2 D9E7     		b	.L54
- 876              	.L70:
- 877              		.align	2
- 878              	.L69:
- 879 00c4 00000000 		.word	.LANCHOR5
- 880 00c8 00000000 		.word	.LANCHOR2
- 881 00cc 00000000 		.word	.LANCHOR6
- 882 00d0 00000000 		.word	.LANCHOR7
- 883              		.cfi_endproc
- 884              	.LFE144:
- 886              		.section	.text.Error_Handler,"ax",%progbits
- 887              		.align	1
- 888              		.global	Error_Handler
- 889              		.syntax unified
- 890              		.thumb
- 891              		.thumb_func
- 892              		.fpu fpv4-sp-d16
- 894              	Error_Handler:
- 895              	.LFB147:
- 270:Core/Src/main.c **** /* USER CODE END 0 */
+ 275:Core/Src/main.c ****                 break;
+ 276:Core/Src/main.c ****         }
+ 277:Core/Src/main.c ****     }
+ 278:Core/Src/main.c **** }
+ 817              		.loc 1 278 1 is_stmt 0 view .LVU210
+ 818 0078 08BD     		pop	{r3, pc}
+ 819              	.L67:
+ 256:Core/Src/main.c ****                 Set_All_LED(255,0,0);
+ 820              		.loc 1 256 17 is_stmt 1 view .LVU211
+ 256:Core/Src/main.c ****                 Set_All_LED(255,0,0);
+ 821              		.loc 1 256 28 is_stmt 0 view .LVU212
+ 822 007a 164B     		ldr	r3, .L71+16
+ 823 007c 0122     		movs	r2, #1
+ 824 007e 1A70     		strb	r2, [r3]
+ 257:Core/Src/main.c ****                 WS2812_Send();
+ 825              		.loc 1 257 17 is_stmt 1 view .LVU213
+ 826 0080 0022     		movs	r2, #0
+ 827 0082 1146     		mov	r1, r2
+ 828 0084 FF20     		movs	r0, #255
+ 829 0086 FFF7FEFF 		bl	Set_All_LED
+ 830              	.LVL65:
+ 258:Core/Src/main.c ****                 break;
+ 831              		.loc 1 258 17 view .LVU214
+ 832 008a FFF7FEFF 		bl	WS2812_Send
+ 833              	.LVL66:
+ 259:Core/Src/main.c **** 
+ 834              		.loc 1 259 17 view .LVU215
+ 835 008e F3E7     		b	.L55
+ 836              	.L66:
+ 262:Core/Src/main.c ****                 Set_All_LED(0,255,0);
+ 837              		.loc 1 262 17 view .LVU216
+ 262:Core/Src/main.c ****                 Set_All_LED(0,255,0);
+ 838              		.loc 1 262 28 is_stmt 0 view .LVU217
+ 839 0090 104B     		ldr	r3, .L71+16
+ 840 0092 0222     		movs	r2, #2
+ 841 0094 1A70     		strb	r2, [r3]
+ 263:Core/Src/main.c ****                 WS2812_Send();
+ 842              		.loc 1 263 17 is_stmt 1 view .LVU218
+ 843 0096 0022     		movs	r2, #0
+ 844 0098 FF21     		movs	r1, #255
+ 845 009a 1046     		mov	r0, r2
+ 846 009c FFF7FEFF 		bl	Set_All_LED
+ 847              	.LVL67:
+ 264:Core/Src/main.c ****                 break;
+ 848              		.loc 1 264 17 view .LVU219
+ 849 00a0 FFF7FEFF 		bl	WS2812_Send
+ 850              	.LVL68:
+ 265:Core/Src/main.c **** 
+ 851              		.loc 1 265 17 view .LVU220
+ 852 00a4 E8E7     		b	.L55
+ 853              	.L65:
+ 268:Core/Src/main.c ****                 Set_All_LED(0,0,255);
+ 854              		.loc 1 268 17 view .LVU221
+ 268:Core/Src/main.c ****                 Set_All_LED(0,0,255);
+ 855              		.loc 1 268 28 is_stmt 0 view .LVU222
+ 856 00a6 0B4B     		ldr	r3, .L71+16
+ 857 00a8 0322     		movs	r2, #3
+ARM GAS  /tmp/cc5YMFgy.s 			page 22
+
+
+ 858 00aa 1A70     		strb	r2, [r3]
+ 269:Core/Src/main.c ****                 WS2812_Send();
+ 859              		.loc 1 269 17 is_stmt 1 view .LVU223
+ 860 00ac FF22     		movs	r2, #255
+ 861 00ae 0021     		movs	r1, #0
+ 862 00b0 0846     		mov	r0, r1
+ 863 00b2 FFF7FEFF 		bl	Set_All_LED
+ 864              	.LVL69:
+ 270:Core/Src/main.c ****                 break;
+ 865              		.loc 1 270 17 view .LVU224
+ 866 00b6 FFF7FEFF 		bl	WS2812_Send
+ 867              	.LVL70:
  271:Core/Src/main.c **** 
- 272:Core/Src/main.c **** /**
- 273:Core/Src/main.c ****   * @brief  The application entry point.
- 274:Core/Src/main.c ****   * @retval int
- 275:Core/Src/main.c ****   */
- 276:Core/Src/main.c **** int main(void)
- 277:Core/Src/main.c **** {
- 278:Core/Src/main.c **** 
- 279:Core/Src/main.c ****   /* USER CODE BEGIN 1 */
+ 868              		.loc 1 271 17 view .LVU225
+ 869 00ba DDE7     		b	.L55
+ 870              	.L63:
+ 274:Core/Src/main.c ****                 break;
+ 871              		.loc 1 274 17 view .LVU226
+ 274:Core/Src/main.c ****                 break;
+ 872              		.loc 1 274 28 is_stmt 0 view .LVU227
+ 873 00bc 054B     		ldr	r3, .L71+16
+ 874 00be 0422     		movs	r2, #4
+ 875 00c0 1A70     		strb	r2, [r3]
+ 275:Core/Src/main.c ****         }
+ 876              		.loc 1 275 17 is_stmt 1 view .LVU228
+ 877              		.loc 1 278 1 is_stmt 0 view .LVU229
+ 878 00c2 D9E7     		b	.L55
+ 879              	.L72:
+ 880              		.align	2
+ 881              	.L71:
+ 882 00c4 00000000 		.word	.LANCHOR5
+ 883 00c8 00000000 		.word	.LANCHOR2
+ 884 00cc 00000000 		.word	.LANCHOR6
+ 885 00d0 00000000 		.word	.LANCHOR7
+ 886 00d4 00000000 		.word	.LANCHOR8
+ 887              		.cfi_endproc
+ 888              	.LFE144:
+ 890              		.section	.text.Error_Handler,"ax",%progbits
+ 891              		.align	1
+ 892              		.global	Error_Handler
+ 893              		.syntax unified
+ 894              		.thumb
+ 895              		.thumb_func
+ 896              		.fpu fpv4-sp-d16
+ 898              	Error_Handler:
+ 899              	.LFB147:
+ 279:Core/Src/main.c **** /* USER CODE END 0 */
  280:Core/Src/main.c **** 
- 281:Core/Src/main.c ****   /* USER CODE END 1 */
- 282:Core/Src/main.c **** 
- 283:Core/Src/main.c ****   /* MCU Configuration--------------------------------------------------------*/
- 284:Core/Src/main.c **** 
- 285:Core/Src/main.c ****   /* Reset of all peripherals, Initializes the Flash interface and the Systick. */
- 286:Core/Src/main.c ****   HAL_Init();
+ 281:Core/Src/main.c **** /**
+ 282:Core/Src/main.c ****   * @brief  The application entry point.
+ 283:Core/Src/main.c ****   * @retval int
+ 284:Core/Src/main.c ****   */
+ 285:Core/Src/main.c **** int main(void)
+ 286:Core/Src/main.c **** {
  287:Core/Src/main.c **** 
- 288:Core/Src/main.c ****   /* USER CODE BEGIN Init */
+ 288:Core/Src/main.c ****   /* USER CODE BEGIN 1 */
  289:Core/Src/main.c **** 
- 290:Core/Src/main.c ****   /* USER CODE END Init */
+ARM GAS  /tmp/cc5YMFgy.s 			page 23
+
+
+ 290:Core/Src/main.c ****   /* USER CODE END 1 */
  291:Core/Src/main.c **** 
- 292:Core/Src/main.c ****   /* Configure the system clock */
- 293:Core/Src/main.c ****   SystemClock_Config();
- 294:Core/Src/main.c **** 
- 295:Core/Src/main.c ****   /* USER CODE BEGIN SysInit */
+ 292:Core/Src/main.c ****   /* MCU Configuration--------------------------------------------------------*/
+ 293:Core/Src/main.c **** 
+ 294:Core/Src/main.c ****   /* Reset of all peripherals, Initializes the Flash interface and the Systick. */
+ 295:Core/Src/main.c ****   HAL_Init();
  296:Core/Src/main.c **** 
- 297:Core/Src/main.c ****   /* USER CODE END SysInit */
+ 297:Core/Src/main.c ****   /* USER CODE BEGIN Init */
  298:Core/Src/main.c **** 
-ARM GAS  /tmp/cciGwDrf.s 			page 23
-
-
- 299:Core/Src/main.c ****   /* Initialize all configured peripherals */
- 300:Core/Src/main.c ****   MX_GPIO_Init();
- 301:Core/Src/main.c ****   MX_I2C1_Init();
- 302:Core/Src/main.c ****   MX_I2S3_Init();
- 303:Core/Src/main.c ****   MX_SPI1_Init();
- 304:Core/Src/main.c ****   MX_USART2_UART_Init();
- 305:Core/Src/main.c ****   MX_USB_HOST_Init();
- 306:Core/Src/main.c ****   /* USER CODE BEGIN 2 */
- 307:Core/Src/main.c ****   if(HAL_I2C_IsDeviceReady(&hi2c1, 0x78, 3, 100) == HAL_OK)
- 308:Core/Src/main.c **** {
- 309:Core/Src/main.c ****     Set_All_LED(0,255,0);
- 310:Core/Src/main.c **** }
- 311:Core/Src/main.c **** else
- 312:Core/Src/main.c **** {
- 313:Core/Src/main.c ****     Set_All_LED(255,0,0);
- 314:Core/Src/main.c **** }
- 315:Core/Src/main.c **** 
- 316:Core/Src/main.c **** WS2812_Send();
- 317:Core/Src/main.c ****  lastCLK = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
- 318:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
- 319:Core/Src/main.c ****   WS2812_Send();
- 320:Core/Src/main.c ****  ssd1306_Init();
- 321:Core/Src/main.c **** 
- 322:Core/Src/main.c **** ssd1306_Fill(Black);
- 323:Core/Src/main.c **** ssd1306_UpdateScreen();
+ 299:Core/Src/main.c ****   /* USER CODE END Init */
+ 300:Core/Src/main.c **** 
+ 301:Core/Src/main.c ****   /* Configure the system clock */
+ 302:Core/Src/main.c ****   SystemClock_Config();
+ 303:Core/Src/main.c **** 
+ 304:Core/Src/main.c ****   /* USER CODE BEGIN SysInit */
+ 305:Core/Src/main.c **** 
+ 306:Core/Src/main.c ****   /* USER CODE END SysInit */
+ 307:Core/Src/main.c **** 
+ 308:Core/Src/main.c ****   /* Initialize all configured peripherals */
+ 309:Core/Src/main.c ****   MX_GPIO_Init();
+ 310:Core/Src/main.c ****   MX_I2C1_Init();
+ 311:Core/Src/main.c ****   MX_I2S3_Init();
+ 312:Core/Src/main.c ****   MX_SPI1_Init();
+ 313:Core/Src/main.c ****   MX_USART2_UART_Init();
+ 314:Core/Src/main.c ****   MX_USB_HOST_Init();
+ 315:Core/Src/main.c ****   /* USER CODE BEGIN 2 */
+ 316:Core/Src/main.c ****   if(HAL_I2C_IsDeviceReady(&hi2c1, 0x78, 3, 100) == HAL_OK)
+ 317:Core/Src/main.c **** {
+ 318:Core/Src/main.c ****     Set_All_LED(0,255,0);
+ 319:Core/Src/main.c **** }
+ 320:Core/Src/main.c **** else
+ 321:Core/Src/main.c **** {
+ 322:Core/Src/main.c ****     Set_All_LED(255,0,0);
+ 323:Core/Src/main.c **** }
  324:Core/Src/main.c **** 
- 325:Core/Src/main.c **** DrawMenu();
- 326:Core/Src/main.c ****   /* USER CODE END 2 */
- 327:Core/Src/main.c **** 
- 328:Core/Src/main.c ****   /* Infinite loop */
- 329:Core/Src/main.c ****   /* USER CODE BEGIN WHILE */
- 330:Core/Src/main.c ****   while (1)
- 331:Core/Src/main.c ****   {
- 332:Core/Src/main.c ****     /* USER CODE END WHILE */
- 333:Core/Src/main.c ****     MX_USB_HOST_Process();
- 334:Core/Src/main.c **** 
- 335:Core/Src/main.c ****     /* USER CODE BEGIN 3 */
- 336:Core/Src/main.c ****      Encoder_Process();
- 337:Core/Src/main.c ****     Menu_Process();
- 338:Core/Src/main.c **** 
- 339:Core/Src/main.c ****     if(menuActive == MENU_RAINBOW)
- 340:Core/Src/main.c ****     {
- 341:Core/Src/main.c ****         Rainbow_Cycle(2);
- 342:Core/Src/main.c ****         HAL_Delay(10);
- 343:Core/Src/main.c ****     }
- 344:Core/Src/main.c ****   }
- 345:Core/Src/main.c ****   /* USER CODE END 3 */
- 346:Core/Src/main.c **** }
+ 325:Core/Src/main.c **** WS2812_Send();
+ 326:Core/Src/main.c ****  lastCLK = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
+ 327:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
+ 328:Core/Src/main.c ****   WS2812_Send();
+ 329:Core/Src/main.c ****  ssd1306_Init();
+ 330:Core/Src/main.c **** 
+ 331:Core/Src/main.c **** ssd1306_Fill(Black);
+ 332:Core/Src/main.c **** ssd1306_UpdateScreen();
+ 333:Core/Src/main.c **** 
+ 334:Core/Src/main.c **** menuUpdate = 1;
+ 335:Core/Src/main.c ****   /* USER CODE END 2 */
+ 336:Core/Src/main.c **** 
+ 337:Core/Src/main.c ****   /* Infinite loop */
+ 338:Core/Src/main.c ****   /* USER CODE BEGIN WHILE */
+ 339:Core/Src/main.c ****   while (1)
+ 340:Core/Src/main.c ****   {
+ 341:Core/Src/main.c ****     /* USER CODE END WHILE */
+ 342:Core/Src/main.c ****     MX_USB_HOST_Process();
+ 343:Core/Src/main.c **** 
+ 344:Core/Src/main.c ****     /* USER CODE BEGIN 3 */
+ 345:Core/Src/main.c ****     Encoder_Process();
+ 346:Core/Src/main.c ****     Menu_Process();
+ARM GAS  /tmp/cc5YMFgy.s 			page 24
+
+
  347:Core/Src/main.c **** 
- 348:Core/Src/main.c **** /**
- 349:Core/Src/main.c ****   * @brief System Clock Configuration
- 350:Core/Src/main.c ****   * @retval None
- 351:Core/Src/main.c ****   */
- 352:Core/Src/main.c **** void SystemClock_Config(void)
- 353:Core/Src/main.c **** {
- 354:Core/Src/main.c ****   RCC_OscInitTypeDef RCC_OscInitStruct = {0};
- 355:Core/Src/main.c ****   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
-ARM GAS  /tmp/cciGwDrf.s 			page 24
-
-
- 356:Core/Src/main.c **** 
- 357:Core/Src/main.c ****   /** Configure the main internal regulator output voltage
- 358:Core/Src/main.c ****   */
- 359:Core/Src/main.c ****   __HAL_RCC_PWR_CLK_ENABLE();
- 360:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
- 361:Core/Src/main.c **** 
- 362:Core/Src/main.c ****   /** Initializes the RCC Oscillators according to the specified parameters
- 363:Core/Src/main.c ****   * in the RCC_OscInitTypeDef structure.
- 364:Core/Src/main.c ****   */
- 365:Core/Src/main.c ****   RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSE;
- 366:Core/Src/main.c ****   RCC_OscInitStruct.HSEState = RCC_HSE_ON;
- 367:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
- 368:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSE;
- 369:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLM = 8;
- 370:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLN = 336;
- 371:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV2;
- 372:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLQ = 7;
- 373:Core/Src/main.c ****   if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
- 374:Core/Src/main.c ****   {
- 375:Core/Src/main.c ****     Error_Handler();
- 376:Core/Src/main.c ****   }
- 377:Core/Src/main.c **** 
- 378:Core/Src/main.c ****   /** Initializes the CPU, AHB and APB buses clocks
- 379:Core/Src/main.c ****   */
- 380:Core/Src/main.c ****   RCC_ClkInitStruct.ClockType = RCC_CLOCKTYPE_HCLK|RCC_CLOCKTYPE_SYSCLK
- 381:Core/Src/main.c ****                               |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
- 382:Core/Src/main.c ****   RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
- 383:Core/Src/main.c ****   RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
- 384:Core/Src/main.c ****   RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
- 385:Core/Src/main.c ****   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
- 386:Core/Src/main.c **** 
- 387:Core/Src/main.c ****   if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_5) != HAL_OK)
- 388:Core/Src/main.c ****   {
- 389:Core/Src/main.c ****     Error_Handler();
- 390:Core/Src/main.c ****   }
- 391:Core/Src/main.c **** }
- 392:Core/Src/main.c **** 
- 393:Core/Src/main.c **** /* USER CODE BEGIN 4 */
- 394:Core/Src/main.c **** 
- 395:Core/Src/main.c **** /* USER CODE END 4 */
+ 348:Core/Src/main.c ****     if(menuActive == MENU_RAINBOW)
+ 349:Core/Src/main.c ****     {
+ 350:Core/Src/main.c ****         Rainbow_Cycle(2);
+ 351:Core/Src/main.c ****     }
+ 352:Core/Src/main.c **** 
+ 353:Core/Src/main.c ****     HAL_Delay(2); 
+ 354:Core/Src/main.c ****   }
+ 355:Core/Src/main.c ****   /* USER CODE END 3 */
+ 356:Core/Src/main.c **** }
+ 357:Core/Src/main.c **** 
+ 358:Core/Src/main.c **** /**
+ 359:Core/Src/main.c ****   * @brief System Clock Configuration
+ 360:Core/Src/main.c ****   * @retval None
+ 361:Core/Src/main.c ****   */
+ 362:Core/Src/main.c **** void SystemClock_Config(void)
+ 363:Core/Src/main.c **** {
+ 364:Core/Src/main.c ****   RCC_OscInitTypeDef RCC_OscInitStruct = {0};
+ 365:Core/Src/main.c ****   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
+ 366:Core/Src/main.c **** 
+ 367:Core/Src/main.c ****   /** Configure the main internal regulator output voltage
+ 368:Core/Src/main.c ****   */
+ 369:Core/Src/main.c ****   __HAL_RCC_PWR_CLK_ENABLE();
+ 370:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+ 371:Core/Src/main.c **** 
+ 372:Core/Src/main.c ****   /** Initializes the RCC Oscillators according to the specified parameters
+ 373:Core/Src/main.c ****   * in the RCC_OscInitTypeDef structure.
+ 374:Core/Src/main.c ****   */
+ 375:Core/Src/main.c ****   RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSE;
+ 376:Core/Src/main.c ****   RCC_OscInitStruct.HSEState = RCC_HSE_ON;
+ 377:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
+ 378:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSE;
+ 379:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLM = 8;
+ 380:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLN = 336;
+ 381:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV2;
+ 382:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLQ = 7;
+ 383:Core/Src/main.c ****   if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
+ 384:Core/Src/main.c ****   {
+ 385:Core/Src/main.c ****     Error_Handler();
+ 386:Core/Src/main.c ****   }
+ 387:Core/Src/main.c **** 
+ 388:Core/Src/main.c ****   /** Initializes the CPU, AHB and APB buses clocks
+ 389:Core/Src/main.c ****   */
+ 390:Core/Src/main.c ****   RCC_ClkInitStruct.ClockType = RCC_CLOCKTYPE_HCLK|RCC_CLOCKTYPE_SYSCLK
+ 391:Core/Src/main.c ****                               |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
+ 392:Core/Src/main.c ****   RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
+ 393:Core/Src/main.c ****   RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
+ 394:Core/Src/main.c ****   RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
+ 395:Core/Src/main.c ****   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
  396:Core/Src/main.c **** 
- 397:Core/Src/main.c **** /**
- 398:Core/Src/main.c ****   * @brief  This function is executed in case of error occurrence.
- 399:Core/Src/main.c ****   * @retval None
- 400:Core/Src/main.c ****   */
- 401:Core/Src/main.c **** void Error_Handler(void)
- 402:Core/Src/main.c **** {
- 896              		.loc 1 402 1 is_stmt 1 view -0
- 897              		.cfi_startproc
- 898              		@ Volatile: function does not return.
- 899              		@ args = 0, pretend = 0, frame = 0
- 900              		@ frame_needed = 0, uses_anonymous_args = 0
- 901              		@ link register save eliminated.
- 403:Core/Src/main.c ****   /* USER CODE BEGIN Error_Handler_Debug */
- 404:Core/Src/main.c ****   /* User can add his own implementation to report the HAL error return state */
- 405:Core/Src/main.c ****   __disable_irq();
- 902              		.loc 1 405 3 view .LVU229
-ARM GAS  /tmp/cciGwDrf.s 			page 25
+ 397:Core/Src/main.c ****   if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_5) != HAL_OK)
+ 398:Core/Src/main.c ****   {
+ 399:Core/Src/main.c ****     Error_Handler();
+ 400:Core/Src/main.c ****   }
+ 401:Core/Src/main.c **** }
+ 402:Core/Src/main.c **** 
+ 403:Core/Src/main.c **** /* USER CODE BEGIN 4 */
+ARM GAS  /tmp/cc5YMFgy.s 			page 25
 
 
- 903              	.LBB12:
- 904              	.LBI12:
- 905              		.file 2 "Drivers/CMSIS/Include/cmsis_gcc.h"
+ 404:Core/Src/main.c **** 
+ 405:Core/Src/main.c **** /* USER CODE END 4 */
+ 406:Core/Src/main.c **** 
+ 407:Core/Src/main.c **** /**
+ 408:Core/Src/main.c ****   * @brief  This function is executed in case of error occurrence.
+ 409:Core/Src/main.c ****   * @retval None
+ 410:Core/Src/main.c ****   */
+ 411:Core/Src/main.c **** void Error_Handler(void)
+ 412:Core/Src/main.c **** {
+ 900              		.loc 1 412 1 is_stmt 1 view -0
+ 901              		.cfi_startproc
+ 902              		@ Volatile: function does not return.
+ 903              		@ args = 0, pretend = 0, frame = 0
+ 904              		@ frame_needed = 0, uses_anonymous_args = 0
+ 905              		@ link register save eliminated.
+ 413:Core/Src/main.c ****   /* USER CODE BEGIN Error_Handler_Debug */
+ 414:Core/Src/main.c ****   /* User can add his own implementation to report the HAL error return state */
+ 415:Core/Src/main.c ****   __disable_irq();
+ 906              		.loc 1 415 3 view .LVU231
+ 907              	.LBB12:
+ 908              	.LBI12:
+ 909              		.file 2 "Drivers/CMSIS/Include/cmsis_gcc.h"
    1:Drivers/CMSIS/Include/cmsis_gcc.h **** /**************************************************************************//**
    2:Drivers/CMSIS/Include/cmsis_gcc.h ****  * @file     cmsis_gcc.h
    3:Drivers/CMSIS/Include/cmsis_gcc.h ****  * @brief    CMSIS compiler GCC header file
@@ -1479,6 +1498,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
   33:Drivers/CMSIS/Include/cmsis_gcc.h **** 
   34:Drivers/CMSIS/Include/cmsis_gcc.h **** /* Fallback for __has_builtin */
   35:Drivers/CMSIS/Include/cmsis_gcc.h **** #ifndef __has_builtin
+ARM GAS  /tmp/cc5YMFgy.s 			page 26
+
+
   36:Drivers/CMSIS/Include/cmsis_gcc.h ****   #define __has_builtin(x) (0)
   37:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
   38:Drivers/CMSIS/Include/cmsis_gcc.h **** 
@@ -1498,9 +1520,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
   52:Drivers/CMSIS/Include/cmsis_gcc.h **** #ifndef   __NO_RETURN
   53:Drivers/CMSIS/Include/cmsis_gcc.h ****   #define __NO_RETURN                            __attribute__((__noreturn__))
   54:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
-ARM GAS  /tmp/cciGwDrf.s 			page 26
-
-
   55:Drivers/CMSIS/Include/cmsis_gcc.h **** #ifndef   __USED
   56:Drivers/CMSIS/Include/cmsis_gcc.h ****   #define __USED                                 __attribute__((used))
   57:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
@@ -1539,6 +1558,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
   90:Drivers/CMSIS/Include/cmsis_gcc.h ****   __PACKED_STRUCT T_UINT16_READ { uint16_t v; };
   91:Drivers/CMSIS/Include/cmsis_gcc.h ****   #pragma GCC diagnostic pop
   92:Drivers/CMSIS/Include/cmsis_gcc.h ****   #define __UNALIGNED_UINT16_READ(addr)          (((const struct T_UINT16_READ *)(const void *)(add
+ARM GAS  /tmp/cc5YMFgy.s 			page 27
+
+
   93:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
   94:Drivers/CMSIS/Include/cmsis_gcc.h **** #ifndef   __UNALIGNED_UINT32_WRITE
   95:Drivers/CMSIS/Include/cmsis_gcc.h ****   #pragma GCC diagnostic push
@@ -1558,9 +1580,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  109:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
  110:Drivers/CMSIS/Include/cmsis_gcc.h **** #ifndef   __ALIGNED
  111:Drivers/CMSIS/Include/cmsis_gcc.h ****   #define __ALIGNED(x)                           __attribute__((aligned(x)))
-ARM GAS  /tmp/cciGwDrf.s 			page 27
-
-
  112:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
  113:Drivers/CMSIS/Include/cmsis_gcc.h **** #ifndef   __RESTRICT
  114:Drivers/CMSIS/Include/cmsis_gcc.h ****   #define __RESTRICT                             __restrict
@@ -1599,6 +1618,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  147:Drivers/CMSIS/Include/cmsis_gcc.h ****   extern const __copy_table_t __copy_table_end__;
  148:Drivers/CMSIS/Include/cmsis_gcc.h ****   extern const __zero_table_t __zero_table_start__;
  149:Drivers/CMSIS/Include/cmsis_gcc.h ****   extern const __zero_table_t __zero_table_end__;
+ARM GAS  /tmp/cc5YMFgy.s 			page 28
+
+
  150:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  151:Drivers/CMSIS/Include/cmsis_gcc.h ****   for (__copy_table_t const* pTable = &__copy_table_start__; pTable < &__copy_table_end__; ++pTable
  152:Drivers/CMSIS/Include/cmsis_gcc.h ****     for(uint32_t i=0u; i<pTable->wlen; ++i) {
@@ -1618,9 +1640,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  166:Drivers/CMSIS/Include/cmsis_gcc.h **** #define __PROGRAM_START           __cmsis_start
  167:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
  168:Drivers/CMSIS/Include/cmsis_gcc.h **** 
-ARM GAS  /tmp/cciGwDrf.s 			page 28
-
-
  169:Drivers/CMSIS/Include/cmsis_gcc.h **** #ifndef __INITIAL_SP
  170:Drivers/CMSIS/Include/cmsis_gcc.h **** #define __INITIAL_SP              __StackTop
  171:Drivers/CMSIS/Include/cmsis_gcc.h **** #endif
@@ -1659,6 +1678,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  204:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  205:Drivers/CMSIS/Include/cmsis_gcc.h **** /* ##########################  Core Instruction Access  ######################### */
  206:Drivers/CMSIS/Include/cmsis_gcc.h **** /** \defgroup CMSIS_Core_InstructionInterface CMSIS Core Instruction Interface
+ARM GAS  /tmp/cc5YMFgy.s 			page 29
+
+
  207:Drivers/CMSIS/Include/cmsis_gcc.h ****   Access to dedicated instructions
  208:Drivers/CMSIS/Include/cmsis_gcc.h ****   @{
  209:Drivers/CMSIS/Include/cmsis_gcc.h **** */
@@ -1678,9 +1700,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  223:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  224:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
  225:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   No Operation
-ARM GAS  /tmp/cciGwDrf.s 			page 29
-
-
  226:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details No Operation does nothing. This instruction can be used for code alignment purposes.
  227:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
  228:Drivers/CMSIS/Include/cmsis_gcc.h **** #define __NOP()                             __ASM volatile ("nop")
@@ -1719,6 +1738,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  261:Drivers/CMSIS/Include/cmsis_gcc.h **** }
  262:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  263:Drivers/CMSIS/Include/cmsis_gcc.h **** 
+ARM GAS  /tmp/cc5YMFgy.s 			page 30
+
+
  264:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
  265:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   Data Synchronization Barrier
  266:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Acts as a special kind of Data Memory Barrier.
@@ -1738,9 +1760,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  280:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE void __DMB(void)
  281:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  282:Drivers/CMSIS/Include/cmsis_gcc.h ****   __ASM volatile ("dmb 0xF":::"memory");
-ARM GAS  /tmp/cciGwDrf.s 			page 30
-
-
  283:Drivers/CMSIS/Include/cmsis_gcc.h **** }
  284:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  285:Drivers/CMSIS/Include/cmsis_gcc.h **** 
@@ -1779,6 +1798,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  318:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  319:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  320:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
+ARM GAS  /tmp/cc5YMFgy.s 			page 31
+
+
  321:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   Reverse byte order (16 bit)
  322:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Reverses the byte order in a 16-bit value and returns the signed 16-bit result. For exam
  323:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    value  Value to reverse
@@ -1798,9 +1820,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  337:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  338:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  339:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
-ARM GAS  /tmp/cciGwDrf.s 			page 31
-
-
  340:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   Rotate Right in unsigned value (32 bit)
  341:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Rotate Right (immediate) provides the value of the contents of a register rotated by a v
  342:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    op1  Value to rotate
@@ -1839,6 +1858,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  375:Drivers/CMSIS/Include/cmsis_gcc.h ****   uint32_t result;
  376:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  377:Drivers/CMSIS/Include/cmsis_gcc.h **** #if ((defined (__ARM_ARCH_7M__      ) && (__ARM_ARCH_7M__      == 1)) || \
+ARM GAS  /tmp/cc5YMFgy.s 			page 32
+
+
  378:Drivers/CMSIS/Include/cmsis_gcc.h ****      (defined (__ARM_ARCH_7EM__     ) && (__ARM_ARCH_7EM__     == 1)) || \
  379:Drivers/CMSIS/Include/cmsis_gcc.h ****      (defined (__ARM_ARCH_8M_MAIN__ ) && (__ARM_ARCH_8M_MAIN__ == 1))    )
  380:Drivers/CMSIS/Include/cmsis_gcc.h ****    __ASM ("rbit %0, %1" : "=r" (result) : "r" (value) );
@@ -1858,9 +1880,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  394:Drivers/CMSIS/Include/cmsis_gcc.h **** }
  395:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  396:Drivers/CMSIS/Include/cmsis_gcc.h **** 
-ARM GAS  /tmp/cciGwDrf.s 			page 32
-
-
  397:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
  398:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   Count leading zeros
  399:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Counts the number of leading zeros of a data value.
@@ -1899,6 +1918,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  432:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint8_t __LDREXB(volatile uint8_t *addr)
  433:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  434:Drivers/CMSIS/Include/cmsis_gcc.h ****     uint32_t result;
+ARM GAS  /tmp/cc5YMFgy.s 			page 33
+
+
  435:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  436:Drivers/CMSIS/Include/cmsis_gcc.h **** #if (__GNUC__ > 4) || (__GNUC__ == 4 && __GNUC_MINOR__ >= 8)
  437:Drivers/CMSIS/Include/cmsis_gcc.h ****    __ASM volatile ("ldrexb %0, %1" : "=r" (result) : "Q" (*addr) );
@@ -1918,9 +1940,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  451:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    ptr  Pointer to data
  452:Drivers/CMSIS/Include/cmsis_gcc.h ****   \return        value of type uint16_t at (*ptr)
  453:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
-ARM GAS  /tmp/cciGwDrf.s 			page 33
-
-
  454:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint16_t __LDREXH(volatile uint16_t *addr)
  455:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  456:Drivers/CMSIS/Include/cmsis_gcc.h ****     uint32_t result;
@@ -1959,6 +1978,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  489:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    ptr  Pointer to location
  490:Drivers/CMSIS/Include/cmsis_gcc.h ****   \return          0  Function succeeded
  491:Drivers/CMSIS/Include/cmsis_gcc.h ****   \return          1  Function failed
+ARM GAS  /tmp/cc5YMFgy.s 			page 34
+
+
  492:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
  493:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint32_t __STREXB(uint8_t value, volatile uint8_t *addr)
  494:Drivers/CMSIS/Include/cmsis_gcc.h **** {
@@ -1978,9 +2000,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  508:Drivers/CMSIS/Include/cmsis_gcc.h ****   \return          1  Function failed
  509:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
  510:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint32_t __STREXH(uint16_t value, volatile uint16_t *addr)
-ARM GAS  /tmp/cciGwDrf.s 			page 34
-
-
  511:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  512:Drivers/CMSIS/Include/cmsis_gcc.h ****    uint32_t result;
  513:Drivers/CMSIS/Include/cmsis_gcc.h **** 
@@ -2019,6 +2038,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  546:Drivers/CMSIS/Include/cmsis_gcc.h ****            (defined (__ARM_ARCH_7EM__     ) && (__ARM_ARCH_7EM__     == 1)) || \
  547:Drivers/CMSIS/Include/cmsis_gcc.h ****            (defined (__ARM_ARCH_8M_MAIN__ ) && (__ARM_ARCH_8M_MAIN__ == 1)) || \
  548:Drivers/CMSIS/Include/cmsis_gcc.h ****            (defined (__ARM_ARCH_8M_BASE__ ) && (__ARM_ARCH_8M_BASE__ == 1))    ) */
+ARM GAS  /tmp/cc5YMFgy.s 			page 35
+
+
  549:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  550:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  551:Drivers/CMSIS/Include/cmsis_gcc.h **** #if ((defined (__ARM_ARCH_7M__      ) && (__ARM_ARCH_7M__      == 1)) || \
@@ -2038,9 +2060,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  565:Drivers/CMSIS/Include/cmsis_gcc.h ****   __ASM volatile ("ssat %0, %1, %2" : "=r" (__RES) :  "I" (ARG2), "r" (__ARG1) : "cc" ); \
  566:Drivers/CMSIS/Include/cmsis_gcc.h ****   __RES; \
  567:Drivers/CMSIS/Include/cmsis_gcc.h ****  })
-ARM GAS  /tmp/cciGwDrf.s 			page 35
-
-
  568:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  569:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  570:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
@@ -2079,6 +2098,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  603:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   LDRT Unprivileged (8 bit)
  604:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Executes a Unprivileged LDRT instruction for 8 bit value.
  605:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    ptr  Pointer to data
+ARM GAS  /tmp/cc5YMFgy.s 			page 36
+
+
  606:Drivers/CMSIS/Include/cmsis_gcc.h ****   \return             value of type uint8_t at (*ptr)
  607:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
  608:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint8_t __LDRBT(volatile uint8_t *ptr)
@@ -2098,9 +2120,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  622:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  623:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  624:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
-ARM GAS  /tmp/cciGwDrf.s 			page 36
-
-
  625:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   LDRT Unprivileged (16 bit)
  626:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Executes a Unprivileged LDRT instruction for 16 bit values.
  627:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    ptr  Pointer to data
@@ -2139,6 +2158,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  660:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  661:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
  662:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   STRT Unprivileged (8 bit)
+ARM GAS  /tmp/cc5YMFgy.s 			page 37
+
+
  663:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Executes a Unprivileged STRT instruction for 8 bit values.
  664:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]  value  Value to store
  665:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    ptr  Pointer to location
@@ -2158,9 +2180,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  679:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE void __STRHT(uint16_t value, volatile uint16_t *ptr)
  680:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  681:Drivers/CMSIS/Include/cmsis_gcc.h ****    __ASM volatile ("strht %1, %0" : "=Q" (*ptr) : "r" ((uint32_t)value) );
-ARM GAS  /tmp/cciGwDrf.s 			page 37
-
-
  682:Drivers/CMSIS/Include/cmsis_gcc.h **** }
  683:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  684:Drivers/CMSIS/Include/cmsis_gcc.h **** 
@@ -2199,6 +2218,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  717:Drivers/CMSIS/Include/cmsis_gcc.h ****     else if (val < min)
  718:Drivers/CMSIS/Include/cmsis_gcc.h ****     {
  719:Drivers/CMSIS/Include/cmsis_gcc.h ****       return min;
+ARM GAS  /tmp/cc5YMFgy.s 			page 38
+
+
  720:Drivers/CMSIS/Include/cmsis_gcc.h ****     }
  721:Drivers/CMSIS/Include/cmsis_gcc.h ****   }
  722:Drivers/CMSIS/Include/cmsis_gcc.h ****   return val;
@@ -2218,9 +2240,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  736:Drivers/CMSIS/Include/cmsis_gcc.h ****     const uint32_t max = ((1U << sat) - 1U);
  737:Drivers/CMSIS/Include/cmsis_gcc.h ****     if (val > (int32_t)max)
  738:Drivers/CMSIS/Include/cmsis_gcc.h ****     {
-ARM GAS  /tmp/cciGwDrf.s 			page 38
-
-
  739:Drivers/CMSIS/Include/cmsis_gcc.h ****       return max;
  740:Drivers/CMSIS/Include/cmsis_gcc.h ****     }
  741:Drivers/CMSIS/Include/cmsis_gcc.h ****     else if (val < 0)
@@ -2259,6 +2278,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  774:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    ptr  Pointer to data
  775:Drivers/CMSIS/Include/cmsis_gcc.h ****   \return        value of type uint16_t at (*ptr)
  776:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
+ARM GAS  /tmp/cc5YMFgy.s 			page 39
+
+
  777:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint16_t __LDAH(volatile uint16_t *ptr)
  778:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  779:Drivers/CMSIS/Include/cmsis_gcc.h ****     uint32_t result;
@@ -2278,9 +2300,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  793:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  794:Drivers/CMSIS/Include/cmsis_gcc.h ****     uint32_t result;
  795:Drivers/CMSIS/Include/cmsis_gcc.h **** 
-ARM GAS  /tmp/cciGwDrf.s 			page 39
-
-
  796:Drivers/CMSIS/Include/cmsis_gcc.h ****    __ASM volatile ("lda %0, %1" : "=r" (result) : "Q" (*ptr) : "memory" );
  797:Drivers/CMSIS/Include/cmsis_gcc.h ****    return(result);
  798:Drivers/CMSIS/Include/cmsis_gcc.h **** }
@@ -2319,6 +2338,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  831:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE void __STL(uint32_t value, volatile uint32_t *ptr)
  832:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  833:Drivers/CMSIS/Include/cmsis_gcc.h ****    __ASM volatile ("stl %1, %0" : "=Q" (*ptr) : "r" ((uint32_t)value) : "memory" );
+ARM GAS  /tmp/cc5YMFgy.s 			page 40
+
+
  834:Drivers/CMSIS/Include/cmsis_gcc.h **** }
  835:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  836:Drivers/CMSIS/Include/cmsis_gcc.h **** 
@@ -2338,9 +2360,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  850:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  851:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  852:Drivers/CMSIS/Include/cmsis_gcc.h **** /**
-ARM GAS  /tmp/cciGwDrf.s 			page 40
-
-
  853:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   Load-Acquire Exclusive (16 bit)
  854:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Executes a LDAH exclusive instruction for 16 bit values.
  855:Drivers/CMSIS/Include/cmsis_gcc.h ****   \param [in]    ptr  Pointer to data
@@ -2379,6 +2398,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  888:Drivers/CMSIS/Include/cmsis_gcc.h ****   \return          1  Function failed
  889:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
  890:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint32_t __STLEXB(uint8_t value, volatile uint8_t *ptr)
+ARM GAS  /tmp/cc5YMFgy.s 			page 41
+
+
  891:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  892:Drivers/CMSIS/Include/cmsis_gcc.h ****    uint32_t result;
  893:Drivers/CMSIS/Include/cmsis_gcc.h **** 
@@ -2398,9 +2420,6 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  907:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE uint32_t __STLEXH(uint16_t value, volatile uint16_t *ptr)
  908:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  909:Drivers/CMSIS/Include/cmsis_gcc.h ****    uint32_t result;
-ARM GAS  /tmp/cciGwDrf.s 			page 41
-
-
  910:Drivers/CMSIS/Include/cmsis_gcc.h **** 
  911:Drivers/CMSIS/Include/cmsis_gcc.h ****    __ASM volatile ("stlexh %0, %2, %1" : "=&r" (result), "=Q" (*ptr) : "r" ((uint32_t)value) : "mem
  912:Drivers/CMSIS/Include/cmsis_gcc.h ****    return(result);
@@ -2439,6 +2458,9 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  945:Drivers/CMSIS/Include/cmsis_gcc.h ****   \brief   Enable IRQ Interrupts
  946:Drivers/CMSIS/Include/cmsis_gcc.h ****   \details Enables IRQ interrupts by clearing special-purpose register PRIMASK.
  947:Drivers/CMSIS/Include/cmsis_gcc.h ****            Can only be executed in Privileged modes.
+ARM GAS  /tmp/cc5YMFgy.s 			page 42
+
+
  948:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
  949:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE void __enable_irq(void)
  950:Drivers/CMSIS/Include/cmsis_gcc.h **** {
@@ -2452,629 +2474,642 @@ ARM GAS  /tmp/cciGwDrf.s 			page 1
  958:Drivers/CMSIS/Include/cmsis_gcc.h ****            Can only be executed in Privileged modes.
  959:Drivers/CMSIS/Include/cmsis_gcc.h ****  */
  960:Drivers/CMSIS/Include/cmsis_gcc.h **** __STATIC_FORCEINLINE void __disable_irq(void)
- 906              		.loc 2 960 27 view .LVU230
- 907              	.LBB13:
+ 910              		.loc 2 960 27 view .LVU232
+ 911              	.LBB13:
  961:Drivers/CMSIS/Include/cmsis_gcc.h **** {
  962:Drivers/CMSIS/Include/cmsis_gcc.h ****   __ASM volatile ("cpsid i" : : : "memory");
- 908              		.loc 2 962 3 view .LVU231
- 909              		.syntax unified
-ARM GAS  /tmp/cciGwDrf.s 			page 42
+ 912              		.loc 2 962 3 view .LVU233
+ 913              		.syntax unified
+ 914              	@ 962 "Drivers/CMSIS/Include/cmsis_gcc.h" 1
+ 915 0000 72B6     		cpsid i
+ 916              	@ 0 "" 2
+ 917              		.thumb
+ 918              		.syntax unified
+ 919              	.L74:
+ 920              	.LBE13:
+ 921              	.LBE12:
+ 416:Core/Src/main.c ****   while (1)
+ 922              		.loc 1 416 3 discriminator 1 view .LVU234
+ 417:Core/Src/main.c ****   {
+ 418:Core/Src/main.c ****   }
+ 923              		.loc 1 418 3 discriminator 1 view .LVU235
+ 416:Core/Src/main.c ****   while (1)
+ 924              		.loc 1 416 9 discriminator 1 view .LVU236
+ 925 0002 FEE7     		b	.L74
+ 926              		.cfi_endproc
+ 927              	.LFE147:
+ 929              		.section	.text.SystemClock_Config,"ax",%progbits
+ 930              		.align	1
+ 931              		.global	SystemClock_Config
+ 932              		.syntax unified
+ 933              		.thumb
+ 934              		.thumb_func
+ 935              		.fpu fpv4-sp-d16
+ 937              	SystemClock_Config:
+ 938              	.LFB146:
+ 363:Core/Src/main.c ****   RCC_OscInitTypeDef RCC_OscInitStruct = {0};
+ 939              		.loc 1 363 1 view -0
+ 940              		.cfi_startproc
+ 941              		@ args = 0, pretend = 0, frame = 80
+ 942              		@ frame_needed = 0, uses_anonymous_args = 0
+ 943 0000 00B5     		push	{lr}
+ 944              	.LCFI12:
+ 945              		.cfi_def_cfa_offset 4
+ 946              		.cfi_offset 14, -4
+ 947 0002 95B0     		sub	sp, sp, #84
+ 948              	.LCFI13:
+ARM GAS  /tmp/cc5YMFgy.s 			page 43
 
 
- 910              	@ 962 "Drivers/CMSIS/Include/cmsis_gcc.h" 1
- 911 0000 72B6     		cpsid i
- 912              	@ 0 "" 2
- 913              		.thumb
- 914              		.syntax unified
- 915              	.L72:
- 916              	.LBE13:
- 917              	.LBE12:
- 406:Core/Src/main.c ****   while (1)
- 918              		.loc 1 406 3 discriminator 1 view .LVU232
- 407:Core/Src/main.c ****   {
- 408:Core/Src/main.c ****   }
- 919              		.loc 1 408 3 discriminator 1 view .LVU233
- 406:Core/Src/main.c ****   while (1)
- 920              		.loc 1 406 9 discriminator 1 view .LVU234
- 921 0002 FEE7     		b	.L72
- 922              		.cfi_endproc
- 923              	.LFE147:
- 925              		.section	.text.SystemClock_Config,"ax",%progbits
- 926              		.align	1
- 927              		.global	SystemClock_Config
- 928              		.syntax unified
- 929              		.thumb
- 930              		.thumb_func
- 931              		.fpu fpv4-sp-d16
- 933              	SystemClock_Config:
- 934              	.LFB146:
- 353:Core/Src/main.c ****   RCC_OscInitTypeDef RCC_OscInitStruct = {0};
- 935              		.loc 1 353 1 view -0
- 936              		.cfi_startproc
- 937              		@ args = 0, pretend = 0, frame = 80
- 938              		@ frame_needed = 0, uses_anonymous_args = 0
- 939 0000 00B5     		push	{lr}
- 940              	.LCFI12:
- 941              		.cfi_def_cfa_offset 4
- 942              		.cfi_offset 14, -4
- 943 0002 95B0     		sub	sp, sp, #84
- 944              	.LCFI13:
- 945              		.cfi_def_cfa_offset 88
- 354:Core/Src/main.c ****   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
- 946              		.loc 1 354 3 view .LVU236
- 354:Core/Src/main.c ****   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
- 947              		.loc 1 354 22 is_stmt 0 view .LVU237
- 948 0004 3022     		movs	r2, #48
- 949 0006 0021     		movs	r1, #0
- 950 0008 08A8     		add	r0, sp, #32
- 951 000a FFF7FEFF 		bl	memset
- 952              	.LVL74:
- 355:Core/Src/main.c **** 
- 953              		.loc 1 355 3 is_stmt 1 view .LVU238
- 355:Core/Src/main.c **** 
- 954              		.loc 1 355 22 is_stmt 0 view .LVU239
- 955 000e 0023     		movs	r3, #0
- 956 0010 0393     		str	r3, [sp, #12]
- 957 0012 0493     		str	r3, [sp, #16]
- 958 0014 0593     		str	r3, [sp, #20]
- 959 0016 0693     		str	r3, [sp, #24]
-ARM GAS  /tmp/cciGwDrf.s 			page 43
+ 949              		.cfi_def_cfa_offset 88
+ 364:Core/Src/main.c ****   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
+ 950              		.loc 1 364 3 view .LVU238
+ 364:Core/Src/main.c ****   RCC_ClkInitTypeDef RCC_ClkInitStruct = {0};
+ 951              		.loc 1 364 22 is_stmt 0 view .LVU239
+ 952 0004 3022     		movs	r2, #48
+ 953 0006 0021     		movs	r1, #0
+ 954 0008 08A8     		add	r0, sp, #32
+ 955 000a FFF7FEFF 		bl	memset
+ 956              	.LVL71:
+ 365:Core/Src/main.c **** 
+ 957              		.loc 1 365 3 is_stmt 1 view .LVU240
+ 365:Core/Src/main.c **** 
+ 958              		.loc 1 365 22 is_stmt 0 view .LVU241
+ 959 000e 0023     		movs	r3, #0
+ 960 0010 0393     		str	r3, [sp, #12]
+ 961 0012 0493     		str	r3, [sp, #16]
+ 962 0014 0593     		str	r3, [sp, #20]
+ 963 0016 0693     		str	r3, [sp, #24]
+ 964 0018 0793     		str	r3, [sp, #28]
+ 369:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+ 965              		.loc 1 369 3 is_stmt 1 view .LVU242
+ 966              	.LBB14:
+ 369:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+ 967              		.loc 1 369 3 view .LVU243
+ 968 001a 0193     		str	r3, [sp, #4]
+ 369:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+ 969              		.loc 1 369 3 view .LVU244
+ 970 001c 214A     		ldr	r2, .L81
+ 971 001e 116C     		ldr	r1, [r2, #64]
+ 972 0020 41F08051 		orr	r1, r1, #268435456
+ 973 0024 1164     		str	r1, [r2, #64]
+ 369:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+ 974              		.loc 1 369 3 view .LVU245
+ 975 0026 126C     		ldr	r2, [r2, #64]
+ 976 0028 02F08052 		and	r2, r2, #268435456
+ 977 002c 0192     		str	r2, [sp, #4]
+ 369:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+ 978              		.loc 1 369 3 view .LVU246
+ 979 002e 019A     		ldr	r2, [sp, #4]
+ 980              	.LBE14:
+ 369:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
+ 981              		.loc 1 369 3 view .LVU247
+ 370:Core/Src/main.c **** 
+ 982              		.loc 1 370 3 view .LVU248
+ 983              	.LBB15:
+ 370:Core/Src/main.c **** 
+ 984              		.loc 1 370 3 view .LVU249
+ 985 0030 0293     		str	r3, [sp, #8]
+ 370:Core/Src/main.c **** 
+ 986              		.loc 1 370 3 view .LVU250
+ 987 0032 1D4B     		ldr	r3, .L81+4
+ 988 0034 1A68     		ldr	r2, [r3]
+ 989 0036 42F48042 		orr	r2, r2, #16384
+ 990 003a 1A60     		str	r2, [r3]
+ 370:Core/Src/main.c **** 
+ 991              		.loc 1 370 3 view .LVU251
+ARM GAS  /tmp/cc5YMFgy.s 			page 44
 
 
- 960 0018 0793     		str	r3, [sp, #28]
- 359:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
- 961              		.loc 1 359 3 is_stmt 1 view .LVU240
- 962              	.LBB14:
- 359:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
- 963              		.loc 1 359 3 view .LVU241
- 964 001a 0193     		str	r3, [sp, #4]
- 359:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
- 965              		.loc 1 359 3 view .LVU242
- 966 001c 214A     		ldr	r2, .L79
- 967 001e 116C     		ldr	r1, [r2, #64]
- 968 0020 41F08051 		orr	r1, r1, #268435456
- 969 0024 1164     		str	r1, [r2, #64]
- 359:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
- 970              		.loc 1 359 3 view .LVU243
- 971 0026 126C     		ldr	r2, [r2, #64]
- 972 0028 02F08052 		and	r2, r2, #268435456
- 973 002c 0192     		str	r2, [sp, #4]
- 359:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
- 974              		.loc 1 359 3 view .LVU244
- 975 002e 019A     		ldr	r2, [sp, #4]
- 976              	.LBE14:
- 359:Core/Src/main.c ****   __HAL_PWR_VOLTAGESCALING_CONFIG(PWR_REGULATOR_VOLTAGE_SCALE1);
- 977              		.loc 1 359 3 view .LVU245
- 360:Core/Src/main.c **** 
- 978              		.loc 1 360 3 view .LVU246
- 979              	.LBB15:
- 360:Core/Src/main.c **** 
- 980              		.loc 1 360 3 view .LVU247
- 981 0030 0293     		str	r3, [sp, #8]
- 360:Core/Src/main.c **** 
- 982              		.loc 1 360 3 view .LVU248
- 983 0032 1D4B     		ldr	r3, .L79+4
- 984 0034 1A68     		ldr	r2, [r3]
- 985 0036 42F48042 		orr	r2, r2, #16384
- 986 003a 1A60     		str	r2, [r3]
- 360:Core/Src/main.c **** 
- 987              		.loc 1 360 3 view .LVU249
- 988 003c 1B68     		ldr	r3, [r3]
- 989 003e 03F48043 		and	r3, r3, #16384
- 990 0042 0293     		str	r3, [sp, #8]
- 360:Core/Src/main.c **** 
- 991              		.loc 1 360 3 view .LVU250
- 992 0044 029B     		ldr	r3, [sp, #8]
- 993              	.LBE15:
- 360:Core/Src/main.c **** 
- 994              		.loc 1 360 3 view .LVU251
- 365:Core/Src/main.c ****   RCC_OscInitStruct.HSEState = RCC_HSE_ON;
- 995              		.loc 1 365 3 view .LVU252
- 365:Core/Src/main.c ****   RCC_OscInitStruct.HSEState = RCC_HSE_ON;
- 996              		.loc 1 365 36 is_stmt 0 view .LVU253
- 997 0046 0123     		movs	r3, #1
- 998 0048 0893     		str	r3, [sp, #32]
- 366:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
- 999              		.loc 1 366 3 is_stmt 1 view .LVU254
- 366:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
- 1000              		.loc 1 366 30 is_stmt 0 view .LVU255
-ARM GAS  /tmp/cciGwDrf.s 			page 44
+ 992 003c 1B68     		ldr	r3, [r3]
+ 993 003e 03F48043 		and	r3, r3, #16384
+ 994 0042 0293     		str	r3, [sp, #8]
+ 370:Core/Src/main.c **** 
+ 995              		.loc 1 370 3 view .LVU252
+ 996 0044 029B     		ldr	r3, [sp, #8]
+ 997              	.LBE15:
+ 370:Core/Src/main.c **** 
+ 998              		.loc 1 370 3 view .LVU253
+ 375:Core/Src/main.c ****   RCC_OscInitStruct.HSEState = RCC_HSE_ON;
+ 999              		.loc 1 375 3 view .LVU254
+ 375:Core/Src/main.c ****   RCC_OscInitStruct.HSEState = RCC_HSE_ON;
+ 1000              		.loc 1 375 36 is_stmt 0 view .LVU255
+ 1001 0046 0123     		movs	r3, #1
+ 1002 0048 0893     		str	r3, [sp, #32]
+ 376:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
+ 1003              		.loc 1 376 3 is_stmt 1 view .LVU256
+ 376:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
+ 1004              		.loc 1 376 30 is_stmt 0 view .LVU257
+ 1005 004a 4FF48033 		mov	r3, #65536
+ 1006 004e 0993     		str	r3, [sp, #36]
+ 377:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSE;
+ 1007              		.loc 1 377 3 is_stmt 1 view .LVU258
+ 377:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSE;
+ 1008              		.loc 1 377 34 is_stmt 0 view .LVU259
+ 1009 0050 0223     		movs	r3, #2
+ 1010 0052 0E93     		str	r3, [sp, #56]
+ 378:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLM = 8;
+ 1011              		.loc 1 378 3 is_stmt 1 view .LVU260
+ 378:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLM = 8;
+ 1012              		.loc 1 378 35 is_stmt 0 view .LVU261
+ 1013 0054 4FF48002 		mov	r2, #4194304
+ 1014 0058 0F92     		str	r2, [sp, #60]
+ 379:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLN = 336;
+ 1015              		.loc 1 379 3 is_stmt 1 view .LVU262
+ 379:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLN = 336;
+ 1016              		.loc 1 379 30 is_stmt 0 view .LVU263
+ 1017 005a 0822     		movs	r2, #8
+ 1018 005c 1092     		str	r2, [sp, #64]
+ 380:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV2;
+ 1019              		.loc 1 380 3 is_stmt 1 view .LVU264
+ 380:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV2;
+ 1020              		.loc 1 380 30 is_stmt 0 view .LVU265
+ 1021 005e 4FF4A872 		mov	r2, #336
+ 1022 0062 1192     		str	r2, [sp, #68]
+ 381:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLQ = 7;
+ 1023              		.loc 1 381 3 is_stmt 1 view .LVU266
+ 381:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLQ = 7;
+ 1024              		.loc 1 381 30 is_stmt 0 view .LVU267
+ 1025 0064 1293     		str	r3, [sp, #72]
+ 382:Core/Src/main.c ****   if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
+ 1026              		.loc 1 382 3 is_stmt 1 view .LVU268
+ 382:Core/Src/main.c ****   if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
+ 1027              		.loc 1 382 30 is_stmt 0 view .LVU269
+ 1028 0066 0723     		movs	r3, #7
+ 1029 0068 1393     		str	r3, [sp, #76]
+ 383:Core/Src/main.c ****   {
+ARM GAS  /tmp/cc5YMFgy.s 			page 45
 
 
- 1001 004a 4FF48033 		mov	r3, #65536
- 1002 004e 0993     		str	r3, [sp, #36]
- 367:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSE;
- 1003              		.loc 1 367 3 is_stmt 1 view .LVU256
- 367:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSE;
- 1004              		.loc 1 367 34 is_stmt 0 view .LVU257
- 1005 0050 0223     		movs	r3, #2
- 1006 0052 0E93     		str	r3, [sp, #56]
- 368:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLM = 8;
- 1007              		.loc 1 368 3 is_stmt 1 view .LVU258
- 368:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLM = 8;
- 1008              		.loc 1 368 35 is_stmt 0 view .LVU259
- 1009 0054 4FF48002 		mov	r2, #4194304
- 1010 0058 0F92     		str	r2, [sp, #60]
- 369:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLN = 336;
- 1011              		.loc 1 369 3 is_stmt 1 view .LVU260
- 369:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLN = 336;
- 1012              		.loc 1 369 30 is_stmt 0 view .LVU261
- 1013 005a 0822     		movs	r2, #8
- 1014 005c 1092     		str	r2, [sp, #64]
- 370:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV2;
- 1015              		.loc 1 370 3 is_stmt 1 view .LVU262
- 370:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV2;
- 1016              		.loc 1 370 30 is_stmt 0 view .LVU263
- 1017 005e 4FF4A872 		mov	r2, #336
- 1018 0062 1192     		str	r2, [sp, #68]
- 371:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLQ = 7;
- 1019              		.loc 1 371 3 is_stmt 1 view .LVU264
- 371:Core/Src/main.c ****   RCC_OscInitStruct.PLL.PLLQ = 7;
- 1020              		.loc 1 371 30 is_stmt 0 view .LVU265
- 1021 0064 1293     		str	r3, [sp, #72]
- 372:Core/Src/main.c ****   if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
- 1022              		.loc 1 372 3 is_stmt 1 view .LVU266
- 372:Core/Src/main.c ****   if (HAL_RCC_OscConfig(&RCC_OscInitStruct) != HAL_OK)
- 1023              		.loc 1 372 30 is_stmt 0 view .LVU267
- 1024 0066 0723     		movs	r3, #7
- 1025 0068 1393     		str	r3, [sp, #76]
- 373:Core/Src/main.c ****   {
- 1026              		.loc 1 373 3 is_stmt 1 view .LVU268
- 373:Core/Src/main.c ****   {
- 1027              		.loc 1 373 7 is_stmt 0 view .LVU269
- 1028 006a 08A8     		add	r0, sp, #32
- 1029 006c FFF7FEFF 		bl	HAL_RCC_OscConfig
- 1030              	.LVL75:
- 373:Core/Src/main.c ****   {
- 1031              		.loc 1 373 6 view .LVU270
- 1032 0070 98B9     		cbnz	r0, .L77
- 380:Core/Src/main.c ****                               |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
- 1033              		.loc 1 380 3 is_stmt 1 view .LVU271
- 380:Core/Src/main.c ****                               |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
- 1034              		.loc 1 380 31 is_stmt 0 view .LVU272
- 1035 0072 0F23     		movs	r3, #15
- 1036 0074 0393     		str	r3, [sp, #12]
- 382:Core/Src/main.c ****   RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
- 1037              		.loc 1 382 3 is_stmt 1 view .LVU273
- 382:Core/Src/main.c ****   RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
- 1038              		.loc 1 382 34 is_stmt 0 view .LVU274
-ARM GAS  /tmp/cciGwDrf.s 			page 45
+ 1030              		.loc 1 383 3 is_stmt 1 view .LVU270
+ 383:Core/Src/main.c ****   {
+ 1031              		.loc 1 383 7 is_stmt 0 view .LVU271
+ 1032 006a 08A8     		add	r0, sp, #32
+ 1033 006c FFF7FEFF 		bl	HAL_RCC_OscConfig
+ 1034              	.LVL72:
+ 383:Core/Src/main.c ****   {
+ 1035              		.loc 1 383 6 view .LVU272
+ 1036 0070 98B9     		cbnz	r0, .L79
+ 390:Core/Src/main.c ****                               |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
+ 1037              		.loc 1 390 3 is_stmt 1 view .LVU273
+ 390:Core/Src/main.c ****                               |RCC_CLOCKTYPE_PCLK1|RCC_CLOCKTYPE_PCLK2;
+ 1038              		.loc 1 390 31 is_stmt 0 view .LVU274
+ 1039 0072 0F23     		movs	r3, #15
+ 1040 0074 0393     		str	r3, [sp, #12]
+ 392:Core/Src/main.c ****   RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
+ 1041              		.loc 1 392 3 is_stmt 1 view .LVU275
+ 392:Core/Src/main.c ****   RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
+ 1042              		.loc 1 392 34 is_stmt 0 view .LVU276
+ 1043 0076 0223     		movs	r3, #2
+ 1044 0078 0493     		str	r3, [sp, #16]
+ 393:Core/Src/main.c ****   RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
+ 1045              		.loc 1 393 3 is_stmt 1 view .LVU277
+ 393:Core/Src/main.c ****   RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
+ 1046              		.loc 1 393 35 is_stmt 0 view .LVU278
+ 1047 007a 0023     		movs	r3, #0
+ 1048 007c 0593     		str	r3, [sp, #20]
+ 394:Core/Src/main.c ****   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
+ 1049              		.loc 1 394 3 is_stmt 1 view .LVU279
+ 394:Core/Src/main.c ****   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
+ 1050              		.loc 1 394 36 is_stmt 0 view .LVU280
+ 1051 007e 4FF4A053 		mov	r3, #5120
+ 1052 0082 0693     		str	r3, [sp, #24]
+ 395:Core/Src/main.c **** 
+ 1053              		.loc 1 395 3 is_stmt 1 view .LVU281
+ 395:Core/Src/main.c **** 
+ 1054              		.loc 1 395 36 is_stmt 0 view .LVU282
+ 1055 0084 4FF48053 		mov	r3, #4096
+ 1056 0088 0793     		str	r3, [sp, #28]
+ 397:Core/Src/main.c ****   {
+ 1057              		.loc 1 397 3 is_stmt 1 view .LVU283
+ 397:Core/Src/main.c ****   {
+ 1058              		.loc 1 397 7 is_stmt 0 view .LVU284
+ 1059 008a 0521     		movs	r1, #5
+ 1060 008c 03A8     		add	r0, sp, #12
+ 1061 008e FFF7FEFF 		bl	HAL_RCC_ClockConfig
+ 1062              	.LVL73:
+ 397:Core/Src/main.c ****   {
+ 1063              		.loc 1 397 6 view .LVU285
+ 1064 0092 20B9     		cbnz	r0, .L80
+ 401:Core/Src/main.c **** 
+ 1065              		.loc 1 401 1 view .LVU286
+ 1066 0094 15B0     		add	sp, sp, #84
+ 1067              	.LCFI14:
+ 1068              		.cfi_remember_state
+ 1069              		.cfi_def_cfa_offset 4
+ 1070              		@ sp needed
+ARM GAS  /tmp/cc5YMFgy.s 			page 46
 
 
- 1039 0076 0223     		movs	r3, #2
- 1040 0078 0493     		str	r3, [sp, #16]
- 383:Core/Src/main.c ****   RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
- 1041              		.loc 1 383 3 is_stmt 1 view .LVU275
- 383:Core/Src/main.c ****   RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
- 1042              		.loc 1 383 35 is_stmt 0 view .LVU276
- 1043 007a 0023     		movs	r3, #0
- 1044 007c 0593     		str	r3, [sp, #20]
- 384:Core/Src/main.c ****   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
- 1045              		.loc 1 384 3 is_stmt 1 view .LVU277
- 384:Core/Src/main.c ****   RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
- 1046              		.loc 1 384 36 is_stmt 0 view .LVU278
- 1047 007e 4FF4A053 		mov	r3, #5120
- 1048 0082 0693     		str	r3, [sp, #24]
- 385:Core/Src/main.c **** 
- 1049              		.loc 1 385 3 is_stmt 1 view .LVU279
- 385:Core/Src/main.c **** 
- 1050              		.loc 1 385 36 is_stmt 0 view .LVU280
- 1051 0084 4FF48053 		mov	r3, #4096
- 1052 0088 0793     		str	r3, [sp, #28]
- 387:Core/Src/main.c ****   {
- 1053              		.loc 1 387 3 is_stmt 1 view .LVU281
- 387:Core/Src/main.c ****   {
- 1054              		.loc 1 387 7 is_stmt 0 view .LVU282
- 1055 008a 0521     		movs	r1, #5
- 1056 008c 03A8     		add	r0, sp, #12
- 1057 008e FFF7FEFF 		bl	HAL_RCC_ClockConfig
- 1058              	.LVL76:
- 387:Core/Src/main.c ****   {
- 1059              		.loc 1 387 6 view .LVU283
- 1060 0092 20B9     		cbnz	r0, .L78
- 391:Core/Src/main.c **** 
- 1061              		.loc 1 391 1 view .LVU284
- 1062 0094 15B0     		add	sp, sp, #84
- 1063              	.LCFI14:
- 1064              		.cfi_remember_state
- 1065              		.cfi_def_cfa_offset 4
- 1066              		@ sp needed
- 1067 0096 5DF804FB 		ldr	pc, [sp], #4
- 1068              	.L77:
- 1069              	.LCFI15:
- 1070              		.cfi_restore_state
- 375:Core/Src/main.c ****   }
- 1071              		.loc 1 375 5 is_stmt 1 view .LVU285
- 1072 009a FFF7FEFF 		bl	Error_Handler
- 1073              	.LVL77:
- 1074              	.L78:
- 389:Core/Src/main.c ****   }
- 1075              		.loc 1 389 5 view .LVU286
- 1076 009e FFF7FEFF 		bl	Error_Handler
- 1077              	.LVL78:
+ 1071 0096 5DF804FB 		ldr	pc, [sp], #4
+ 1072              	.L79:
+ 1073              	.LCFI15:
+ 1074              		.cfi_restore_state
+ 385:Core/Src/main.c ****   }
+ 1075              		.loc 1 385 5 is_stmt 1 view .LVU287
+ 1076 009a FFF7FEFF 		bl	Error_Handler
+ 1077              	.LVL74:
  1078              	.L80:
- 1079 00a2 00BF     		.align	2
- 1080              	.L79:
- 1081 00a4 00380240 		.word	1073887232
- 1082 00a8 00700040 		.word	1073770496
- 1083              		.cfi_endproc
-ARM GAS  /tmp/cciGwDrf.s 			page 46
-
-
- 1084              	.LFE146:
- 1086              		.section	.text.main,"ax",%progbits
- 1087              		.align	1
- 1088              		.global	main
- 1089              		.syntax unified
- 1090              		.thumb
- 1091              		.thumb_func
- 1092              		.fpu fpv4-sp-d16
- 1094              	main:
- 1095              	.LFB145:
- 277:Core/Src/main.c **** 
- 1096              		.loc 1 277 1 view -0
- 1097              		.cfi_startproc
- 1098              		@ Volatile: function does not return.
- 1099              		@ args = 0, pretend = 0, frame = 0
- 1100              		@ frame_needed = 0, uses_anonymous_args = 0
- 1101 0000 08B5     		push	{r3, lr}
- 1102              	.LCFI16:
- 1103              		.cfi_def_cfa_offset 8
- 1104              		.cfi_offset 3, -8
- 1105              		.cfi_offset 14, -4
+ 399:Core/Src/main.c ****   }
+ 1079              		.loc 1 399 5 view .LVU288
+ 1080 009e FFF7FEFF 		bl	Error_Handler
+ 1081              	.LVL75:
+ 1082              	.L82:
+ 1083 00a2 00BF     		.align	2
+ 1084              	.L81:
+ 1085 00a4 00380240 		.word	1073887232
+ 1086 00a8 00700040 		.word	1073770496
+ 1087              		.cfi_endproc
+ 1088              	.LFE146:
+ 1090              		.section	.text.main,"ax",%progbits
+ 1091              		.align	1
+ 1092              		.global	main
+ 1093              		.syntax unified
+ 1094              		.thumb
+ 1095              		.thumb_func
+ 1096              		.fpu fpv4-sp-d16
+ 1098              	main:
+ 1099              	.LFB145:
  286:Core/Src/main.c **** 
- 1106              		.loc 1 286 3 view .LVU288
- 1107 0002 FFF7FEFF 		bl	HAL_Init
- 1108              	.LVL79:
- 293:Core/Src/main.c **** 
- 1109              		.loc 1 293 3 view .LVU289
- 1110 0006 FFF7FEFF 		bl	SystemClock_Config
- 1111              	.LVL80:
- 300:Core/Src/main.c ****   MX_I2C1_Init();
- 1112              		.loc 1 300 3 view .LVU290
- 1113 000a FFF7FEFF 		bl	MX_GPIO_Init
- 1114              	.LVL81:
- 301:Core/Src/main.c ****   MX_I2S3_Init();
- 1115              		.loc 1 301 3 view .LVU291
- 1116 000e FFF7FEFF 		bl	MX_I2C1_Init
- 1117              	.LVL82:
- 302:Core/Src/main.c ****   MX_SPI1_Init();
- 1118              		.loc 1 302 3 view .LVU292
- 1119 0012 FFF7FEFF 		bl	MX_I2S3_Init
- 1120              	.LVL83:
- 303:Core/Src/main.c ****   MX_USART2_UART_Init();
- 1121              		.loc 1 303 3 view .LVU293
- 1122 0016 FFF7FEFF 		bl	MX_SPI1_Init
- 1123              	.LVL84:
- 304:Core/Src/main.c ****   MX_USB_HOST_Init();
- 1124              		.loc 1 304 3 view .LVU294
- 1125 001a FFF7FEFF 		bl	MX_USART2_UART_Init
- 1126              	.LVL85:
- 305:Core/Src/main.c ****   /* USER CODE BEGIN 2 */
- 1127              		.loc 1 305 3 view .LVU295
- 1128 001e FFF7FEFF 		bl	MX_USB_HOST_Init
- 1129              	.LVL86:
- 307:Core/Src/main.c **** {
- 1130              		.loc 1 307 3 view .LVU296
- 307:Core/Src/main.c **** {
- 1131              		.loc 1 307 6 is_stmt 0 view .LVU297
-ARM GAS  /tmp/cciGwDrf.s 			page 47
+ 1100              		.loc 1 286 1 view -0
+ 1101              		.cfi_startproc
+ 1102              		@ Volatile: function does not return.
+ 1103              		@ args = 0, pretend = 0, frame = 0
+ 1104              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1105 0000 08B5     		push	{r3, lr}
+ 1106              	.LCFI16:
+ 1107              		.cfi_def_cfa_offset 8
+ 1108              		.cfi_offset 3, -8
+ 1109              		.cfi_offset 14, -4
+ 295:Core/Src/main.c **** 
+ 1110              		.loc 1 295 3 view .LVU290
+ 1111 0002 FFF7FEFF 		bl	HAL_Init
+ 1112              	.LVL76:
+ 302:Core/Src/main.c **** 
+ 1113              		.loc 1 302 3 view .LVU291
+ 1114 0006 FFF7FEFF 		bl	SystemClock_Config
+ 1115              	.LVL77:
+ 309:Core/Src/main.c ****   MX_I2C1_Init();
+ 1116              		.loc 1 309 3 view .LVU292
+ 1117 000a FFF7FEFF 		bl	MX_GPIO_Init
+ 1118              	.LVL78:
+ 310:Core/Src/main.c ****   MX_I2S3_Init();
+ 1119              		.loc 1 310 3 view .LVU293
+ 1120 000e FFF7FEFF 		bl	MX_I2C1_Init
+ 1121              	.LVL79:
+ 311:Core/Src/main.c ****   MX_SPI1_Init();
+ARM GAS  /tmp/cc5YMFgy.s 			page 47
 
 
- 1132 0022 6423     		movs	r3, #100
- 1133 0024 0322     		movs	r2, #3
- 1134 0026 7821     		movs	r1, #120
- 1135 0028 1B48     		ldr	r0, .L87
- 1136 002a FFF7FEFF 		bl	HAL_I2C_IsDeviceReady
- 1137              	.LVL87:
- 307:Core/Src/main.c **** {
- 1138              		.loc 1 307 5 view .LVU298
- 1139 002e 68BB     		cbnz	r0, .L82
- 309:Core/Src/main.c **** }
- 1140              		.loc 1 309 5 is_stmt 1 view .LVU299
- 1141 0030 0022     		movs	r2, #0
- 1142 0032 FF21     		movs	r1, #255
- 1143 0034 1046     		mov	r0, r2
- 1144 0036 FFF7FEFF 		bl	Set_All_LED
- 1145              	.LVL88:
- 1146              	.L83:
- 316:Core/Src/main.c ****  lastCLK = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
- 1147              		.loc 1 316 1 view .LVU300
- 1148 003a FFF7FEFF 		bl	WS2812_Send
- 1149              	.LVL89:
- 317:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
- 1150              		.loc 1 317 2 view .LVU301
- 317:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
- 1151              		.loc 1 317 12 is_stmt 0 view .LVU302
- 1152 003e 0121     		movs	r1, #1
- 1153 0040 1648     		ldr	r0, .L87+4
- 1154 0042 FFF7FEFF 		bl	HAL_GPIO_ReadPin
- 1155              	.LVL90:
- 317:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
- 1156              		.loc 1 317 10 view .LVU303
- 1157 0046 164B     		ldr	r3, .L87+8
- 1158 0048 1870     		strb	r0, [r3]
- 318:Core/Src/main.c ****   WS2812_Send();
- 1159              		.loc 1 318 1 is_stmt 1 view .LVU304
- 1160 004a 0022     		movs	r2, #0
- 1161 004c 1146     		mov	r1, r2
- 1162 004e 7820     		movs	r0, #120
- 1163 0050 FFF7FEFF 		bl	Set_All_LED
- 1164              	.LVL91:
- 319:Core/Src/main.c ****  ssd1306_Init();
- 1165              		.loc 1 319 3 view .LVU305
- 1166 0054 FFF7FEFF 		bl	WS2812_Send
- 1167              	.LVL92:
- 320:Core/Src/main.c **** 
- 1168              		.loc 1 320 2 view .LVU306
- 1169 0058 FFF7FEFF 		bl	ssd1306_Init
- 1170              	.LVL93:
- 322:Core/Src/main.c **** ssd1306_UpdateScreen();
- 1171              		.loc 1 322 1 view .LVU307
- 1172 005c 0020     		movs	r0, #0
- 1173 005e FFF7FEFF 		bl	ssd1306_Fill
- 1174              	.LVL94:
- 323:Core/Src/main.c **** 
- 1175              		.loc 1 323 1 view .LVU308
- 1176 0062 FFF7FEFF 		bl	ssd1306_UpdateScreen
- 1177              	.LVL95:
-ARM GAS  /tmp/cciGwDrf.s 			page 48
+ 1122              		.loc 1 311 3 view .LVU294
+ 1123 0012 FFF7FEFF 		bl	MX_I2S3_Init
+ 1124              	.LVL80:
+ 312:Core/Src/main.c ****   MX_USART2_UART_Init();
+ 1125              		.loc 1 312 3 view .LVU295
+ 1126 0016 FFF7FEFF 		bl	MX_SPI1_Init
+ 1127              	.LVL81:
+ 313:Core/Src/main.c ****   MX_USB_HOST_Init();
+ 1128              		.loc 1 313 3 view .LVU296
+ 1129 001a FFF7FEFF 		bl	MX_USART2_UART_Init
+ 1130              	.LVL82:
+ 314:Core/Src/main.c ****   /* USER CODE BEGIN 2 */
+ 1131              		.loc 1 314 3 view .LVU297
+ 1132 001e FFF7FEFF 		bl	MX_USB_HOST_Init
+ 1133              	.LVL83:
+ 316:Core/Src/main.c **** {
+ 1134              		.loc 1 316 3 view .LVU298
+ 316:Core/Src/main.c **** {
+ 1135              		.loc 1 316 6 is_stmt 0 view .LVU299
+ 1136 0022 6423     		movs	r3, #100
+ 1137 0024 0322     		movs	r2, #3
+ 1138 0026 7821     		movs	r1, #120
+ 1139 0028 1C48     		ldr	r0, .L90
+ 1140 002a FFF7FEFF 		bl	HAL_I2C_IsDeviceReady
+ 1141              	.LVL84:
+ 316:Core/Src/main.c **** {
+ 1142              		.loc 1 316 5 view .LVU300
+ 1143 002e F0B9     		cbnz	r0, .L84
+ 318:Core/Src/main.c **** }
+ 1144              		.loc 1 318 5 is_stmt 1 view .LVU301
+ 1145 0030 0022     		movs	r2, #0
+ 1146 0032 FF21     		movs	r1, #255
+ 1147 0034 1046     		mov	r0, r2
+ 1148 0036 FFF7FEFF 		bl	Set_All_LED
+ 1149              	.LVL85:
+ 1150              	.L85:
+ 325:Core/Src/main.c ****  lastCLK = HAL_GPIO_ReadPin(GPIOC, GPIO_PIN_0);
+ 1151              		.loc 1 325 1 view .LVU302
+ 1152 003a FFF7FEFF 		bl	WS2812_Send
+ 1153              	.LVL86:
+ 326:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
+ 1154              		.loc 1 326 2 view .LVU303
+ 326:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
+ 1155              		.loc 1 326 12 is_stmt 0 view .LVU304
+ 1156 003e 0121     		movs	r1, #1
+ 1157 0040 1748     		ldr	r0, .L90+4
+ 1158 0042 FFF7FEFF 		bl	HAL_GPIO_ReadPin
+ 1159              	.LVL87:
+ 326:Core/Src/main.c **** Set_All_LED(120, 0, 0);     // R G B
+ 1160              		.loc 1 326 10 view .LVU305
+ 1161 0046 174B     		ldr	r3, .L90+8
+ 1162 0048 1870     		strb	r0, [r3]
+ 327:Core/Src/main.c ****   WS2812_Send();
+ 1163              		.loc 1 327 1 is_stmt 1 view .LVU306
+ 1164 004a 0022     		movs	r2, #0
+ 1165 004c 1146     		mov	r1, r2
+ 1166 004e 7820     		movs	r0, #120
+ARM GAS  /tmp/cc5YMFgy.s 			page 48
 
 
- 325:Core/Src/main.c ****   /* USER CODE END 2 */
- 1178              		.loc 1 325 1 view .LVU309
- 1179 0066 FFF7FEFF 		bl	DrawMenu
- 1180              	.LVL96:
- 1181              	.L84:
- 330:Core/Src/main.c ****   {
- 1182              		.loc 1 330 3 view .LVU310
- 333:Core/Src/main.c **** 
- 1183              		.loc 1 333 5 view .LVU311
- 1184 006a FFF7FEFF 		bl	MX_USB_HOST_Process
- 1185              	.LVL97:
- 336:Core/Src/main.c ****     Menu_Process();
- 1186              		.loc 1 336 6 view .LVU312
- 1187 006e FFF7FEFF 		bl	Encoder_Process
- 1188              	.LVL98:
- 337:Core/Src/main.c **** 
- 1189              		.loc 1 337 5 view .LVU313
- 1190 0072 FFF7FEFF 		bl	Menu_Process
- 1191              	.LVL99:
- 339:Core/Src/main.c ****     {
- 1192              		.loc 1 339 5 view .LVU314
- 339:Core/Src/main.c ****     {
- 1193              		.loc 1 339 19 is_stmt 0 view .LVU315
- 1194 0076 0B4B     		ldr	r3, .L87+12
- 1195 0078 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
- 339:Core/Src/main.c ****     {
- 1196              		.loc 1 339 7 view .LVU316
- 1197 007a 002B     		cmp	r3, #0
- 1198 007c F5D1     		bne	.L84
- 341:Core/Src/main.c ****         HAL_Delay(10);
- 1199              		.loc 1 341 9 is_stmt 1 view .LVU317
- 1200 007e 0220     		movs	r0, #2
- 1201 0080 FFF7FEFF 		bl	Rainbow_Cycle
- 1202              	.LVL100:
- 342:Core/Src/main.c ****     }
- 1203              		.loc 1 342 9 view .LVU318
- 1204 0084 0A20     		movs	r0, #10
- 1205 0086 FFF7FEFF 		bl	HAL_Delay
- 1206              	.LVL101:
- 1207 008a EEE7     		b	.L84
- 1208              	.L82:
- 313:Core/Src/main.c **** }
- 1209              		.loc 1 313 5 view .LVU319
- 1210 008c 0022     		movs	r2, #0
- 1211 008e 1146     		mov	r1, r2
- 1212 0090 FF20     		movs	r0, #255
- 1213 0092 FFF7FEFF 		bl	Set_All_LED
- 1214              	.LVL102:
- 1215 0096 D0E7     		b	.L83
- 1216              	.L88:
- 1217              		.align	2
- 1218              	.L87:
- 1219 0098 00000000 		.word	hi2c1
- 1220 009c 00080240 		.word	1073874944
- 1221 00a0 00000000 		.word	.LANCHOR4
- 1222 00a4 00000000 		.word	.LANCHOR7
- 1223              		.cfi_endproc
-ARM GAS  /tmp/cciGwDrf.s 			page 49
+ 1167 0050 FFF7FEFF 		bl	Set_All_LED
+ 1168              	.LVL88:
+ 328:Core/Src/main.c ****  ssd1306_Init();
+ 1169              		.loc 1 328 3 view .LVU307
+ 1170 0054 FFF7FEFF 		bl	WS2812_Send
+ 1171              	.LVL89:
+ 329:Core/Src/main.c **** 
+ 1172              		.loc 1 329 2 view .LVU308
+ 1173 0058 FFF7FEFF 		bl	ssd1306_Init
+ 1174              	.LVL90:
+ 331:Core/Src/main.c **** ssd1306_UpdateScreen();
+ 1175              		.loc 1 331 1 view .LVU309
+ 1176 005c 0020     		movs	r0, #0
+ 1177 005e FFF7FEFF 		bl	ssd1306_Fill
+ 1178              	.LVL91:
+ 332:Core/Src/main.c **** 
+ 1179              		.loc 1 332 1 view .LVU310
+ 1180 0062 FFF7FEFF 		bl	ssd1306_UpdateScreen
+ 1181              	.LVL92:
+ 334:Core/Src/main.c ****   /* USER CODE END 2 */
+ 1182              		.loc 1 334 1 view .LVU311
+ 334:Core/Src/main.c ****   /* USER CODE END 2 */
+ 1183              		.loc 1 334 12 is_stmt 0 view .LVU312
+ 1184 0066 104B     		ldr	r3, .L90+12
+ 1185 0068 0122     		movs	r2, #1
+ 1186 006a 1A70     		strb	r2, [r3]
+ 1187 006c 0BE0     		b	.L87
+ 1188              	.L84:
+ 322:Core/Src/main.c **** }
+ 1189              		.loc 1 322 5 is_stmt 1 view .LVU313
+ 1190 006e 0022     		movs	r2, #0
+ 1191 0070 1146     		mov	r1, r2
+ 1192 0072 FF20     		movs	r0, #255
+ 1193 0074 FFF7FEFF 		bl	Set_All_LED
+ 1194              	.LVL93:
+ 1195 0078 DFE7     		b	.L85
+ 1196              	.L89:
+ 350:Core/Src/main.c ****     }
+ 1197              		.loc 1 350 9 view .LVU314
+ 1198 007a 0220     		movs	r0, #2
+ 1199 007c FFF7FEFF 		bl	Rainbow_Cycle
+ 1200              	.LVL94:
+ 1201              	.L86:
+ 353:Core/Src/main.c ****   }
+ 1202              		.loc 1 353 5 view .LVU315
+ 1203 0080 0220     		movs	r0, #2
+ 1204 0082 FFF7FEFF 		bl	HAL_Delay
+ 1205              	.LVL95:
+ 339:Core/Src/main.c ****   {
+ 1206              		.loc 1 339 9 view .LVU316
+ 1207              	.L87:
+ 339:Core/Src/main.c ****   {
+ 1208              		.loc 1 339 3 view .LVU317
+ 342:Core/Src/main.c **** 
+ 1209              		.loc 1 342 5 view .LVU318
+ 1210 0086 FFF7FEFF 		bl	MX_USB_HOST_Process
+ 1211              	.LVL96:
+ARM GAS  /tmp/cc5YMFgy.s 			page 49
 
 
- 1224              	.LFE145:
- 1226              		.global	lastCLK
- 1227              		.global	menuText
- 1228              		.section	.rodata.str1.4,"aMS",%progbits,1
- 1229              		.align	2
- 1230              	.LC2:
- 1231 0000 5261696E 		.ascii	"Rainbow\000"
- 1231      626F7700 
- 1232              		.align	2
- 1233              	.LC3:
- 1234 0008 52656400 		.ascii	"Red\000"
- 1235              		.align	2
- 1236              	.LC4:
- 1237 000c 47726565 		.ascii	"Green\000"
- 1237      6E00
- 1238 0012 0000     		.align	2
- 1239              	.LC5:
- 1240 0014 426C7565 		.ascii	"Blue\000"
- 1240      00
- 1241 0019 000000   		.align	2
- 1242              	.LC6:
- 1243 001c 42726967 		.ascii	"Brightness\000"
- 1243      68746E65 
- 1243      737300
- 1244              		.global	menuActive
- 1245              		.global	menuIndex
- 1246              		.global	buttonPressed
- 1247              		.global	encoderDir
- 1248              		.global	rainbow_offset
- 1249              		.global	ws2812_buffer
- 1250              		.global	rxBuffer
- 1251              		.global	brightness
- 1252              		.global	blue
- 1253              		.global	green
- 1254              		.global	red
- 1255              		.section	.bss.blue,"aw",%nobits
- 1258              	blue:
- 1259 0000 00       		.space	1
- 1260              		.section	.bss.buttonPressed,"aw",%nobits
- 1261              		.set	.LANCHOR6,. + 0
- 1264              	buttonPressed:
- 1265 0000 00       		.space	1
- 1266              		.section	.bss.encoderDir,"aw",%nobits
- 1267              		.set	.LANCHOR5,. + 0
- 1270              	encoderDir:
+ 345:Core/Src/main.c ****     Menu_Process();
+ 1212              		.loc 1 345 5 view .LVU319
+ 1213 008a FFF7FEFF 		bl	Encoder_Process
+ 1214              	.LVL97:
+ 346:Core/Src/main.c **** 
+ 1215              		.loc 1 346 5 view .LVU320
+ 1216 008e FFF7FEFF 		bl	Menu_Process
+ 1217              	.LVL98:
+ 348:Core/Src/main.c ****     {
+ 1218              		.loc 1 348 5 view .LVU321
+ 348:Core/Src/main.c ****     {
+ 1219              		.loc 1 348 19 is_stmt 0 view .LVU322
+ 1220 0092 064B     		ldr	r3, .L90+16
+ 1221 0094 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 348:Core/Src/main.c ****     {
+ 1222              		.loc 1 348 7 view .LVU323
+ 1223 0096 002B     		cmp	r3, #0
+ 1224 0098 EFD0     		beq	.L89
+ 1225 009a F1E7     		b	.L86
+ 1226              	.L91:
+ 1227              		.align	2
+ 1228              	.L90:
+ 1229 009c 00000000 		.word	hi2c1
+ 1230 00a0 00080240 		.word	1073874944
+ 1231 00a4 00000000 		.word	.LANCHOR4
+ 1232 00a8 00000000 		.word	.LANCHOR7
+ 1233 00ac 00000000 		.word	.LANCHOR8
+ 1234              		.cfi_endproc
+ 1235              	.LFE145:
+ 1237              		.global	lastCLK
+ 1238              		.global	menuUpdate
+ 1239              		.global	menuText
+ 1240              		.section	.rodata.str1.4,"aMS",%progbits,1
+ 1241              		.align	2
+ 1242              	.LC2:
+ 1243 0000 5261696E 		.ascii	"Rainbow\000"
+ 1243      626F7700 
+ 1244              		.align	2
+ 1245              	.LC3:
+ 1246 0008 52656400 		.ascii	"Red\000"
+ 1247              		.align	2
+ 1248              	.LC4:
+ 1249 000c 47726565 		.ascii	"Green\000"
+ 1249      6E00
+ 1250 0012 0000     		.align	2
+ 1251              	.LC5:
+ 1252 0014 426C7565 		.ascii	"Blue\000"
+ 1252      00
+ 1253 0019 000000   		.align	2
+ 1254              	.LC6:
+ 1255 001c 42726967 		.ascii	"Brightness\000"
+ 1255      68746E65 
+ 1255      737300
+ 1256              		.global	menuActive
+ 1257              		.global	menuIndex
+ 1258              		.global	buttonPressed
+ 1259              		.global	encoderDir
+ARM GAS  /tmp/cc5YMFgy.s 			page 50
+
+
+ 1260              		.global	rainbow_offset
+ 1261              		.global	ws2812_buffer
+ 1262              		.global	rxBuffer
+ 1263              		.global	brightness
+ 1264              		.global	blue
+ 1265              		.global	green
+ 1266              		.global	red
+ 1267              		.section	.bss.blue,"aw",%nobits
+ 1270              	blue:
  1271 0000 00       		.space	1
- 1272              		.section	.bss.green,"aw",%nobits
- 1275              	green:
- 1276 0000 00       		.space	1
- 1277              		.section	.bss.lastCLK,"aw",%nobits
- 1278              		.set	.LANCHOR4,. + 0
- 1281              	lastCLK:
- 1282 0000 00       		.space	1
- 1283              		.section	.bss.menuActive,"aw",%nobits
- 1284              		.set	.LANCHOR7,. + 0
- 1287              	menuActive:
+ 1272              		.section	.bss.buttonPressed,"aw",%nobits
+ 1273              		.set	.LANCHOR6,. + 0
+ 1276              	buttonPressed:
+ 1277 0000 00       		.space	1
+ 1278              		.section	.bss.encoderDir,"aw",%nobits
+ 1279              		.set	.LANCHOR5,. + 0
+ 1282              	encoderDir:
+ 1283 0000 00       		.space	1
+ 1284              		.section	.bss.green,"aw",%nobits
+ 1287              	green:
  1288 0000 00       		.space	1
-ARM GAS  /tmp/cciGwDrf.s 			page 50
-
-
- 1289              		.section	.bss.menuIndex,"aw",%nobits
- 1290              		.set	.LANCHOR2,. + 0
- 1293              	menuIndex:
+ 1289              		.section	.bss.lastCLK,"aw",%nobits
+ 1290              		.set	.LANCHOR4,. + 0
+ 1293              	lastCLK:
  1294 0000 00       		.space	1
- 1295              		.section	.bss.rainbow_offset,"aw",%nobits
- 1296              		.align	2
- 1297              		.set	.LANCHOR1,. + 0
- 1300              	rainbow_offset:
- 1301 0000 00000000 		.space	4
- 1302              		.section	.bss.red,"aw",%nobits
- 1305              	red:
+ 1295              		.section	.bss.menuActive,"aw",%nobits
+ 1296              		.set	.LANCHOR8,. + 0
+ 1299              	menuActive:
+ 1300 0000 00       		.space	1
+ 1301              		.section	.bss.menuIndex,"aw",%nobits
+ 1302              		.set	.LANCHOR2,. + 0
+ 1305              	menuIndex:
  1306 0000 00       		.space	1
- 1307              		.section	.bss.rxBuffer,"aw",%nobits
- 1308              		.align	2
- 1311              	rxBuffer:
- 1312 0000 00000000 		.space	32
- 1312      00000000 
- 1312      00000000 
- 1312      00000000 
- 1312      00000000 
- 1313              		.section	.bss.ws2812_buffer,"aw",%nobits
+ 1307              		.section	.bss.menuUpdate,"aw",%nobits
+ 1308              		.set	.LANCHOR7,. + 0
+ 1311              	menuUpdate:
+ 1312 0000 00       		.space	1
+ 1313              		.section	.bss.rainbow_offset,"aw",%nobits
  1314              		.align	2
- 1315              		.set	.LANCHOR0,. + 0
- 1318              	ws2812_buffer:
- 1319 0000 00000000 		.space	146
- 1319      00000000 
- 1319      00000000 
- 1319      00000000 
- 1319      00000000 
- 1320              		.section	.data.brightness,"aw"
- 1323              	brightness:
- 1324 0000 78       		.byte	120
- 1325              		.section	.data.menuText,"aw"
+ 1315              		.set	.LANCHOR1,. + 0
+ 1318              	rainbow_offset:
+ 1319 0000 00000000 		.space	4
+ 1320              		.section	.bss.red,"aw",%nobits
+ 1323              	red:
+ 1324 0000 00       		.space	1
+ 1325              		.section	.bss.rxBuffer,"aw",%nobits
  1326              		.align	2
- 1327              		.set	.LANCHOR3,. + 0
- 1330              	menuText:
- 1331 0000 00000000 		.word	.LC2
- 1332 0004 08000000 		.word	.LC3
- 1333 0008 0C000000 		.word	.LC4
- 1334 000c 14000000 		.word	.LC5
- 1335 0010 1C000000 		.word	.LC6
- 1336              		.text
- 1337              	.Letext0:
- 1338              		.file 3 "/usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h"
- 1339              		.file 4 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h"
- 1340              		.file 5 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h"
- 1341              		.file 6 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h"
- 1342              		.file 7 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h"
- 1343              		.file 8 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h"
- 1344              		.file 9 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h"
- 1345              		.file 10 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h"
- 1346              		.file 11 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h"
- 1347              		.file 12 "Core/Inc/i2c.h"
- 1348              		.file 13 "Core/Inc/spi.h"
- 1349              		.file 14 "Core/Inc/ssd1306.h"
- 1350              		.file 15 "Core/Inc/ssd1306_fonts.h"
- 1351              		.file 16 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h"
-ARM GAS  /tmp/cciGwDrf.s 			page 51
+ 1329              	rxBuffer:
+ 1330 0000 00000000 		.space	32
+ 1330      00000000 
+ 1330      00000000 
+ 1330      00000000 
+ 1330      00000000 
+ 1331              		.section	.bss.ws2812_buffer,"aw",%nobits
+ 1332              		.align	2
+ 1333              		.set	.LANCHOR0,. + 0
+ 1336              	ws2812_buffer:
+ARM GAS  /tmp/cc5YMFgy.s 			page 51
 
 
- 1352              		.file 17 "Core/Inc/gpio.h"
- 1353              		.file 18 "Core/Inc/i2s.h"
- 1354              		.file 19 "Core/Inc/usart.h"
- 1355              		.file 20 "USB_HOST/App/usb_host.h"
- 1356              		.file 21 "/usr/include/newlib/stdio.h"
- 1357              		.file 22 "<built-in>"
-ARM GAS  /tmp/cciGwDrf.s 			page 52
+ 1337 0000 00000000 		.space	146
+ 1337      00000000 
+ 1337      00000000 
+ 1337      00000000 
+ 1337      00000000 
+ 1338              		.section	.data.brightness,"aw"
+ 1341              	brightness:
+ 1342 0000 78       		.byte	120
+ 1343              		.section	.data.menuText,"aw"
+ 1344              		.align	2
+ 1345              		.set	.LANCHOR3,. + 0
+ 1348              	menuText:
+ 1349 0000 00000000 		.word	.LC2
+ 1350 0004 08000000 		.word	.LC3
+ 1351 0008 0C000000 		.word	.LC4
+ 1352 000c 14000000 		.word	.LC5
+ 1353 0010 1C000000 		.word	.LC6
+ 1354              		.text
+ 1355              	.Letext0:
+ 1356              		.file 3 "/usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h"
+ 1357              		.file 4 "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h"
+ 1358              		.file 5 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h"
+ 1359              		.file 6 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h"
+ 1360              		.file 7 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h"
+ 1361              		.file 8 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h"
+ 1362              		.file 9 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h"
+ 1363              		.file 10 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h"
+ 1364              		.file 11 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h"
+ 1365              		.file 12 "Core/Inc/i2c.h"
+ 1366              		.file 13 "Core/Inc/spi.h"
+ 1367              		.file 14 "Core/Inc/ssd1306.h"
+ 1368              		.file 15 "Core/Inc/ssd1306_fonts.h"
+ 1369              		.file 16 "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h"
+ 1370              		.file 17 "Core/Inc/gpio.h"
+ 1371              		.file 18 "Core/Inc/i2s.h"
+ 1372              		.file 19 "Core/Inc/usart.h"
+ 1373              		.file 20 "USB_HOST/App/usb_host.h"
+ 1374              		.file 21 "/usr/include/newlib/stdio.h"
+ 1375              		.file 22 "<built-in>"
+ARM GAS  /tmp/cc5YMFgy.s 			page 52
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 main.c
-     /tmp/cciGwDrf.s:18     .text.Set_LED:0000000000000000 $t
-     /tmp/cciGwDrf.s:26     .text.Set_LED:0000000000000000 Set_LED
-     /tmp/cciGwDrf.s:115    .text.Set_LED:0000000000000048 $d
-     /tmp/cciGwDrf.s:120    .text.Set_All_LED:0000000000000000 $t
-     /tmp/cciGwDrf.s:127    .text.Set_All_LED:0000000000000000 Set_All_LED
-     /tmp/cciGwDrf.s:184    .text.WS2812_Send:0000000000000000 $t
-     /tmp/cciGwDrf.s:191    .text.WS2812_Send:0000000000000000 WS2812_Send
-     /tmp/cciGwDrf.s:241    .text.WS2812_Send:0000000000000024 $d
-     /tmp/cciGwDrf.s:247    .text.Wheel:0000000000000000 $t
-     /tmp/cciGwDrf.s:254    .text.Wheel:0000000000000000 Wheel
-     /tmp/cciGwDrf.s:357    .text.Rainbow_Cycle:0000000000000000 $t
-     /tmp/cciGwDrf.s:364    .text.Rainbow_Cycle:0000000000000000 Rainbow_Cycle
-     /tmp/cciGwDrf.s:448    .text.Rainbow_Cycle:0000000000000050 $d
-     /tmp/cciGwDrf.s:453    .rodata.DrawMenu.str1.4:0000000000000000 $d
-     /tmp/cciGwDrf.s:460    .text.DrawMenu:0000000000000000 $t
-     /tmp/cciGwDrf.s:467    .text.DrawMenu:0000000000000000 DrawMenu
-     /tmp/cciGwDrf.s:565    .text.DrawMenu:0000000000000064 $d
-     /tmp/cciGwDrf.s:574    .text.Encoder_Process:0000000000000000 $t
-     /tmp/cciGwDrf.s:581    .text.Encoder_Process:0000000000000000 Encoder_Process
-     /tmp/cciGwDrf.s:685    .text.Encoder_Process:0000000000000068 $d
-     /tmp/cciGwDrf.s:693    .text.Menu_Process:0000000000000000 $t
-     /tmp/cciGwDrf.s:700    .text.Menu_Process:0000000000000000 Menu_Process
-     /tmp/cciGwDrf.s:771    .text.Menu_Process:000000000000004c $d
-     /tmp/cciGwDrf.s:879    .text.Menu_Process:00000000000000c4 $d
-     /tmp/cciGwDrf.s:887    .text.Error_Handler:0000000000000000 $t
-     /tmp/cciGwDrf.s:894    .text.Error_Handler:0000000000000000 Error_Handler
-     /tmp/cciGwDrf.s:926    .text.SystemClock_Config:0000000000000000 $t
-     /tmp/cciGwDrf.s:933    .text.SystemClock_Config:0000000000000000 SystemClock_Config
-     /tmp/cciGwDrf.s:1081   .text.SystemClock_Config:00000000000000a4 $d
-     /tmp/cciGwDrf.s:1087   .text.main:0000000000000000 $t
-     /tmp/cciGwDrf.s:1094   .text.main:0000000000000000 main
-     /tmp/cciGwDrf.s:1219   .text.main:0000000000000098 $d
-     /tmp/cciGwDrf.s:1281   .bss.lastCLK:0000000000000000 lastCLK
-     /tmp/cciGwDrf.s:1330   .data.menuText:0000000000000000 menuText
-     /tmp/cciGwDrf.s:1229   .rodata.str1.4:0000000000000000 $d
-     /tmp/cciGwDrf.s:1287   .bss.menuActive:0000000000000000 menuActive
-     /tmp/cciGwDrf.s:1293   .bss.menuIndex:0000000000000000 menuIndex
-     /tmp/cciGwDrf.s:1264   .bss.buttonPressed:0000000000000000 buttonPressed
-     /tmp/cciGwDrf.s:1270   .bss.encoderDir:0000000000000000 encoderDir
-     /tmp/cciGwDrf.s:1300   .bss.rainbow_offset:0000000000000000 rainbow_offset
-     /tmp/cciGwDrf.s:1318   .bss.ws2812_buffer:0000000000000000 ws2812_buffer
-     /tmp/cciGwDrf.s:1311   .bss.rxBuffer:0000000000000000 rxBuffer
-     /tmp/cciGwDrf.s:1323   .data.brightness:0000000000000000 brightness
-     /tmp/cciGwDrf.s:1258   .bss.blue:0000000000000000 blue
-     /tmp/cciGwDrf.s:1275   .bss.green:0000000000000000 green
-     /tmp/cciGwDrf.s:1305   .bss.red:0000000000000000 red
-     /tmp/cciGwDrf.s:1259   .bss.blue:0000000000000000 $d
-     /tmp/cciGwDrf.s:1265   .bss.buttonPressed:0000000000000000 $d
-     /tmp/cciGwDrf.s:1271   .bss.encoderDir:0000000000000000 $d
-     /tmp/cciGwDrf.s:1276   .bss.green:0000000000000000 $d
-     /tmp/cciGwDrf.s:1282   .bss.lastCLK:0000000000000000 $d
-     /tmp/cciGwDrf.s:1288   .bss.menuActive:0000000000000000 $d
-     /tmp/cciGwDrf.s:1294   .bss.menuIndex:0000000000000000 $d
-     /tmp/cciGwDrf.s:1296   .bss.rainbow_offset:0000000000000000 $d
-     /tmp/cciGwDrf.s:1306   .bss.red:0000000000000000 $d
-ARM GAS  /tmp/cciGwDrf.s 			page 53
+     /tmp/cc5YMFgy.s:18     .text.Set_LED:0000000000000000 $t
+     /tmp/cc5YMFgy.s:26     .text.Set_LED:0000000000000000 Set_LED
+     /tmp/cc5YMFgy.s:115    .text.Set_LED:0000000000000048 $d
+     /tmp/cc5YMFgy.s:120    .text.Set_All_LED:0000000000000000 $t
+     /tmp/cc5YMFgy.s:127    .text.Set_All_LED:0000000000000000 Set_All_LED
+     /tmp/cc5YMFgy.s:184    .text.WS2812_Send:0000000000000000 $t
+     /tmp/cc5YMFgy.s:191    .text.WS2812_Send:0000000000000000 WS2812_Send
+     /tmp/cc5YMFgy.s:241    .text.WS2812_Send:0000000000000024 $d
+     /tmp/cc5YMFgy.s:247    .text.Wheel:0000000000000000 $t
+     /tmp/cc5YMFgy.s:254    .text.Wheel:0000000000000000 Wheel
+     /tmp/cc5YMFgy.s:357    .text.Rainbow_Cycle:0000000000000000 $t
+     /tmp/cc5YMFgy.s:364    .text.Rainbow_Cycle:0000000000000000 Rainbow_Cycle
+     /tmp/cc5YMFgy.s:448    .text.Rainbow_Cycle:0000000000000050 $d
+     /tmp/cc5YMFgy.s:453    .rodata.DrawMenu.str1.4:0000000000000000 $d
+     /tmp/cc5YMFgy.s:460    .text.DrawMenu:0000000000000000 $t
+     /tmp/cc5YMFgy.s:467    .text.DrawMenu:0000000000000000 DrawMenu
+     /tmp/cc5YMFgy.s:565    .text.DrawMenu:0000000000000064 $d
+     /tmp/cc5YMFgy.s:574    .text.Encoder_Process:0000000000000000 $t
+     /tmp/cc5YMFgy.s:581    .text.Encoder_Process:0000000000000000 Encoder_Process
+     /tmp/cc5YMFgy.s:686    .text.Encoder_Process:0000000000000068 $d
+     /tmp/cc5YMFgy.s:694    .text.Menu_Process:0000000000000000 $t
+     /tmp/cc5YMFgy.s:701    .text.Menu_Process:0000000000000000 Menu_Process
+     /tmp/cc5YMFgy.s:765    .text.Menu_Process:0000000000000042 $d
+     /tmp/cc5YMFgy.s:882    .text.Menu_Process:00000000000000c4 $d
+     /tmp/cc5YMFgy.s:891    .text.Error_Handler:0000000000000000 $t
+     /tmp/cc5YMFgy.s:898    .text.Error_Handler:0000000000000000 Error_Handler
+     /tmp/cc5YMFgy.s:930    .text.SystemClock_Config:0000000000000000 $t
+     /tmp/cc5YMFgy.s:937    .text.SystemClock_Config:0000000000000000 SystemClock_Config
+     /tmp/cc5YMFgy.s:1085   .text.SystemClock_Config:00000000000000a4 $d
+     /tmp/cc5YMFgy.s:1091   .text.main:0000000000000000 $t
+     /tmp/cc5YMFgy.s:1098   .text.main:0000000000000000 main
+     /tmp/cc5YMFgy.s:1229   .text.main:000000000000009c $d
+     /tmp/cc5YMFgy.s:1293   .bss.lastCLK:0000000000000000 lastCLK
+     /tmp/cc5YMFgy.s:1311   .bss.menuUpdate:0000000000000000 menuUpdate
+     /tmp/cc5YMFgy.s:1348   .data.menuText:0000000000000000 menuText
+     /tmp/cc5YMFgy.s:1241   .rodata.str1.4:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1299   .bss.menuActive:0000000000000000 menuActive
+     /tmp/cc5YMFgy.s:1305   .bss.menuIndex:0000000000000000 menuIndex
+     /tmp/cc5YMFgy.s:1276   .bss.buttonPressed:0000000000000000 buttonPressed
+     /tmp/cc5YMFgy.s:1282   .bss.encoderDir:0000000000000000 encoderDir
+     /tmp/cc5YMFgy.s:1318   .bss.rainbow_offset:0000000000000000 rainbow_offset
+     /tmp/cc5YMFgy.s:1336   .bss.ws2812_buffer:0000000000000000 ws2812_buffer
+     /tmp/cc5YMFgy.s:1329   .bss.rxBuffer:0000000000000000 rxBuffer
+     /tmp/cc5YMFgy.s:1341   .data.brightness:0000000000000000 brightness
+     /tmp/cc5YMFgy.s:1270   .bss.blue:0000000000000000 blue
+     /tmp/cc5YMFgy.s:1287   .bss.green:0000000000000000 green
+     /tmp/cc5YMFgy.s:1323   .bss.red:0000000000000000 red
+     /tmp/cc5YMFgy.s:1271   .bss.blue:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1277   .bss.buttonPressed:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1283   .bss.encoderDir:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1288   .bss.green:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1294   .bss.lastCLK:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1300   .bss.menuActive:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1306   .bss.menuIndex:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1312   .bss.menuUpdate:0000000000000000 $d
+ARM GAS  /tmp/cc5YMFgy.s 			page 53
 
 
-     /tmp/cciGwDrf.s:1308   .bss.rxBuffer:0000000000000000 $d
-     /tmp/cciGwDrf.s:1314   .bss.ws2812_buffer:0000000000000000 $d
-     /tmp/cciGwDrf.s:1326   .data.menuText:0000000000000000 $d
-     /tmp/cciGwDrf.s:776    .text.Menu_Process:0000000000000051 $d
-     /tmp/cciGwDrf.s:776    .text.Menu_Process:0000000000000052 $t
+     /tmp/cc5YMFgy.s:1314   .bss.rainbow_offset:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1324   .bss.red:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1326   .bss.rxBuffer:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1332   .bss.ws2812_buffer:0000000000000000 $d
+     /tmp/cc5YMFgy.s:1344   .data.menuText:0000000000000000 $d
+     /tmp/cc5YMFgy.s:770    .text.Menu_Process:0000000000000047 $d
+     /tmp/cc5YMFgy.s:770    .text.Menu_Process:0000000000000048 $t
 
 UNDEFINED SYMBOLS
 HAL_SPI_Transmit

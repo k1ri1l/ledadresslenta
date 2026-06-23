@@ -94,12 +94,20 @@ Discarded input sections
  .text          0x0000000000000000        0x0 build/main.o
  .data          0x0000000000000000        0x0 build/main.o
  .bss           0x0000000000000000        0x0 build/main.o
+ .rodata.DrawMenu.str1.4
+                0x0000000000000000        0xd build/main.o
+ .text.DrawMenu
+                0x0000000000000000       0x78 build/main.o
+ .rodata.str1.4
+                0x0000000000000000       0x27 build/main.o
  .bss.blue      0x0000000000000000        0x1 build/main.o
  .bss.green     0x0000000000000000        0x1 build/main.o
  .bss.red       0x0000000000000000        0x1 build/main.o
  .bss.rxBuffer  0x0000000000000000       0x20 build/main.o
  .data.brightness
                 0x0000000000000000        0x1 build/main.o
+ .data.menuText
+                0x0000000000000000       0x14 build/main.o
  .text          0x0000000000000000        0x0 build/gpio.o
  .data          0x0000000000000000        0x0 build/gpio.o
  .bss           0x0000000000000000        0x0 build/gpio.o
@@ -1167,6 +1175,14 @@ Discarded input sections
                 0x0000000000000000        0x2 build/ssd1306.o
  .text.ssd1306_FillBuffer
                 0x0000000000000000       0x20 build/ssd1306.o
+ .text.ssd1306_DrawPixel
+                0x0000000000000000       0x44 build/ssd1306.o
+ .text.ssd1306_WriteChar
+                0x0000000000000000       0xc0 build/ssd1306.o
+ .text.ssd1306_WriteString
+                0x0000000000000000       0x30 build/ssd1306.o
+ .text.ssd1306_SetCursor
+                0x0000000000000000        0xc build/ssd1306.o
  .text.ssd1306_Line
                 0x0000000000000000       0x8e build/ssd1306.o
  .text.ssd1306_Polyline
@@ -1202,6 +1218,8 @@ Discarded input sections
                 0x0000000000000000     0x134c build/ssd1306_fonts.o
  .rodata.Font6x8
                 0x0000000000000000      0x5f0 build/ssd1306_fonts.o
+ .rodata.Font7x10
+                0x0000000000000000      0x76c build/ssd1306_fonts.o
  .rodata.Font_11x18
                 0x0000000000000000        0xc build/ssd1306_fonts.o
  .rodata.Font_16x15
@@ -1212,8 +1230,19 @@ Discarded input sections
                 0x0000000000000000        0xc build/ssd1306_fonts.o
  .rodata.Font_6x8
                 0x0000000000000000        0xc build/ssd1306_fonts.o
+ .rodata.Font_7x10
+                0x0000000000000000        0xc build/ssd1306_fonts.o
  .rodata.char_width
                 0x0000000000000000       0x5f build/ssd1306_fonts.o
+ .debug_info    0x0000000000000000      0x2c3 build/ssd1306_fonts.o
+ .debug_abbrev  0x0000000000000000       0xc4 build/ssd1306_fonts.o
+ .debug_aranges
+                0x0000000000000000       0x18 build/ssd1306_fonts.o
+ .debug_line    0x0000000000000000       0x98 build/ssd1306_fonts.o
+ .debug_str     0x0000000000000000      0x225 build/ssd1306_fonts.o
+ .comment       0x0000000000000000       0x34 build/ssd1306_fonts.o
+ .ARM.attributes
+                0x0000000000000000       0x39 build/ssd1306_fonts.o
  .text          0x0000000000000000       0x14 build/startup_stm32f407xx.o
  .data          0x0000000000000000        0x0 build/startup_stm32f407xx.o
  .bss           0x0000000000000000        0x0 build/startup_stm32f407xx.o
@@ -1268,8 +1297,17 @@ Discarded input sections
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+ .text          0x0000000000000000      0x134 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+ .debug_line    0x0000000000000000       0xbe /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+ .debug_str     0x0000000000000000       0xb6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+ .ARM.attributes
+                0x0000000000000000       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
@@ -1277,8 +1315,20 @@ Discarded input sections
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+ .text          0x0000000000000000       0x78 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .debug_info    0x0000000000000000      0x926 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .debug_abbrev  0x0000000000000000      0x213 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .debug_loc     0x0000000000000000       0xb7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .debug_line    0x0000000000000000      0x209 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .debug_str     0x0000000000000000      0x54c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .debug_frame   0x0000000000000000       0x74 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
  .text          0x0000000000000000       0xac /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-__atexit.o)
  .data          0x0000000000000000        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-__atexit.o)
  .bss           0x0000000000000000       0x8c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-__atexit.o)
@@ -1310,20 +1360,95 @@ Discarded input sections
                 0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-__call_atexit.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+ .text          0x0000000000000000      0x3f0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .rodata.str1.4
+                0x0000000000000000       0x13 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_info    0x0000000000000000     0x10d5 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_abbrev  0x0000000000000000      0x2ca /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_loc     0x0000000000000000      0x82e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_ranges  0x0000000000000000       0x40 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_line    0x0000000000000000      0x83a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_str     0x0000000000000000      0x855 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .debug_frame   0x0000000000000000       0x98 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+ .text          0x0000000000000000      0x3dc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .rodata.str1.4
+                0x0000000000000000       0x25 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_info    0x0000000000000000      0xe9e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_abbrev  0x0000000000000000      0x25c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_loc     0x0000000000000000      0x5dd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_ranges  0x0000000000000000       0xa0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_line    0x0000000000000000      0x746 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_str     0x0000000000000000      0x7ec /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .debug_frame   0x0000000000000000       0x6c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
  .text          0x0000000000000000      0x114 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+ .text          0x0000000000000000       0xa0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
+ .debug_line    0x0000000000000000       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
+ .debug_info    0x0000000000000000       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
+ .debug_abbrev  0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
+ .debug_str     0x0000000000000000       0xaf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
+ .ARM.attributes
+                0x0000000000000000       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
+ .text          0x0000000000000000       0xf8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .debug_info    0x0000000000000000      0x152 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .debug_abbrev  0x0000000000000000       0xc0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .debug_loc     0x0000000000000000      0x34f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .debug_line    0x0000000000000000      0x1ee /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .debug_str     0x0000000000000000      0x1df /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .debug_frame   0x0000000000000000       0x40 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
+ .text          0x0000000000000000       0x50 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .debug_info    0x0000000000000000      0x911 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .debug_abbrev  0x0000000000000000      0x1d6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .debug_loc     0x0000000000000000      0x133 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .debug_line    0x0000000000000000      0x1c5 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .debug_str     0x0000000000000000      0x57f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .debug_frame   0x0000000000000000       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
+ .text          0x0000000000000000       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .debug_info    0x0000000000000000      0x840 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .debug_abbrev  0x0000000000000000      0x191 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .debug_loc     0x0000000000000000       0x86 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .debug_aranges
+                0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .debug_line    0x0000000000000000      0x160 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .debug_str     0x0000000000000000      0x55d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .comment       0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .debug_frame   0x0000000000000000       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
+ .ARM.attributes
+                0x0000000000000000       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
  .text          0x0000000000000000       0x70 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a(lib_a-sf_cos.o)
  .data          0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a(lib_a-sf_cos.o)
  .bss           0x0000000000000000        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a(lib_a-sf_cos.o)
@@ -1553,913 +1678,854 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
                 0x0000000008000000                g_pfnVectors
                 0x0000000008000188                . = ALIGN (0x4)
 
-.text           0x0000000008000190     0x741c
-                0x0000000008000190                . = ALIGN (0x4)
+.text           0x0000000008000188     0x66f8
+                0x0000000008000188                . = ALIGN (0x4)
  *(.text)
- .text          0x0000000008000190       0x88 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
- .text          0x0000000008000218        0xc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
-                0x0000000008000218                __errno
- .text          0x0000000008000224       0x48 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
-                0x0000000008000224                __libc_init_array
- .text          0x000000000800026c       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
-                0x000000000800026c                malloc
-                0x000000000800027c                free
- .text          0x000000000800028c      0x134 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
-                0x000000000800028c                memcpy
- .text          0x00000000080003c0       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
-                0x00000000080003c0                memset
- .text          0x0000000008000464       0xc4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
-                0x0000000008000464                _free_r
- .text          0x0000000008000528       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
-                0x0000000008000528                _malloc_r
- .text          0x00000000080005dc       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
-                0x00000000080005dc                _sbrk_r
- .text          0x0000000008000600       0x78 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
-                0x0000000008000600                _siprintf_r
-                0x0000000008000600                _sprintf_r
-                0x0000000008000638                sprintf
-                0x0000000008000638                siprintf
- .text          0x0000000008000678        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
-                0x0000000008000678                __malloc_lock
-                0x000000000800067c                __malloc_unlock
- .text          0x0000000008000680      0x3f0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
-                0x0000000008000680                __ssputs_r
-                0x0000000008000744                __ssprint_r
-                0x000000000800083c                _svfprintf_r
-                0x000000000800083c                _svfiprintf_r
- .text          0x0000000008000a70      0x3dc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
-                0x0000000008000a70                _printf_common
-                0x0000000008000b9c                _printf_i
- *fill*         0x0000000008000e4c        0x4 
- .text          0x0000000008000e50       0xa0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
-                0x0000000008000e50                memchr
- .text          0x0000000008000ef0       0xf8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
-                0x0000000008000ef0                memmove
- .text          0x0000000008000fe8       0x50 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
-                0x0000000008000fe8                _realloc_r
- .text          0x0000000008001038       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
-                0x0000000008001038                _malloc_usable_size_r
- .text          0x000000000800104c       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
-                0x000000000800104c                __aeabi_uldivmod
- .text          0x000000000800107c      0x2d0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
-                0x000000000800107c                __udivmoddi4
- .text          0x000000000800134c        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
-                0x000000000800134c                __aeabi_ldiv0
-                0x000000000800134c                __aeabi_idiv0
+ .text          0x0000000008000188       0x88 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x0000000008000210        0xc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
+                0x0000000008000210                __errno
+ .text          0x000000000800021c       0x48 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
+                0x000000000800021c                __libc_init_array
+ .text          0x0000000008000264       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+                0x0000000008000264                malloc
+                0x0000000008000274                free
+ .text          0x0000000008000284       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
+                0x0000000008000284                memset
+ .text          0x0000000008000328       0xc4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
+                0x0000000008000328                _free_r
+ .text          0x00000000080003ec       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+                0x00000000080003ec                _malloc_r
+ .text          0x00000000080004a0       0x24 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+                0x00000000080004a0                _sbrk_r
+ .text          0x00000000080004c4        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+                0x00000000080004c4                __malloc_lock
+                0x00000000080004c8                __malloc_unlock
+ .text          0x00000000080004cc       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+                0x00000000080004cc                __aeabi_uldivmod
+ .text          0x00000000080004fc      0x2d0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x00000000080004fc                __udivmoddi4
+ .text          0x00000000080007cc        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                0x00000000080007cc                __aeabi_ldiv0
+                0x00000000080007cc                __aeabi_idiv0
  *(.text*)
- .text.Set_LED  0x0000000008001350       0x4c build/main.o
-                0x0000000008001350                Set_LED
+ .text.Set_LED  0x00000000080007d0       0x4c build/main.o
+                0x00000000080007d0                Set_LED
  .text.Set_All_LED
-                0x000000000800139c       0x22 build/main.o
-                0x000000000800139c                Set_All_LED
- *fill*         0x00000000080013be        0x2 
+                0x000000000800081c       0x22 build/main.o
+                0x000000000800081c                Set_All_LED
+ *fill*         0x000000000800083e        0x2 
  .text.WS2812_Send
-                0x00000000080013c0       0x2c build/main.o
-                0x00000000080013c0                WS2812_Send
- .text.Wheel    0x00000000080013ec       0x5a build/main.o
-                0x00000000080013ec                Wheel
- *fill*         0x0000000008001446        0x2 
+                0x0000000008000840       0x2c build/main.o
+                0x0000000008000840                WS2812_Send
+ .text.Wheel    0x000000000800086c       0x5a build/main.o
+                0x000000000800086c                Wheel
+ *fill*         0x00000000080008c6        0x2 
  .text.Rainbow_Cycle
-                0x0000000008001448       0x54 build/main.o
-                0x0000000008001448                Rainbow_Cycle
- .text.DrawMenu
-                0x000000000800149c       0x78 build/main.o
-                0x000000000800149c                DrawMenu
+                0x00000000080008c8       0x54 build/main.o
+                0x00000000080008c8                Rainbow_Cycle
  .text.Encoder_Process
-                0x0000000008001514       0x78 build/main.o
-                0x0000000008001514                Encoder_Process
+                0x000000000800091c       0x78 build/main.o
+                0x000000000800091c                Encoder_Process
  .text.Menu_Process
-                0x000000000800158c       0xd4 build/main.o
-                0x000000000800158c                Menu_Process
+                0x0000000008000994       0xd8 build/main.o
+                0x0000000008000994                Menu_Process
  .text.Error_Handler
-                0x0000000008001660        0x4 build/main.o
-                0x0000000008001660                Error_Handler
+                0x0000000008000a6c        0x4 build/main.o
+                0x0000000008000a6c                Error_Handler
  .text.SystemClock_Config
-                0x0000000008001664       0xac build/main.o
-                0x0000000008001664                SystemClock_Config
- .text.main     0x0000000008001710       0xa8 build/main.o
-                0x0000000008001710                main
+                0x0000000008000a70       0xac build/main.o
+                0x0000000008000a70                SystemClock_Config
+ .text.main     0x0000000008000b1c       0xb0 build/main.o
+                0x0000000008000b1c                main
  .text.MX_GPIO_Init
-                0x00000000080017b8      0x17c build/gpio.o
-                0x00000000080017b8                MX_GPIO_Init
+                0x0000000008000bcc      0x17c build/gpio.o
+                0x0000000008000bcc                MX_GPIO_Init
  .text.MX_I2C1_Init
-                0x0000000008001934       0x3c build/i2c.o
-                0x0000000008001934                MX_I2C1_Init
+                0x0000000008000d48       0x3c build/i2c.o
+                0x0000000008000d48                MX_I2C1_Init
  .text.HAL_I2C_MspInit
-                0x0000000008001970       0x70 build/i2c.o
-                0x0000000008001970                HAL_I2C_MspInit
+                0x0000000008000d84       0x70 build/i2c.o
+                0x0000000008000d84                HAL_I2C_MspInit
  .text.MX_I2S3_Init
-                0x00000000080019e0       0x3c build/i2s.o
-                0x00000000080019e0                MX_I2S3_Init
+                0x0000000008000df4       0x3c build/i2s.o
+                0x0000000008000df4                MX_I2S3_Init
  .text.HAL_I2S_MspInit
-                0x0000000008001a1c       0xc0 build/i2s.o
-                0x0000000008001a1c                HAL_I2S_MspInit
+                0x0000000008000e30       0xc0 build/i2s.o
+                0x0000000008000e30                HAL_I2S_MspInit
  .text.MX_SPI1_Init
-                0x0000000008001adc       0x44 build/spi.o
-                0x0000000008001adc                MX_SPI1_Init
+                0x0000000008000ef0       0x44 build/spi.o
+                0x0000000008000ef0                MX_SPI1_Init
  .text.HAL_SPI_MspInit
-                0x0000000008001b20       0x6c build/spi.o
-                0x0000000008001b20                HAL_SPI_MspInit
+                0x0000000008000f34       0x6c build/spi.o
+                0x0000000008000f34                HAL_SPI_MspInit
  .text.MX_USART2_UART_Init
-                0x0000000008001b8c       0x34 build/usart.o
-                0x0000000008001b8c                MX_USART2_UART_Init
+                0x0000000008000fa0       0x34 build/usart.o
+                0x0000000008000fa0                MX_USART2_UART_Init
  .text.HAL_UART_MspInit
-                0x0000000008001bc0       0x7c build/usart.o
-                0x0000000008001bc0                HAL_UART_MspInit
+                0x0000000008000fd4       0x7c build/usart.o
+                0x0000000008000fd4                HAL_UART_MspInit
  .text.NMI_Handler
-                0x0000000008001c3c        0x2 build/stm32f4xx_it.o
-                0x0000000008001c3c                NMI_Handler
+                0x0000000008001050        0x2 build/stm32f4xx_it.o
+                0x0000000008001050                NMI_Handler
  .text.HardFault_Handler
-                0x0000000008001c3e        0x2 build/stm32f4xx_it.o
-                0x0000000008001c3e                HardFault_Handler
+                0x0000000008001052        0x2 build/stm32f4xx_it.o
+                0x0000000008001052                HardFault_Handler
  .text.MemManage_Handler
-                0x0000000008001c40        0x2 build/stm32f4xx_it.o
-                0x0000000008001c40                MemManage_Handler
+                0x0000000008001054        0x2 build/stm32f4xx_it.o
+                0x0000000008001054                MemManage_Handler
  .text.BusFault_Handler
-                0x0000000008001c42        0x2 build/stm32f4xx_it.o
-                0x0000000008001c42                BusFault_Handler
+                0x0000000008001056        0x2 build/stm32f4xx_it.o
+                0x0000000008001056                BusFault_Handler
  .text.UsageFault_Handler
-                0x0000000008001c44        0x2 build/stm32f4xx_it.o
-                0x0000000008001c44                UsageFault_Handler
+                0x0000000008001058        0x2 build/stm32f4xx_it.o
+                0x0000000008001058                UsageFault_Handler
  .text.SVC_Handler
-                0x0000000008001c46        0x2 build/stm32f4xx_it.o
-                0x0000000008001c46                SVC_Handler
+                0x000000000800105a        0x2 build/stm32f4xx_it.o
+                0x000000000800105a                SVC_Handler
  .text.DebugMon_Handler
-                0x0000000008001c48        0x2 build/stm32f4xx_it.o
-                0x0000000008001c48                DebugMon_Handler
+                0x000000000800105c        0x2 build/stm32f4xx_it.o
+                0x000000000800105c                DebugMon_Handler
  .text.PendSV_Handler
-                0x0000000008001c4a        0x2 build/stm32f4xx_it.o
-                0x0000000008001c4a                PendSV_Handler
+                0x000000000800105e        0x2 build/stm32f4xx_it.o
+                0x000000000800105e                PendSV_Handler
  .text.SysTick_Handler
-                0x0000000008001c4c        0x8 build/stm32f4xx_it.o
-                0x0000000008001c4c                SysTick_Handler
+                0x0000000008001060        0x8 build/stm32f4xx_it.o
+                0x0000000008001060                SysTick_Handler
  .text.USART2_IRQHandler
-                0x0000000008001c54       0x10 build/stm32f4xx_it.o
-                0x0000000008001c54                USART2_IRQHandler
+                0x0000000008001068       0x10 build/stm32f4xx_it.o
+                0x0000000008001068                USART2_IRQHandler
  .text.OTG_FS_IRQHandler
-                0x0000000008001c64       0x10 build/stm32f4xx_it.o
-                0x0000000008001c64                OTG_FS_IRQHandler
+                0x0000000008001078       0x10 build/stm32f4xx_it.o
+                0x0000000008001078                OTG_FS_IRQHandler
  .text.HAL_MspInit
-                0x0000000008001c74       0x40 build/stm32f4xx_hal_msp.o
-                0x0000000008001c74                HAL_MspInit
+                0x0000000008001088       0x40 build/stm32f4xx_hal_msp.o
+                0x0000000008001088                HAL_MspInit
  .text.HAL_HCD_MspInit
-                0x0000000008001cb4       0x94 build/usbh_conf.o
-                0x0000000008001cb4                HAL_HCD_MspInit
+                0x00000000080010c8       0x94 build/usbh_conf.o
+                0x00000000080010c8                HAL_HCD_MspInit
  .text.HAL_HCD_SOF_Callback
-                0x0000000008001d48        0xc build/usbh_conf.o
-                0x0000000008001d48                HAL_HCD_SOF_Callback
+                0x000000000800115c        0xc build/usbh_conf.o
+                0x000000000800115c                HAL_HCD_SOF_Callback
  .text.HAL_HCD_Connect_Callback
-                0x0000000008001d54        0xc build/usbh_conf.o
-                0x0000000008001d54                HAL_HCD_Connect_Callback
+                0x0000000008001168        0xc build/usbh_conf.o
+                0x0000000008001168                HAL_HCD_Connect_Callback
  .text.HAL_HCD_Disconnect_Callback
-                0x0000000008001d60        0xc build/usbh_conf.o
-                0x0000000008001d60                HAL_HCD_Disconnect_Callback
+                0x0000000008001174        0xc build/usbh_conf.o
+                0x0000000008001174                HAL_HCD_Disconnect_Callback
  .text.HAL_HCD_HC_NotifyURBChange_Callback
-                0x0000000008001d6c        0x2 build/usbh_conf.o
-                0x0000000008001d6c                HAL_HCD_HC_NotifyURBChange_Callback
+                0x0000000008001180        0x2 build/usbh_conf.o
+                0x0000000008001180                HAL_HCD_HC_NotifyURBChange_Callback
  .text.HAL_HCD_PortEnabled_Callback
-                0x0000000008001d6e        0xc build/usbh_conf.o
-                0x0000000008001d6e                HAL_HCD_PortEnabled_Callback
+                0x0000000008001182        0xc build/usbh_conf.o
+                0x0000000008001182                HAL_HCD_PortEnabled_Callback
  .text.HAL_HCD_PortDisabled_Callback
-                0x0000000008001d7a        0xc build/usbh_conf.o
-                0x0000000008001d7a                HAL_HCD_PortDisabled_Callback
- *fill*         0x0000000008001d86        0x2 
+                0x000000000800118e        0xc build/usbh_conf.o
+                0x000000000800118e                HAL_HCD_PortDisabled_Callback
+ *fill*         0x000000000800119a        0x2 
  .text.USBH_LL_Init
-                0x0000000008001d88       0x54 build/usbh_conf.o
-                0x0000000008001d88                USBH_LL_Init
+                0x000000000800119c       0x54 build/usbh_conf.o
+                0x000000000800119c                USBH_LL_Init
  .text.USBH_LL_GetSpeed
-                0x0000000008001ddc       0x20 build/usbh_conf.o
-                0x0000000008001ddc                USBH_LL_GetSpeed
+                0x00000000080011f0       0x20 build/usbh_conf.o
+                0x00000000080011f0                USBH_LL_GetSpeed
  .text.USBH_LL_GetLastXferSize
-                0x0000000008001dfc        0xc build/usbh_conf.o
-                0x0000000008001dfc                USBH_LL_GetLastXferSize
+                0x0000000008001210        0xc build/usbh_conf.o
+                0x0000000008001210                USBH_LL_GetLastXferSize
  .text.USBH_LL_ClosePipe
-                0x0000000008001e08        0x4 build/usbh_conf.o
-                0x0000000008001e08                USBH_LL_ClosePipe
+                0x000000000800121c        0x4 build/usbh_conf.o
+                0x000000000800121c                USBH_LL_ClosePipe
  .text.USBH_LL_GetURBState
-                0x0000000008001e0c        0xc build/usbh_conf.o
-                0x0000000008001e0c                USBH_LL_GetURBState
+                0x0000000008001220        0xc build/usbh_conf.o
+                0x0000000008001220                USBH_LL_GetURBState
  .text.USBH_LL_DriverVBUS
-                0x0000000008001e18        0xc build/usbh_conf.o
-                0x0000000008001e18                USBH_LL_DriverVBUS
+                0x000000000800122c        0xc build/usbh_conf.o
+                0x000000000800122c                USBH_LL_DriverVBUS
  .text.USBH_LL_SetToggle
-                0x0000000008001e24       0x2e build/usbh_conf.o
-                0x0000000008001e24                USBH_LL_SetToggle
+                0x0000000008001238       0x2e build/usbh_conf.o
+                0x0000000008001238                USBH_LL_SetToggle
  .text.USBH_Delay
-                0x0000000008001e52        0x8 build/usbh_conf.o
-                0x0000000008001e52                USBH_Delay
+                0x0000000008001266        0x8 build/usbh_conf.o
+                0x0000000008001266                USBH_Delay
  .text.USBH_Get_USB_Status
-                0x0000000008001e5a       0x14 build/usbh_conf.o
-                0x0000000008001e5a                USBH_Get_USB_Status
+                0x000000000800126e       0x14 build/usbh_conf.o
+                0x000000000800126e                USBH_Get_USB_Status
  .text.USBH_LL_Start
-                0x0000000008001e6e       0x10 build/usbh_conf.o
-                0x0000000008001e6e                USBH_LL_Start
+                0x0000000008001282       0x10 build/usbh_conf.o
+                0x0000000008001282                USBH_LL_Start
  .text.USBH_LL_Stop
-                0x0000000008001e7e       0x10 build/usbh_conf.o
-                0x0000000008001e7e                USBH_LL_Stop
+                0x0000000008001292       0x10 build/usbh_conf.o
+                0x0000000008001292                USBH_LL_Stop
  .text.USBH_LL_ResetPort
-                0x0000000008001e8e       0x10 build/usbh_conf.o
-                0x0000000008001e8e                USBH_LL_ResetPort
+                0x00000000080012a2       0x10 build/usbh_conf.o
+                0x00000000080012a2                USBH_LL_ResetPort
  .text.USBH_LL_OpenPipe
-                0x0000000008001e9e       0x26 build/usbh_conf.o
-                0x0000000008001e9e                USBH_LL_OpenPipe
+                0x00000000080012b2       0x26 build/usbh_conf.o
+                0x00000000080012b2                USBH_LL_OpenPipe
  .text.USBH_LL_SubmitURB
-                0x0000000008001ec4       0x2a build/usbh_conf.o
-                0x0000000008001ec4                USBH_LL_SubmitURB
- *fill*         0x0000000008001eee        0x2 
+                0x00000000080012d8       0x2a build/usbh_conf.o
+                0x00000000080012d8                USBH_LL_SubmitURB
+ *fill*         0x0000000008001302        0x2 
  .text.USBH_UserProcess
-                0x0000000008001ef0       0x2c build/usb_host.o
+                0x0000000008001304       0x2c build/usb_host.o
  .text.MX_USB_HOST_Init
-                0x0000000008001f1c       0x40 build/usb_host.o
-                0x0000000008001f1c                MX_USB_HOST_Init
+                0x0000000008001330       0x40 build/usb_host.o
+                0x0000000008001330                MX_USB_HOST_Init
  .text.MX_USB_HOST_Process
-                0x0000000008001f5c       0x10 build/usb_host.o
-                0x0000000008001f5c                MX_USB_HOST_Process
+                0x0000000008001370       0x10 build/usb_host.o
+                0x0000000008001370                MX_USB_HOST_Process
  .text.HCD_RXQLVL_IRQHandler
-                0x0000000008001f6c       0xa6 build/stm32f4xx_hal_hcd.o
+                0x0000000008001380       0xa6 build/stm32f4xx_hal_hcd.o
  .text.HAL_HCD_Init
-                0x0000000008002012       0x8e build/stm32f4xx_hal_hcd.o
-                0x0000000008002012                HAL_HCD_Init
+                0x0000000008001426       0x8e build/stm32f4xx_hal_hcd.o
+                0x0000000008001426                HAL_HCD_Init
  .text.HAL_HCD_HC_SubmitRequest
-                0x00000000080020a0      0x1ce build/stm32f4xx_hal_hcd.o
-                0x00000000080020a0                HAL_HCD_HC_SubmitRequest
+                0x00000000080014b4      0x1ce build/stm32f4xx_hal_hcd.o
+                0x00000000080014b4                HAL_HCD_HC_SubmitRequest
  .text.HCD_Port_IRQHandler
-                0x000000000800226e       0xb0 build/stm32f4xx_hal_hcd.o
+                0x0000000008001682       0xb0 build/stm32f4xx_hal_hcd.o
  .text.HCD_HC_IN_IRQHandler
-                0x000000000800231e      0x5a2 build/stm32f4xx_hal_hcd.o
+                0x0000000008001732      0x5a2 build/stm32f4xx_hal_hcd.o
  .text.HCD_HC_OUT_IRQHandler
-                0x00000000080028c0      0x480 build/stm32f4xx_hal_hcd.o
+                0x0000000008001cd4      0x480 build/stm32f4xx_hal_hcd.o
  .text.HAL_HCD_IRQHandler
-                0x0000000008002d40      0x15c build/stm32f4xx_hal_hcd.o
-                0x0000000008002d40                HAL_HCD_IRQHandler
+                0x0000000008002154      0x15c build/stm32f4xx_hal_hcd.o
+                0x0000000008002154                HAL_HCD_IRQHandler
  .text.HAL_HCD_Start
-                0x0000000008002e9c       0x2a build/stm32f4xx_hal_hcd.o
-                0x0000000008002e9c                HAL_HCD_Start
+                0x00000000080022b0       0x2a build/stm32f4xx_hal_hcd.o
+                0x00000000080022b0                HAL_HCD_Start
  .text.HAL_HCD_Stop
-                0x0000000008002ec6       0x24 build/stm32f4xx_hal_hcd.o
-                0x0000000008002ec6                HAL_HCD_Stop
+                0x00000000080022da       0x24 build/stm32f4xx_hal_hcd.o
+                0x00000000080022da                HAL_HCD_Stop
  .text.HAL_HCD_ResetPort
-                0x0000000008002eea        0xa build/stm32f4xx_hal_hcd.o
-                0x0000000008002eea                HAL_HCD_ResetPort
+                0x00000000080022fe        0xa build/stm32f4xx_hal_hcd.o
+                0x00000000080022fe                HAL_HCD_ResetPort
  .text.HAL_HCD_HC_GetURBState
-                0x0000000008002ef4        0xe build/stm32f4xx_hal_hcd.o
-                0x0000000008002ef4                HAL_HCD_HC_GetURBState
+                0x0000000008002308        0xe build/stm32f4xx_hal_hcd.o
+                0x0000000008002308                HAL_HCD_HC_GetURBState
  .text.HAL_HCD_HC_GetXferCount
-                0x0000000008002f02        0xc build/stm32f4xx_hal_hcd.o
-                0x0000000008002f02                HAL_HCD_HC_GetXferCount
+                0x0000000008002316        0xc build/stm32f4xx_hal_hcd.o
+                0x0000000008002316                HAL_HCD_HC_GetXferCount
  .text.HAL_HCD_GetCurrentFrame
-                0x0000000008002f0e        0xa build/stm32f4xx_hal_hcd.o
-                0x0000000008002f0e                HAL_HCD_GetCurrentFrame
+                0x0000000008002322        0xa build/stm32f4xx_hal_hcd.o
+                0x0000000008002322                HAL_HCD_GetCurrentFrame
  .text.HAL_HCD_GetCurrentSpeed
-                0x0000000008002f18        0xa build/stm32f4xx_hal_hcd.o
-                0x0000000008002f18                HAL_HCD_GetCurrentSpeed
+                0x000000000800232c        0xa build/stm32f4xx_hal_hcd.o
+                0x000000000800232c                HAL_HCD_GetCurrentSpeed
  .text.HAL_HCD_HC_ClearHubInfo
-                0x0000000008002f22       0x18 build/stm32f4xx_hal_hcd.o
-                0x0000000008002f22                HAL_HCD_HC_ClearHubInfo
+                0x0000000008002336       0x18 build/stm32f4xx_hal_hcd.o
+                0x0000000008002336                HAL_HCD_HC_ClearHubInfo
  .text.HAL_HCD_HC_Init
-                0x0000000008002f3a       0xca build/stm32f4xx_hal_hcd.o
-                0x0000000008002f3a                HAL_HCD_HC_Init
+                0x000000000800234e       0xca build/stm32f4xx_hal_hcd.o
+                0x000000000800234e                HAL_HCD_HC_Init
  .text.USB_CoreReset
-                0x0000000008003004       0x58 build/stm32f4xx_ll_usb.o
+                0x0000000008002418       0x58 build/stm32f4xx_ll_usb.o
  .text.USB_CoreInit
-                0x000000000800305c       0x92 build/stm32f4xx_ll_usb.o
-                0x000000000800305c                USB_CoreInit
+                0x0000000008002470       0x92 build/stm32f4xx_ll_usb.o
+                0x0000000008002470                USB_CoreInit
  .text.USB_EnableGlobalInt
-                0x00000000080030ee        0xc build/stm32f4xx_ll_usb.o
-                0x00000000080030ee                USB_EnableGlobalInt
+                0x0000000008002502        0xc build/stm32f4xx_ll_usb.o
+                0x0000000008002502                USB_EnableGlobalInt
  .text.USB_DisableGlobalInt
-                0x00000000080030fa        0xc build/stm32f4xx_ll_usb.o
-                0x00000000080030fa                USB_DisableGlobalInt
+                0x000000000800250e        0xc build/stm32f4xx_ll_usb.o
+                0x000000000800250e                USB_DisableGlobalInt
  .text.USB_FlushTxFifo
-                0x0000000008003106       0x4a build/stm32f4xx_ll_usb.o
-                0x0000000008003106                USB_FlushTxFifo
+                0x000000000800251a       0x4a build/stm32f4xx_ll_usb.o
+                0x000000000800251a                USB_FlushTxFifo
  .text.USB_FlushRxFifo
-                0x0000000008003150       0x46 build/stm32f4xx_ll_usb.o
-                0x0000000008003150                USB_FlushRxFifo
+                0x0000000008002564       0x46 build/stm32f4xx_ll_usb.o
+                0x0000000008002564                USB_FlushRxFifo
  .text.USB_WritePacket
-                0x0000000008003196       0x2e build/stm32f4xx_ll_usb.o
-                0x0000000008003196                USB_WritePacket
+                0x00000000080025aa       0x2e build/stm32f4xx_ll_usb.o
+                0x00000000080025aa                USB_WritePacket
  .text.USB_ReadPacket
-                0x00000000080031c4       0x54 build/stm32f4xx_ll_usb.o
-                0x00000000080031c4                USB_ReadPacket
+                0x00000000080025d8       0x54 build/stm32f4xx_ll_usb.o
+                0x00000000080025d8                USB_ReadPacket
  .text.USB_ReadInterrupts
-                0x0000000008003218        0x8 build/stm32f4xx_ll_usb.o
-                0x0000000008003218                USB_ReadInterrupts
+                0x000000000800262c        0x8 build/stm32f4xx_ll_usb.o
+                0x000000000800262c                USB_ReadInterrupts
  .text.USB_ReadChInterrupts
-                0x0000000008003220       0x10 build/stm32f4xx_ll_usb.o
-                0x0000000008003220                USB_ReadChInterrupts
+                0x0000000008002634       0x10 build/stm32f4xx_ll_usb.o
+                0x0000000008002634                USB_ReadChInterrupts
  .text.USB_GetMode
-                0x0000000008003230        0x8 build/stm32f4xx_ll_usb.o
-                0x0000000008003230                USB_GetMode
+                0x0000000008002644        0x8 build/stm32f4xx_ll_usb.o
+                0x0000000008002644                USB_GetMode
  .text.USB_SetCurrentMode
-                0x0000000008003238       0x62 build/stm32f4xx_ll_usb.o
-                0x0000000008003238                USB_SetCurrentMode
- *fill*         0x000000000800329a        0x2 
+                0x000000000800264c       0x62 build/stm32f4xx_ll_usb.o
+                0x000000000800264c                USB_SetCurrentMode
+ *fill*         0x00000000080026ae        0x2 
  .text.USB_HostInit
-                0x000000000800329c      0x100 build/stm32f4xx_ll_usb.o
-                0x000000000800329c                USB_HostInit
+                0x00000000080026b0      0x100 build/stm32f4xx_ll_usb.o
+                0x00000000080026b0                USB_HostInit
  .text.USB_InitFSLSPClkSel
-                0x000000000800339c       0x42 build/stm32f4xx_ll_usb.o
-                0x000000000800339c                USB_InitFSLSPClkSel
+                0x00000000080027b0       0x42 build/stm32f4xx_ll_usb.o
+                0x00000000080027b0                USB_InitFSLSPClkSel
  .text.USB_ResetPort
-                0x00000000080033de       0x3e build/stm32f4xx_ll_usb.o
-                0x00000000080033de                USB_ResetPort
+                0x00000000080027f2       0x3e build/stm32f4xx_ll_usb.o
+                0x00000000080027f2                USB_ResetPort
  .text.USB_DriveVbus
-                0x000000000800341c       0x46 build/stm32f4xx_ll_usb.o
-                0x000000000800341c                USB_DriveVbus
+                0x0000000008002830       0x46 build/stm32f4xx_ll_usb.o
+                0x0000000008002830                USB_DriveVbus
  .text.USB_GetHostSpeed
-                0x0000000008003462       0x16 build/stm32f4xx_ll_usb.o
-                0x0000000008003462                USB_GetHostSpeed
+                0x0000000008002876       0x16 build/stm32f4xx_ll_usb.o
+                0x0000000008002876                USB_GetHostSpeed
  .text.USB_GetCurrentFrame
-                0x0000000008003478        0xa build/stm32f4xx_ll_usb.o
-                0x0000000008003478                USB_GetCurrentFrame
- *fill*         0x0000000008003482        0x2 
+                0x000000000800288c        0xa build/stm32f4xx_ll_usb.o
+                0x000000000800288c                USB_GetCurrentFrame
+ *fill*         0x0000000008002896        0x2 
  .text.USB_HC_Init
-                0x0000000008003484      0x134 build/stm32f4xx_ll_usb.o
-                0x0000000008003484                USB_HC_Init
+                0x0000000008002898      0x134 build/stm32f4xx_ll_usb.o
+                0x0000000008002898                USB_HC_Init
  .text.USB_HC_ReadInterrupt
-                0x00000000080035b8        0xa build/stm32f4xx_ll_usb.o
-                0x00000000080035b8                USB_HC_ReadInterrupt
+                0x00000000080029cc        0xa build/stm32f4xx_ll_usb.o
+                0x00000000080029cc                USB_HC_ReadInterrupt
  .text.USB_HC_Halt
-                0x00000000080035c2       0xfc build/stm32f4xx_ll_usb.o
-                0x00000000080035c2                USB_HC_Halt
- *fill*         0x00000000080036be        0x2 
+                0x00000000080029d6       0xfc build/stm32f4xx_ll_usb.o
+                0x00000000080029d6                USB_HC_Halt
+ *fill*         0x0000000008002ad2        0x2 
  .text.USB_DoPing
-                0x00000000080036c0       0x24 build/stm32f4xx_ll_usb.o
-                0x00000000080036c0                USB_DoPing
+                0x0000000008002ad4       0x24 build/stm32f4xx_ll_usb.o
+                0x0000000008002ad4                USB_DoPing
  .text.USB_HC_StartXfer
-                0x00000000080036e4      0x2b0 build/stm32f4xx_ll_usb.o
-                0x00000000080036e4                USB_HC_StartXfer
+                0x0000000008002af8      0x2b0 build/stm32f4xx_ll_usb.o
+                0x0000000008002af8                USB_HC_StartXfer
  .text.USB_StopHost
-                0x0000000008003994       0x92 build/stm32f4xx_ll_usb.o
-                0x0000000008003994                USB_StopHost
- *fill*         0x0000000008003a26        0x2 
+                0x0000000008002da8       0x92 build/stm32f4xx_ll_usb.o
+                0x0000000008002da8                USB_StopHost
+ *fill*         0x0000000008002e3a        0x2 
  .text.HAL_RCC_OscConfig
-                0x0000000008003a28      0x3f8 build/stm32f4xx_hal_rcc.o
-                0x0000000008003a28                HAL_RCC_OscConfig
+                0x0000000008002e3c      0x3f8 build/stm32f4xx_hal_rcc.o
+                0x0000000008002e3c                HAL_RCC_OscConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x0000000008003e20       0xd4 build/stm32f4xx_hal_rcc.o
-                0x0000000008003e20                HAL_RCC_GetSysClockFreq
+                0x0000000008003234       0xd4 build/stm32f4xx_hal_rcc.o
+                0x0000000008003234                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_ClockConfig
-                0x0000000008003ef4      0x160 build/stm32f4xx_hal_rcc.o
-                0x0000000008003ef4                HAL_RCC_ClockConfig
+                0x0000000008003308      0x160 build/stm32f4xx_hal_rcc.o
+                0x0000000008003308                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetHCLKFreq
-                0x0000000008004054        0xc build/stm32f4xx_hal_rcc.o
-                0x0000000008004054                HAL_RCC_GetHCLKFreq
+                0x0000000008003468        0xc build/stm32f4xx_hal_rcc.o
+                0x0000000008003468                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x0000000008004060       0x20 build/stm32f4xx_hal_rcc.o
-                0x0000000008004060                HAL_RCC_GetPCLK1Freq
+                0x0000000008003474       0x20 build/stm32f4xx_hal_rcc.o
+                0x0000000008003474                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetPCLK2Freq
-                0x0000000008004080       0x20 build/stm32f4xx_hal_rcc.o
-                0x0000000008004080                HAL_RCC_GetPCLK2Freq
+                0x0000000008003494       0x20 build/stm32f4xx_hal_rcc.o
+                0x0000000008003494                HAL_RCC_GetPCLK2Freq
  .text.HAL_RCCEx_PeriphCLKConfig
-                0x00000000080040a0      0x154 build/stm32f4xx_hal_rcc_ex.o
-                0x00000000080040a0                HAL_RCCEx_PeriphCLKConfig
+                0x00000000080034b4      0x154 build/stm32f4xx_hal_rcc_ex.o
+                0x00000000080034b4                HAL_RCCEx_PeriphCLKConfig
  .text.HAL_RCCEx_GetPeriphCLKFreq
-                0x00000000080041f4       0x70 build/stm32f4xx_hal_rcc_ex.o
-                0x00000000080041f4                HAL_RCCEx_GetPeriphCLKFreq
+                0x0000000008003608       0x70 build/stm32f4xx_hal_rcc_ex.o
+                0x0000000008003608                HAL_RCCEx_GetPeriphCLKFreq
  .text.HAL_GPIO_Init
-                0x0000000008004264      0x1e4 build/stm32f4xx_hal_gpio.o
-                0x0000000008004264                HAL_GPIO_Init
+                0x0000000008003678      0x1e4 build/stm32f4xx_hal_gpio.o
+                0x0000000008003678                HAL_GPIO_Init
  .text.HAL_GPIO_ReadPin
-                0x0000000008004448        0xe build/stm32f4xx_hal_gpio.o
-                0x0000000008004448                HAL_GPIO_ReadPin
+                0x000000000800385c        0xe build/stm32f4xx_hal_gpio.o
+                0x000000000800385c                HAL_GPIO_ReadPin
  .text.HAL_GPIO_WritePin
-                0x0000000008004456        0xc build/stm32f4xx_hal_gpio.o
-                0x0000000008004456                HAL_GPIO_WritePin
+                0x000000000800386a        0xc build/stm32f4xx_hal_gpio.o
+                0x000000000800386a                HAL_GPIO_WritePin
  .text.HAL_DMA_Abort
-                0x0000000008004462       0x94 build/stm32f4xx_hal_dma.o
-                0x0000000008004462                HAL_DMA_Abort
+                0x0000000008003876       0x94 build/stm32f4xx_hal_dma.o
+                0x0000000008003876                HAL_DMA_Abort
  .text.HAL_DMA_Abort_IT
-                0x00000000080044f6       0x26 build/stm32f4xx_hal_dma.o
-                0x00000000080044f6                HAL_DMA_Abort_IT
+                0x000000000800390a       0x26 build/stm32f4xx_hal_dma.o
+                0x000000000800390a                HAL_DMA_Abort_IT
  .text.HAL_NVIC_SetPriorityGrouping
-                0x000000000800451c       0x24 build/stm32f4xx_hal_cortex.o
-                0x000000000800451c                HAL_NVIC_SetPriorityGrouping
+                0x0000000008003930       0x24 build/stm32f4xx_hal_cortex.o
+                0x0000000008003930                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x0000000008004540       0x70 build/stm32f4xx_hal_cortex.o
-                0x0000000008004540                HAL_NVIC_SetPriority
+                0x0000000008003954       0x70 build/stm32f4xx_hal_cortex.o
+                0x0000000008003954                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x00000000080045b0       0x1c build/stm32f4xx_hal_cortex.o
-                0x00000000080045b0                HAL_NVIC_EnableIRQ
+                0x00000000080039c4       0x1c build/stm32f4xx_hal_cortex.o
+                0x00000000080039c4                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x00000000080045cc       0x28 build/stm32f4xx_hal_cortex.o
-                0x00000000080045cc                HAL_SYSTICK_Config
+                0x00000000080039e0       0x28 build/stm32f4xx_hal_cortex.o
+                0x00000000080039e0                HAL_SYSTICK_Config
  .text.HAL_InitTick
-                0x00000000080045f4       0x4c build/stm32f4xx_hal.o
-                0x00000000080045f4                HAL_InitTick
+                0x0000000008003a08       0x4c build/stm32f4xx_hal.o
+                0x0000000008003a08                HAL_InitTick
  .text.HAL_Init
-                0x0000000008004640       0x34 build/stm32f4xx_hal.o
-                0x0000000008004640                HAL_Init
+                0x0000000008003a54       0x34 build/stm32f4xx_hal.o
+                0x0000000008003a54                HAL_Init
  .text.HAL_IncTick
-                0x0000000008004674       0x18 build/stm32f4xx_hal.o
-                0x0000000008004674                HAL_IncTick
+                0x0000000008003a88       0x18 build/stm32f4xx_hal.o
+                0x0000000008003a88                HAL_IncTick
  .text.HAL_GetTick
-                0x000000000800468c        0xc build/stm32f4xx_hal.o
-                0x000000000800468c                HAL_GetTick
+                0x0000000008003aa0        0xc build/stm32f4xx_hal.o
+                0x0000000008003aa0                HAL_GetTick
  .text.HAL_Delay
-                0x0000000008004698       0x28 build/stm32f4xx_hal.o
-                0x0000000008004698                HAL_Delay
+                0x0000000008003aac       0x28 build/stm32f4xx_hal.o
+                0x0000000008003aac                HAL_Delay
  .text.I2C_IsAcknowledgeFailed
-                0x00000000080046c0       0x32 build/stm32f4xx_hal_i2c.o
+                0x0000000008003ad4       0x32 build/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnFlagUntilTimeout
-                0x00000000080046f2       0xaa build/stm32f4xx_hal_i2c.o
+                0x0000000008003b06       0xaa build/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnMasterAddressFlagUntilTimeout
-                0x000000000800479c       0xd6 build/stm32f4xx_hal_i2c.o
+                0x0000000008003bb0       0xd6 build/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnTXEFlagUntilTimeout
-                0x0000000008004872       0x5e build/stm32f4xx_hal_i2c.o
+                0x0000000008003c86       0x5e build/stm32f4xx_hal_i2c.o
  .text.I2C_RequestMemoryWrite
-                0x00000000080048d0       0xd8 build/stm32f4xx_hal_i2c.o
+                0x0000000008003ce4       0xd8 build/stm32f4xx_hal_i2c.o
  .text.I2C_WaitOnBTFFlagUntilTimeout
-                0x00000000080049a8       0x5e build/stm32f4xx_hal_i2c.o
- *fill*         0x0000000008004a06        0x2 
+                0x0000000008003dbc       0x5e build/stm32f4xx_hal_i2c.o
+ *fill*         0x0000000008003e1a        0x2 
  .text.HAL_I2C_Init
-                0x0000000008004a08      0x1bc build/stm32f4xx_hal_i2c.o
-                0x0000000008004a08                HAL_I2C_Init
+                0x0000000008003e1c      0x1bc build/stm32f4xx_hal_i2c.o
+                0x0000000008003e1c                HAL_I2C_Init
  .text.HAL_I2C_Mem_Write
-                0x0000000008004bc4      0x164 build/stm32f4xx_hal_i2c.o
-                0x0000000008004bc4                HAL_I2C_Mem_Write
+                0x0000000008003fd8      0x164 build/stm32f4xx_hal_i2c.o
+                0x0000000008003fd8                HAL_I2C_Mem_Write
  .text.HAL_I2C_IsDeviceReady
-                0x0000000008004d28      0x194 build/stm32f4xx_hal_i2c.o
-                0x0000000008004d28                HAL_I2C_IsDeviceReady
+                0x000000000800413c      0x194 build/stm32f4xx_hal_i2c.o
+                0x000000000800413c                HAL_I2C_IsDeviceReady
  .text.HAL_I2S_Init
-                0x0000000008004ebc      0x19c build/stm32f4xx_hal_i2s.o
-                0x0000000008004ebc                HAL_I2S_Init
+                0x00000000080042d0      0x19c build/stm32f4xx_hal_i2s.o
+                0x00000000080042d0                HAL_I2S_Init
  .text.HAL_I2S_TxCpltCallback
-                0x0000000008005058        0x2 build/stm32f4xx_hal_i2s.o
-                0x0000000008005058                HAL_I2S_TxCpltCallback
+                0x000000000800446c        0x2 build/stm32f4xx_hal_i2s.o
+                0x000000000800446c                HAL_I2S_TxCpltCallback
  .text.I2S_Transmit_IT
-                0x000000000800505a       0x38 build/stm32f4xx_hal_i2s.o
+                0x000000000800446e       0x38 build/stm32f4xx_hal_i2s.o
  .text.HAL_I2S_RxCpltCallback
-                0x0000000008005092        0x2 build/stm32f4xx_hal_i2s.o
-                0x0000000008005092                HAL_I2S_RxCpltCallback
+                0x00000000080044a6        0x2 build/stm32f4xx_hal_i2s.o
+                0x00000000080044a6                HAL_I2S_RxCpltCallback
  .text.I2S_Receive_IT
-                0x0000000008005094       0x38 build/stm32f4xx_hal_i2s.o
+                0x00000000080044a8       0x38 build/stm32f4xx_hal_i2s.o
  .text.HAL_I2S_ErrorCallback
-                0x00000000080050cc        0x2 build/stm32f4xx_hal_i2s.o
-                0x00000000080050cc                HAL_I2S_ErrorCallback
+                0x00000000080044e0        0x2 build/stm32f4xx_hal_i2s.o
+                0x00000000080044e0                HAL_I2S_ErrorCallback
  .text.I2S_IRQHandler
-                0x00000000080050ce       0xd0 build/stm32f4xx_hal_i2s.o
+                0x00000000080044e2       0xd0 build/stm32f4xx_hal_i2s.o
  .text.HAL_I2SEx_TxRxCpltCallback
-                0x000000000800519e        0x2 build/stm32f4xx_hal_i2s_ex.o
-                0x000000000800519e                HAL_I2SEx_TxRxCpltCallback
+                0x00000000080045b2        0x2 build/stm32f4xx_hal_i2s_ex.o
+                0x00000000080045b2                HAL_I2SEx_TxRxCpltCallback
  .text.I2SEx_TxISR_I2S
-                0x00000000080051a0       0x3c build/stm32f4xx_hal_i2s_ex.o
+                0x00000000080045b4       0x3c build/stm32f4xx_hal_i2s_ex.o
  .text.I2SEx_RxISR_I2SExt
-                0x00000000080051dc       0x64 build/stm32f4xx_hal_i2s_ex.o
+                0x00000000080045f0       0x64 build/stm32f4xx_hal_i2s_ex.o
  .text.I2SEx_TxISR_I2SExt
-                0x0000000008005240       0x64 build/stm32f4xx_hal_i2s_ex.o
+                0x0000000008004654       0x64 build/stm32f4xx_hal_i2s_ex.o
  .text.I2SEx_RxISR_I2S
-                0x00000000080052a4       0x3c build/stm32f4xx_hal_i2s_ex.o
+                0x00000000080046b8       0x3c build/stm32f4xx_hal_i2s_ex.o
  .text.HAL_I2SEx_FullDuplex_IRQHandler
-                0x00000000080052e0      0x1d8 build/stm32f4xx_hal_i2s_ex.o
-                0x00000000080052e0                HAL_I2SEx_FullDuplex_IRQHandler
+                0x00000000080046f4      0x1d8 build/stm32f4xx_hal_i2s_ex.o
+                0x00000000080046f4                HAL_I2SEx_FullDuplex_IRQHandler
  .text.SPI_WaitFlagStateUntilTimeout
-                0x00000000080054b8       0xd4 build/stm32f4xx_hal_spi.o
+                0x00000000080048cc       0xd4 build/stm32f4xx_hal_spi.o
  .text.SPI_EndRxTxTransaction
-                0x000000000800558c       0x80 build/stm32f4xx_hal_spi.o
+                0x00000000080049a0       0x80 build/stm32f4xx_hal_spi.o
  .text.HAL_SPI_Init
-                0x000000000800560c       0xbe build/stm32f4xx_hal_spi.o
-                0x000000000800560c                HAL_SPI_Init
+                0x0000000008004a20       0xbe build/stm32f4xx_hal_spi.o
+                0x0000000008004a20                HAL_SPI_Init
  .text.HAL_SPI_Transmit
-                0x00000000080056ca      0x1c4 build/stm32f4xx_hal_spi.o
-                0x00000000080056ca                HAL_SPI_Transmit
+                0x0000000008004ade      0x1c4 build/stm32f4xx_hal_spi.o
+                0x0000000008004ade                HAL_SPI_Transmit
  .text.UART_EndRxTransfer
-                0x000000000800588e       0x5c build/stm32f4xx_hal_uart.o
+                0x0000000008004ca2       0x5c build/stm32f4xx_hal_uart.o
  .text.UART_Transmit_IT
-                0x00000000080058ea       0x60 build/stm32f4xx_hal_uart.o
- *fill*         0x000000000800594a        0x2 
+                0x0000000008004cfe       0x60 build/stm32f4xx_hal_uart.o
+ *fill*         0x0000000008004d5e        0x2 
  .text.UART_SetConfig
-                0x000000000800594c      0x110 build/stm32f4xx_hal_uart.o
+                0x0000000008004d60      0x110 build/stm32f4xx_hal_uart.o
  .text.HAL_UART_Init
-                0x0000000008005a5c       0x60 build/stm32f4xx_hal_uart.o
-                0x0000000008005a5c                HAL_UART_Init
+                0x0000000008004e70       0x60 build/stm32f4xx_hal_uart.o
+                0x0000000008004e70                HAL_UART_Init
  .text.HAL_UART_TxCpltCallback
-                0x0000000008005abc        0x2 build/stm32f4xx_hal_uart.o
-                0x0000000008005abc                HAL_UART_TxCpltCallback
+                0x0000000008004ed0        0x2 build/stm32f4xx_hal_uart.o
+                0x0000000008004ed0                HAL_UART_TxCpltCallback
  .text.UART_EndTransmit_IT
-                0x0000000008005abe       0x1a build/stm32f4xx_hal_uart.o
+                0x0000000008004ed2       0x1a build/stm32f4xx_hal_uart.o
  .text.HAL_UART_RxCpltCallback
-                0x0000000008005ad8        0x2 build/stm32f4xx_hal_uart.o
-                0x0000000008005ad8                HAL_UART_RxCpltCallback
+                0x0000000008004eec        0x2 build/stm32f4xx_hal_uart.o
+                0x0000000008004eec                HAL_UART_RxCpltCallback
  .text.HAL_UART_ErrorCallback
-                0x0000000008005ada        0x2 build/stm32f4xx_hal_uart.o
-                0x0000000008005ada                HAL_UART_ErrorCallback
+                0x0000000008004eee        0x2 build/stm32f4xx_hal_uart.o
+                0x0000000008004eee                HAL_UART_ErrorCallback
  .text.UART_DMAAbortOnError
-                0x0000000008005adc        0xe build/stm32f4xx_hal_uart.o
+                0x0000000008004ef0        0xe build/stm32f4xx_hal_uart.o
  .text.HAL_UARTEx_RxEventCallback
-                0x0000000008005aea        0x2 build/stm32f4xx_hal_uart.o
-                0x0000000008005aea                HAL_UARTEx_RxEventCallback
+                0x0000000008004efe        0x2 build/stm32f4xx_hal_uart.o
+                0x0000000008004efe                HAL_UARTEx_RxEventCallback
  .text.UART_Receive_IT
-                0x0000000008005aec       0xe6 build/stm32f4xx_hal_uart.o
- *fill*         0x0000000008005bd2        0x2 
+                0x0000000008004f00       0xe6 build/stm32f4xx_hal_uart.o
+ *fill*         0x0000000008004fe6        0x2 
  .text.HAL_UART_IRQHandler
-                0x0000000008005bd4      0x2a4 build/stm32f4xx_hal_uart.o
-                0x0000000008005bd4                HAL_UART_IRQHandler
+                0x0000000008004fe8      0x2a4 build/stm32f4xx_hal_uart.o
+                0x0000000008004fe8                HAL_UART_IRQHandler
  .text.SystemInit
-                0x0000000008005e78       0x14 build/system_stm32f4xx.o
-                0x0000000008005e78                SystemInit
+                0x000000000800528c       0x14 build/system_stm32f4xx.o
+                0x000000000800528c                SystemInit
  .text.USBH_HandleSof
-                0x0000000008005e8c       0x1a build/usbh_core.o
+                0x00000000080052a0       0x1a build/usbh_core.o
  .text.DeInitStateMachine
-                0x0000000008005ea6       0x94 build/usbh_core.o
+                0x00000000080052ba       0x94 build/usbh_core.o
  .text.USBH_HandleEnum
-                0x0000000008005f3a      0x26e build/usbh_core.o
+                0x000000000800534e      0x26e build/usbh_core.o
  .text.USBH_Init
-                0x00000000080061a8       0x3e build/usbh_core.o
-                0x00000000080061a8                USBH_Init
+                0x00000000080055bc       0x3e build/usbh_core.o
+                0x00000000080055bc                USBH_Init
  .text.USBH_RegisterClass
-                0x00000000080061e6       0x22 build/usbh_core.o
-                0x00000000080061e6                USBH_RegisterClass
+                0x00000000080055fa       0x22 build/usbh_core.o
+                0x00000000080055fa                USBH_RegisterClass
  .text.USBH_SelectInterface
-                0x0000000008006208       0x14 build/usbh_core.o
-                0x0000000008006208                USBH_SelectInterface
+                0x000000000800561c       0x14 build/usbh_core.o
+                0x000000000800561c                USBH_SelectInterface
  .text.USBH_FindInterface
-                0x000000000800621c       0x54 build/usbh_core.o
-                0x000000000800621c                USBH_FindInterface
+                0x0000000008005630       0x54 build/usbh_core.o
+                0x0000000008005630                USBH_FindInterface
  .text.USBH_Start
-                0x0000000008006270       0x14 build/usbh_core.o
-                0x0000000008006270                USBH_Start
+                0x0000000008005684       0x14 build/usbh_core.o
+                0x0000000008005684                USBH_Start
  .text.USBH_Process
-                0x0000000008006284      0x290 build/usbh_core.o
-                0x0000000008006284                USBH_Process
+                0x0000000008005698      0x290 build/usbh_core.o
+                0x0000000008005698                USBH_Process
  .text.USBH_LL_SetTimer
-                0x0000000008006514        0x6 build/usbh_core.o
-                0x0000000008006514                USBH_LL_SetTimer
+                0x0000000008005928        0x6 build/usbh_core.o
+                0x0000000008005928                USBH_LL_SetTimer
  .text.USBH_LL_IncTimer
-                0x000000000800651a       0x12 build/usbh_core.o
-                0x000000000800651a                USBH_LL_IncTimer
+                0x000000000800592e       0x12 build/usbh_core.o
+                0x000000000800592e                USBH_LL_IncTimer
  .text.USBH_LL_PortEnabled
-                0x000000000800652c        0x8 build/usbh_core.o
-                0x000000000800652c                USBH_LL_PortEnabled
+                0x0000000008005940        0x8 build/usbh_core.o
+                0x0000000008005940                USBH_LL_PortEnabled
  .text.USBH_LL_PortDisabled
-                0x0000000008006534        0xe build/usbh_core.o
-                0x0000000008006534                USBH_LL_PortDisabled
+                0x0000000008005948        0xe build/usbh_core.o
+                0x0000000008005948                USBH_LL_PortDisabled
  .text.USBH_LL_Connect
-                0x0000000008006542       0x14 build/usbh_core.o
-                0x0000000008006542                USBH_LL_Connect
+                0x0000000008005956       0x14 build/usbh_core.o
+                0x0000000008005956                USBH_LL_Connect
  .text.USBH_LL_Disconnect
-                0x0000000008006556       0x2c build/usbh_core.o
-                0x0000000008006556                USBH_LL_Disconnect
+                0x000000000800596a       0x2c build/usbh_core.o
+                0x000000000800596a                USBH_LL_Disconnect
  .text.USBH_ParseDevDesc
-                0x0000000008006582       0xf2 build/usbh_ctlreq.o
+                0x0000000008005996       0xf2 build/usbh_ctlreq.o
  .text.USBH_ParseInterfaceDesc
-                0x0000000008006674       0x26 build/usbh_ctlreq.o
+                0x0000000008005a88       0x26 build/usbh_ctlreq.o
  .text.USBH_ParseEPDesc
-                0x000000000800669a       0xe4 build/usbh_ctlreq.o
+                0x0000000008005aae       0xe4 build/usbh_ctlreq.o
  .text.USBH_ParseStringDesc
-                0x000000000800677e       0x32 build/usbh_ctlreq.o
+                0x0000000008005b92       0x32 build/usbh_ctlreq.o
  .text.USBH_HandleControl
-                0x00000000080067b0      0x1da build/usbh_ctlreq.o
+                0x0000000008005bc4      0x1da build/usbh_ctlreq.o
  .text.USBH_GetNextDesc
-                0x000000000800698a        0xe build/usbh_ctlreq.o
-                0x000000000800698a                USBH_GetNextDesc
+                0x0000000008005d9e        0xe build/usbh_ctlreq.o
+                0x0000000008005d9e                USBH_GetNextDesc
  .text.USBH_ParseCfgDesc
-                0x0000000008006998      0x182 build/usbh_ctlreq.o
+                0x0000000008005dac      0x182 build/usbh_ctlreq.o
  .text.USBH_CtlReq
-                0x0000000008006b1a       0x40 build/usbh_ctlreq.o
-                0x0000000008006b1a                USBH_CtlReq
+                0x0000000008005f2e       0x40 build/usbh_ctlreq.o
+                0x0000000008005f2e                USBH_CtlReq
  .text.USBH_GetDescriptor
-                0x0000000008006b5a       0x42 build/usbh_ctlreq.o
-                0x0000000008006b5a                USBH_GetDescriptor
+                0x0000000008005f6e       0x42 build/usbh_ctlreq.o
+                0x0000000008005f6e                USBH_GetDescriptor
  .text.USBH_Get_DevDesc
-                0x0000000008006b9c       0x36 build/usbh_ctlreq.o
-                0x0000000008006b9c                USBH_Get_DevDesc
+                0x0000000008005fb0       0x36 build/usbh_ctlreq.o
+                0x0000000008005fb0                USBH_Get_DevDesc
  .text.USBH_Get_CfgDesc
-                0x0000000008006bd2       0x36 build/usbh_ctlreq.o
-                0x0000000008006bd2                USBH_Get_CfgDesc
+                0x0000000008005fe6       0x36 build/usbh_ctlreq.o
+                0x0000000008005fe6                USBH_Get_CfgDesc
  .text.USBH_Get_StringDesc
-                0x0000000008006c08       0x40 build/usbh_ctlreq.o
-                0x0000000008006c08                USBH_Get_StringDesc
+                0x000000000800601c       0x40 build/usbh_ctlreq.o
+                0x000000000800601c                USBH_Get_StringDesc
  .text.USBH_SetAddress
-                0x0000000008006c48       0x22 build/usbh_ctlreq.o
-                0x0000000008006c48                USBH_SetAddress
+                0x000000000800605c       0x22 build/usbh_ctlreq.o
+                0x000000000800605c                USBH_SetAddress
  .text.USBH_SetCfg
-                0x0000000008006c6a       0x22 build/usbh_ctlreq.o
-                0x0000000008006c6a                USBH_SetCfg
+                0x000000000800607e       0x22 build/usbh_ctlreq.o
+                0x000000000800607e                USBH_SetCfg
  .text.USBH_SetFeature
-                0x0000000008006c8c       0x22 build/usbh_ctlreq.o
-                0x0000000008006c8c                USBH_SetFeature
+                0x00000000080060a0       0x22 build/usbh_ctlreq.o
+                0x00000000080060a0                USBH_SetFeature
  .text.USBH_ClrFeature
-                0x0000000008006cae       0x24 build/usbh_ctlreq.o
-                0x0000000008006cae                USBH_ClrFeature
+                0x00000000080060c2       0x24 build/usbh_ctlreq.o
+                0x00000000080060c2                USBH_ClrFeature
  .text.USBH_CtlSendSetup
-                0x0000000008006cd2       0x22 build/usbh_ioreq.o
-                0x0000000008006cd2                USBH_CtlSendSetup
+                0x00000000080060e6       0x22 build/usbh_ioreq.o
+                0x00000000080060e6                USBH_CtlSendSetup
  .text.USBH_CtlSendData
-                0x0000000008006cf4       0x2c build/usbh_ioreq.o
-                0x0000000008006cf4                USBH_CtlSendData
+                0x0000000008006108       0x2c build/usbh_ioreq.o
+                0x0000000008006108                USBH_CtlSendData
  .text.USBH_CtlReceiveData
-                0x0000000008006d20       0x20 build/usbh_ioreq.o
-                0x0000000008006d20                USBH_CtlReceiveData
+                0x0000000008006134       0x20 build/usbh_ioreq.o
+                0x0000000008006134                USBH_CtlReceiveData
  .text.USBH_BulkSendData
-                0x0000000008006d40       0x2c build/usbh_ioreq.o
-                0x0000000008006d40                USBH_BulkSendData
+                0x0000000008006154       0x2c build/usbh_ioreq.o
+                0x0000000008006154                USBH_BulkSendData
  .text.USBH_BulkReceiveData
-                0x0000000008006d6c       0x20 build/usbh_ioreq.o
-                0x0000000008006d6c                USBH_BulkReceiveData
+                0x0000000008006180       0x20 build/usbh_ioreq.o
+                0x0000000008006180                USBH_BulkReceiveData
  .text.USBH_GetFreePipe
-                0x0000000008006d8c       0x26 build/usbh_pipes.o
+                0x00000000080061a0       0x26 build/usbh_pipes.o
  .text.USBH_OpenPipe
-                0x0000000008006db2       0x20 build/usbh_pipes.o
-                0x0000000008006db2                USBH_OpenPipe
+                0x00000000080061c6       0x20 build/usbh_pipes.o
+                0x00000000080061c6                USBH_OpenPipe
  .text.USBH_ClosePipe
-                0x0000000008006dd2        0xa build/usbh_pipes.o
-                0x0000000008006dd2                USBH_ClosePipe
+                0x00000000080061e6        0xa build/usbh_pipes.o
+                0x00000000080061e6                USBH_ClosePipe
  .text.USBH_AllocPipe
-                0x0000000008006ddc       0x26 build/usbh_pipes.o
-                0x0000000008006ddc                USBH_AllocPipe
+                0x00000000080061f0       0x26 build/usbh_pipes.o
+                0x00000000080061f0                USBH_AllocPipe
  .text.USBH_FreePipe
-                0x0000000008006e02       0x16 build/usbh_pipes.o
-                0x0000000008006e02                USBH_FreePipe
+                0x0000000008006216       0x16 build/usbh_pipes.o
+                0x0000000008006216                USBH_FreePipe
  .text.USBH_CDC_SOFProcess
-                0x0000000008006e18        0x4 build/usbh_cdc.o
+                0x000000000800622c        0x4 build/usbh_cdc.o
  .text.SetLineCoding
-                0x0000000008006e1c       0x1a build/usbh_cdc.o
+                0x0000000008006230       0x1a build/usbh_cdc.o
  .text.GetLineCoding
-                0x0000000008006e36       0x1a build/usbh_cdc.o
+                0x000000000800624a       0x1a build/usbh_cdc.o
  .text.USBH_CDC_ClassRequest
-                0x0000000008006e50       0x22 build/usbh_cdc.o
+                0x0000000008006264       0x22 build/usbh_cdc.o
  .text.USBH_CDC_InterfaceDeInit
-                0x0000000008006e72       0x68 build/usbh_cdc.o
+                0x0000000008006286       0x68 build/usbh_cdc.o
  .text.USBH_CDC_InterfaceInit
-                0x0000000008006eda      0x186 build/usbh_cdc.o
+                0x00000000080062ee      0x186 build/usbh_cdc.o
  .text.USBH_CDC_TransmitCallback
-                0x0000000008007060        0x2 build/usbh_cdc.o
-                0x0000000008007060                USBH_CDC_TransmitCallback
+                0x0000000008006474        0x2 build/usbh_cdc.o
+                0x0000000008006474                USBH_CDC_TransmitCallback
  .text.CDC_ProcessTransmission
-                0x0000000008007062       0x94 build/usbh_cdc.o
+                0x0000000008006476       0x94 build/usbh_cdc.o
  .text.USBH_CDC_ReceiveCallback
-                0x00000000080070f6        0x2 build/usbh_cdc.o
-                0x00000000080070f6                USBH_CDC_ReceiveCallback
+                0x000000000800650a        0x2 build/usbh_cdc.o
+                0x000000000800650a                USBH_CDC_ReceiveCallback
  .text.CDC_ProcessReception
-                0x00000000080070f8       0x68 build/usbh_cdc.o
+                0x000000000800650c       0x68 build/usbh_cdc.o
  .text.USBH_CDC_LineCodingChanged
-                0x0000000008007160        0x2 build/usbh_cdc.o
-                0x0000000008007160                USBH_CDC_LineCodingChanged
+                0x0000000008006574        0x2 build/usbh_cdc.o
+                0x0000000008006574                USBH_CDC_LineCodingChanged
  .text.USBH_CDC_Process
-                0x0000000008007162       0xb2 build/usbh_cdc.o
- .text._sbrk    0x0000000008007214       0x48 build/sysmem.o
-                0x0000000008007214                _sbrk
+                0x0000000008006576       0xb2 build/usbh_cdc.o
+ .text._sbrk    0x0000000008006628       0x48 build/sysmem.o
+                0x0000000008006628                _sbrk
  .text.ssd1306_WriteCommand
-                0x000000000800725c       0x2c build/ssd1306.o
-                0x000000000800725c                ssd1306_WriteCommand
+                0x0000000008006670       0x2c build/ssd1306.o
+                0x0000000008006670                ssd1306_WriteCommand
  .text.ssd1306_WriteData
-                0x0000000008007288       0x28 build/ssd1306.o
-                0x0000000008007288                ssd1306_WriteData
+                0x000000000800669c       0x28 build/ssd1306.o
+                0x000000000800669c                ssd1306_WriteData
  .text.ssd1306_Fill
-                0x00000000080072b0       0x1c build/ssd1306.o
-                0x00000000080072b0                ssd1306_Fill
+                0x00000000080066c4       0x1c build/ssd1306.o
+                0x00000000080066c4                ssd1306_Fill
  .text.ssd1306_UpdateScreen
-                0x00000000080072cc       0x38 build/ssd1306.o
-                0x00000000080072cc                ssd1306_UpdateScreen
- .text.ssd1306_DrawPixel
-                0x0000000008007304       0x44 build/ssd1306.o
-                0x0000000008007304                ssd1306_DrawPixel
- .text.ssd1306_WriteChar
-                0x0000000008007348       0xc0 build/ssd1306.o
-                0x0000000008007348                ssd1306_WriteChar
- .text.ssd1306_WriteString
-                0x0000000008007408       0x30 build/ssd1306.o
-                0x0000000008007408                ssd1306_WriteString
- .text.ssd1306_SetCursor
-                0x0000000008007438        0xc build/ssd1306.o
-                0x0000000008007438                ssd1306_SetCursor
+                0x00000000080066e0       0x38 build/ssd1306.o
+                0x00000000080066e0                ssd1306_UpdateScreen
  .text.ssd1306_SetContrast
-                0x0000000008007444       0x12 build/ssd1306.o
-                0x0000000008007444                ssd1306_SetContrast
- *fill*         0x0000000008007456        0x2 
+                0x0000000008006718       0x12 build/ssd1306.o
+                0x0000000008006718                ssd1306_SetContrast
+ *fill*         0x000000000800672a        0x2 
  .text.ssd1306_SetDisplayOn
-                0x0000000008007458       0x20 build/ssd1306.o
-                0x0000000008007458                ssd1306_SetDisplayOn
+                0x000000000800672c       0x20 build/ssd1306.o
+                0x000000000800672c                ssd1306_SetDisplayOn
  .text.ssd1306_Init
-                0x0000000008007478       0xc8 build/ssd1306.o
-                0x0000000008007478                ssd1306_Init
+                0x000000000800674c       0xc8 build/ssd1306.o
+                0x000000000800674c                ssd1306_Init
  .text.Reset_Handler
-                0x0000000008007540       0x50 build/startup_stm32f407xx.o
-                0x0000000008007540                Reset_Handler
+                0x0000000008006814       0x50 build/startup_stm32f407xx.o
+                0x0000000008006814                Reset_Handler
  .text.Default_Handler
-                0x0000000008007590        0x2 build/startup_stm32f407xx.o
-                0x0000000008007590                RTC_Alarm_IRQHandler
-                0x0000000008007590                HASH_RNG_IRQHandler
-                0x0000000008007590                EXTI2_IRQHandler
-                0x0000000008007590                TIM8_CC_IRQHandler
-                0x0000000008007590                TIM1_CC_IRQHandler
-                0x0000000008007590                DMA2_Stream5_IRQHandler
-                0x0000000008007590                DMA1_Stream5_IRQHandler
-                0x0000000008007590                PVD_IRQHandler
-                0x0000000008007590                SDIO_IRQHandler
-                0x0000000008007590                TAMP_STAMP_IRQHandler
-                0x0000000008007590                CAN2_RX1_IRQHandler
-                0x0000000008007590                EXTI3_IRQHandler
-                0x0000000008007590                TIM8_TRG_COM_TIM14_IRQHandler
-                0x0000000008007590                TIM1_UP_TIM10_IRQHandler
-                0x0000000008007590                TIM8_UP_TIM13_IRQHandler
-                0x0000000008007590                I2C3_ER_IRQHandler
-                0x0000000008007590                EXTI0_IRQHandler
-                0x0000000008007590                I2C2_EV_IRQHandler
-                0x0000000008007590                DMA1_Stream2_IRQHandler
-                0x0000000008007590                CAN1_RX0_IRQHandler
-                0x0000000008007590                FPU_IRQHandler
-                0x0000000008007590                OTG_HS_WKUP_IRQHandler
-                0x0000000008007590                CAN2_SCE_IRQHandler
-                0x0000000008007590                DMA2_Stream2_IRQHandler
-                0x0000000008007590                SPI1_IRQHandler
-                0x0000000008007590                TIM6_DAC_IRQHandler
-                0x0000000008007590                TIM1_BRK_TIM9_IRQHandler
-                0x0000000008007590                DCMI_IRQHandler
-                0x0000000008007590                CAN2_RX0_IRQHandler
-                0x0000000008007590                DMA2_Stream3_IRQHandler
-                0x0000000008007590                USART6_IRQHandler
-                0x0000000008007590                USART3_IRQHandler
-                0x0000000008007590                CAN1_RX1_IRQHandler
-                0x0000000008007590                UART5_IRQHandler
-                0x0000000008007590                DMA2_Stream0_IRQHandler
-                0x0000000008007590                TIM4_IRQHandler
-                0x0000000008007590                I2C1_EV_IRQHandler
-                0x0000000008007590                DMA1_Stream6_IRQHandler
-                0x0000000008007590                DMA1_Stream1_IRQHandler
-                0x0000000008007590                UART4_IRQHandler
-                0x0000000008007590                TIM3_IRQHandler
-                0x0000000008007590                RCC_IRQHandler
-                0x0000000008007590                TIM8_BRK_TIM12_IRQHandler
-                0x0000000008007590                Default_Handler
-                0x0000000008007590                EXTI15_10_IRQHandler
-                0x0000000008007590                ADC_IRQHandler
-                0x0000000008007590                DMA1_Stream7_IRQHandler
-                0x0000000008007590                TIM7_IRQHandler
-                0x0000000008007590                CAN2_TX_IRQHandler
-                0x0000000008007590                TIM5_IRQHandler
-                0x0000000008007590                DMA2_Stream7_IRQHandler
-                0x0000000008007590                I2C3_EV_IRQHandler
-                0x0000000008007590                EXTI9_5_IRQHandler
-                0x0000000008007590                RTC_WKUP_IRQHandler
-                0x0000000008007590                ETH_WKUP_IRQHandler
-                0x0000000008007590                SPI2_IRQHandler
-                0x0000000008007590                OTG_HS_EP1_IN_IRQHandler
-                0x0000000008007590                DMA1_Stream0_IRQHandler
-                0x0000000008007590                CAN1_TX_IRQHandler
-                0x0000000008007590                EXTI4_IRQHandler
-                0x0000000008007590                FSMC_IRQHandler
-                0x0000000008007590                ETH_IRQHandler
-                0x0000000008007590                OTG_HS_EP1_OUT_IRQHandler
-                0x0000000008007590                WWDG_IRQHandler
-                0x0000000008007590                TIM2_IRQHandler
-                0x0000000008007590                OTG_FS_WKUP_IRQHandler
-                0x0000000008007590                TIM1_TRG_COM_TIM11_IRQHandler
-                0x0000000008007590                OTG_HS_IRQHandler
-                0x0000000008007590                EXTI1_IRQHandler
-                0x0000000008007590                I2C2_ER_IRQHandler
-                0x0000000008007590                DMA2_Stream1_IRQHandler
-                0x0000000008007590                CAN1_SCE_IRQHandler
-                0x0000000008007590                FLASH_IRQHandler
-                0x0000000008007590                DMA2_Stream4_IRQHandler
-                0x0000000008007590                USART1_IRQHandler
-                0x0000000008007590                SPI3_IRQHandler
-                0x0000000008007590                DMA1_Stream4_IRQHandler
-                0x0000000008007590                I2C1_ER_IRQHandler
-                0x0000000008007590                DMA2_Stream6_IRQHandler
-                0x0000000008007590                DMA1_Stream3_IRQHandler
+                0x0000000008006864        0x2 build/startup_stm32f407xx.o
+                0x0000000008006864                RTC_Alarm_IRQHandler
+                0x0000000008006864                HASH_RNG_IRQHandler
+                0x0000000008006864                EXTI2_IRQHandler
+                0x0000000008006864                TIM8_CC_IRQHandler
+                0x0000000008006864                TIM1_CC_IRQHandler
+                0x0000000008006864                DMA2_Stream5_IRQHandler
+                0x0000000008006864                DMA1_Stream5_IRQHandler
+                0x0000000008006864                PVD_IRQHandler
+                0x0000000008006864                SDIO_IRQHandler
+                0x0000000008006864                TAMP_STAMP_IRQHandler
+                0x0000000008006864                CAN2_RX1_IRQHandler
+                0x0000000008006864                EXTI3_IRQHandler
+                0x0000000008006864                TIM8_TRG_COM_TIM14_IRQHandler
+                0x0000000008006864                TIM1_UP_TIM10_IRQHandler
+                0x0000000008006864                TIM8_UP_TIM13_IRQHandler
+                0x0000000008006864                I2C3_ER_IRQHandler
+                0x0000000008006864                EXTI0_IRQHandler
+                0x0000000008006864                I2C2_EV_IRQHandler
+                0x0000000008006864                DMA1_Stream2_IRQHandler
+                0x0000000008006864                CAN1_RX0_IRQHandler
+                0x0000000008006864                FPU_IRQHandler
+                0x0000000008006864                OTG_HS_WKUP_IRQHandler
+                0x0000000008006864                CAN2_SCE_IRQHandler
+                0x0000000008006864                DMA2_Stream2_IRQHandler
+                0x0000000008006864                SPI1_IRQHandler
+                0x0000000008006864                TIM6_DAC_IRQHandler
+                0x0000000008006864                TIM1_BRK_TIM9_IRQHandler
+                0x0000000008006864                DCMI_IRQHandler
+                0x0000000008006864                CAN2_RX0_IRQHandler
+                0x0000000008006864                DMA2_Stream3_IRQHandler
+                0x0000000008006864                USART6_IRQHandler
+                0x0000000008006864                USART3_IRQHandler
+                0x0000000008006864                CAN1_RX1_IRQHandler
+                0x0000000008006864                UART5_IRQHandler
+                0x0000000008006864                DMA2_Stream0_IRQHandler
+                0x0000000008006864                TIM4_IRQHandler
+                0x0000000008006864                I2C1_EV_IRQHandler
+                0x0000000008006864                DMA1_Stream6_IRQHandler
+                0x0000000008006864                DMA1_Stream1_IRQHandler
+                0x0000000008006864                UART4_IRQHandler
+                0x0000000008006864                TIM3_IRQHandler
+                0x0000000008006864                RCC_IRQHandler
+                0x0000000008006864                TIM8_BRK_TIM12_IRQHandler
+                0x0000000008006864                Default_Handler
+                0x0000000008006864                EXTI15_10_IRQHandler
+                0x0000000008006864                ADC_IRQHandler
+                0x0000000008006864                DMA1_Stream7_IRQHandler
+                0x0000000008006864                TIM7_IRQHandler
+                0x0000000008006864                CAN2_TX_IRQHandler
+                0x0000000008006864                TIM5_IRQHandler
+                0x0000000008006864                DMA2_Stream7_IRQHandler
+                0x0000000008006864                I2C3_EV_IRQHandler
+                0x0000000008006864                EXTI9_5_IRQHandler
+                0x0000000008006864                RTC_WKUP_IRQHandler
+                0x0000000008006864                ETH_WKUP_IRQHandler
+                0x0000000008006864                SPI2_IRQHandler
+                0x0000000008006864                OTG_HS_EP1_IN_IRQHandler
+                0x0000000008006864                DMA1_Stream0_IRQHandler
+                0x0000000008006864                CAN1_TX_IRQHandler
+                0x0000000008006864                EXTI4_IRQHandler
+                0x0000000008006864                FSMC_IRQHandler
+                0x0000000008006864                ETH_IRQHandler
+                0x0000000008006864                OTG_HS_EP1_OUT_IRQHandler
+                0x0000000008006864                WWDG_IRQHandler
+                0x0000000008006864                TIM2_IRQHandler
+                0x0000000008006864                OTG_FS_WKUP_IRQHandler
+                0x0000000008006864                TIM1_TRG_COM_TIM11_IRQHandler
+                0x0000000008006864                OTG_HS_IRQHandler
+                0x0000000008006864                EXTI1_IRQHandler
+                0x0000000008006864                I2C2_ER_IRQHandler
+                0x0000000008006864                DMA2_Stream1_IRQHandler
+                0x0000000008006864                CAN1_SCE_IRQHandler
+                0x0000000008006864                FLASH_IRQHandler
+                0x0000000008006864                DMA2_Stream4_IRQHandler
+                0x0000000008006864                USART1_IRQHandler
+                0x0000000008006864                SPI3_IRQHandler
+                0x0000000008006864                DMA1_Stream4_IRQHandler
+                0x0000000008006864                I2C1_ER_IRQHandler
+                0x0000000008006864                DMA2_Stream6_IRQHandler
+                0x0000000008006864                DMA1_Stream3_IRQHandler
  *(.glue_7)
- .glue_7        0x0000000008007592        0x0 linker stubs
+ .glue_7        0x0000000008006866        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0000000008007592        0x0 linker stubs
+ .glue_7t       0x0000000008006866        0x0 linker stubs
  *(.eh_frame)
- *fill*         0x0000000008007592        0x2 
- .eh_frame      0x0000000008007594        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *fill*         0x0000000008006866        0x2 
+ .eh_frame      0x0000000008006868        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x0000000008007594        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0000000008007594                _init
- .init          0x0000000008007598        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x0000000008006868        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0000000008006868                _init
+ .init          0x000000000800686c        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x00000000080075a0        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x00000000080075a0                _fini
- .fini          0x00000000080075a4        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x00000000080075ac                . = ALIGN (0x4)
-                0x00000000080075ac                _etext = .
+ .fini          0x0000000008006874        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0000000008006874                _fini
+ .fini          0x0000000008006878        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0000000008006880                . = ALIGN (0x4)
+                0x0000000008006880                _etext = .
 
-.vfp11_veneer   0x00000000080075ac        0x0
- .vfp11_veneer  0x00000000080075ac        0x0 linker stubs
+.vfp11_veneer   0x0000000008006880        0x0
+ .vfp11_veneer  0x0000000008006880        0x0 linker stubs
 
-.v4_bx          0x00000000080075ac        0x0
- .v4_bx         0x00000000080075ac        0x0 linker stubs
+.v4_bx          0x0000000008006880        0x0
+ .v4_bx         0x0000000008006880        0x0 linker stubs
 
-.iplt           0x00000000080075ac        0x0
- .iplt          0x00000000080075ac        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x0000000008006880        0x0
+ .iplt          0x0000000008006880        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x00000000080075ac      0x808
-                0x00000000080075ac                . = ALIGN (0x4)
+.rodata         0x0000000008006880       0x1c
+                0x0000000008006880                . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
- .rodata.DrawMenu.str1.4
-                0x00000000080075ac        0xd build/main.o
- *fill*         0x00000000080075b9        0x3 
- .rodata.str1.4
-                0x00000000080075bc       0x27 build/main.o
- *fill*         0x00000000080075e3        0x1 
  .rodata.AHBPrescTable
-                0x00000000080075e4       0x10 build/system_stm32f4xx.o
-                0x00000000080075e4                AHBPrescTable
+                0x0000000008006880       0x10 build/system_stm32f4xx.o
+                0x0000000008006880                AHBPrescTable
  .rodata.APBPrescTable
-                0x00000000080075f4        0x8 build/system_stm32f4xx.o
-                0x00000000080075f4                APBPrescTable
+                0x0000000008006890        0x8 build/system_stm32f4xx.o
+                0x0000000008006890                APBPrescTable
  .rodata.str1.4
-                0x00000000080075fc        0x4 build/usbh_cdc.o
- .rodata.Font7x10
-                0x0000000008007600      0x76c build/ssd1306_fonts.o
- .rodata.Font_7x10
-                0x0000000008007d6c        0xc build/ssd1306_fonts.o
-                0x0000000008007d6c                Font_7x10
- .rodata.str1.4
-                0x0000000008007d78       0x13 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- *fill*         0x0000000008007d8b        0x1 
- .rodata.str1.4
-                0x0000000008007d8c       0x25 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
-                0x0000000008007db4                . = ALIGN (0x4)
- *fill*         0x0000000008007db1        0x3 
+                0x0000000008006898        0x4 build/usbh_cdc.o
+                0x000000000800689c                . = ALIGN (0x4)
 
-.ARM.extab      0x0000000008007db4        0x0
-                0x0000000008007db4                . = ALIGN (0x4)
+.ARM.extab      0x000000000800689c        0x0
+                0x000000000800689c                . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x0000000008007db4                . = ALIGN (0x4)
+                0x000000000800689c                . = ALIGN (0x4)
 
-.ARM            0x0000000008007db4        0x8
-                0x0000000008007db4                . = ALIGN (0x4)
-                0x0000000008007db4                __exidx_start = .
+.ARM            0x000000000800689c        0x8
+                0x000000000800689c                . = ALIGN (0x4)
+                0x000000000800689c                __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x0000000008007db4        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
-                0x0000000008007dbc                __exidx_end = .
-                0x0000000008007dbc                . = ALIGN (0x4)
+ .ARM.exidx     0x000000000800689c        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x00000000080068a4                __exidx_end = .
+                0x00000000080068a4                . = ALIGN (0x4)
 
-.preinit_array  0x0000000008007dbc        0x0
-                0x0000000008007dbc                . = ALIGN (0x4)
-                0x0000000008007dbc                PROVIDE (__preinit_array_start = .)
+.preinit_array  0x00000000080068a4        0x0
+                0x00000000080068a4                . = ALIGN (0x4)
+                0x00000000080068a4                PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0000000008007dbc                PROVIDE (__preinit_array_end = .)
-                0x0000000008007dbc                . = ALIGN (0x4)
+                0x00000000080068a4                PROVIDE (__preinit_array_end = .)
+                0x00000000080068a4                . = ALIGN (0x4)
 
-.init_array     0x0000000008007dbc        0x4
-                0x0000000008007dbc                . = ALIGN (0x4)
-                0x0000000008007dbc                PROVIDE (__init_array_start = .)
+.init_array     0x00000000080068a4        0x4
+                0x00000000080068a4                . = ALIGN (0x4)
+                0x00000000080068a4                PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0000000008007dbc        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x0000000008007dc0                PROVIDE (__init_array_end = .)
-                0x0000000008007dc0                . = ALIGN (0x4)
+ .init_array    0x00000000080068a4        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x00000000080068a8                PROVIDE (__init_array_end = .)
+                0x00000000080068a8                . = ALIGN (0x4)
 
-.fini_array     0x0000000008007dc0        0x4
-                0x0000000008007dc0                . = ALIGN (0x4)
-                0x0000000008007dc0                PROVIDE (__fini_array_start = .)
+.fini_array     0x00000000080068a8        0x4
+                0x00000000080068a8                . = ALIGN (0x4)
+                0x00000000080068a8                PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x0000000008007dc0        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x0000000008007dc4                PROVIDE (__fini_array_end = .)
-                0x0000000008007dc4                . = ALIGN (0x4)
-                0x0000000008007dc4                _sidata = LOADADDR (.data)
+ .fini_array    0x00000000080068a8        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x00000000080068ac                PROVIDE (__fini_array_end = .)
+                0x00000000080068ac                . = ALIGN (0x4)
+                0x00000000080068ac                _sidata = LOADADDR (.data)
 
-.rel.dyn        0x0000000008007dc4        0x0
- .rel.iplt      0x0000000008007dc4        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x00000000080068ac        0x0
+ .rel.iplt      0x00000000080068ac        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x0000000020000000       0xa4 load address 0x0000000008007dc4
+.data           0x0000000020000000       0x90 load address 0x00000000080068ac
                 0x0000000020000000                . = ALIGN (0x4)
                 0x0000000020000000                _sdata = .
  *(.data)
  .data          0x0000000020000000       0x64 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
                 0x0000000020000000                _impure_ptr
  *(.data*)
- .data.menuText
-                0x0000000020000064       0x14 build/main.o
-                0x0000000020000064                menuText
  .data.uwTickFreq
-                0x0000000020000078        0x1 build/stm32f4xx_hal.o
-                0x0000000020000078                uwTickFreq
- *fill*         0x0000000020000079        0x3 
+                0x0000000020000064        0x1 build/stm32f4xx_hal.o
+                0x0000000020000064                uwTickFreq
+ *fill*         0x0000000020000065        0x3 
  .data.uwTickPrio
-                0x000000002000007c        0x4 build/stm32f4xx_hal.o
-                0x000000002000007c                uwTickPrio
+                0x0000000020000068        0x4 build/stm32f4xx_hal.o
+                0x0000000020000068                uwTickPrio
  .data.SystemCoreClock
-                0x0000000020000080        0x4 build/system_stm32f4xx.o
-                0x0000000020000080                SystemCoreClock
+                0x000000002000006c        0x4 build/system_stm32f4xx.o
+                0x000000002000006c                SystemCoreClock
  .data.CDC_Class
-                0x0000000020000084       0x20 build/usbh_cdc.o
-                0x0000000020000084                CDC_Class
+                0x0000000020000070       0x20 build/usbh_cdc.o
+                0x0000000020000070                CDC_Class
  *(.RamFunc)
  *(.RamFunc*)
-                0x00000000200000a4                . = ALIGN (0x4)
-                0x00000000200000a4                _edata = .
-                0x0000000008007e68                _siccmram = LOADADDR (.ccmram)
+                0x0000000020000090                . = ALIGN (0x4)
+                0x0000000020000090                _edata = .
+                0x000000000800693c                _siccmram = LOADADDR (.ccmram)
 
 .tm_clone_table
-                0x00000000200000a4        0x0 load address 0x0000000008007e68
+                0x0000000020000090        0x0 load address 0x000000000800693c
  .tm_clone_table
-                0x00000000200000a4        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x0000000020000090        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .tm_clone_table
-                0x00000000200000a4        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+                0x0000000020000090        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
 
-.igot.plt       0x00000000200000a4        0x0 load address 0x0000000008007e68
- .igot.plt      0x00000000200000a4        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.igot.plt       0x0000000020000090        0x0 load address 0x000000000800693c
+ .igot.plt      0x0000000020000090        0x0 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x0000000010000000        0x0 load address 0x0000000008007e68
+.ccmram         0x0000000010000000        0x0 load address 0x000000000800693c
                 0x0000000010000000                . = ALIGN (0x4)
                 0x0000000010000000                _sccmram = .
  *(.ccmram)
@@ -2468,81 +2534,83 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
                 0x0000000010000000                _eccmram = .
                 0x0000000010000000                . = ALIGN (0x4)
 
-.bss            0x00000000200000a4      0xbd0
-                0x00000000200000a4                _sbss = .
-                0x00000000200000a4                __bss_start__ = _sbss
+.bss            0x0000000020000090      0xbd0
+                0x0000000020000090                _sbss = .
+                0x0000000020000090                __bss_start__ = _sbss
  *(.bss)
- .bss           0x00000000200000a4       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
- .bss           0x00000000200000c0        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
-                0x00000000200000c0                __malloc_free_list
-                0x00000000200000c4                __malloc_sbrk_start
- .bss           0x00000000200000c8        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
-                0x00000000200000c8                errno
+ .bss           0x0000000020000090       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss           0x00000000200000ac        0x8 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+                0x00000000200000ac                __malloc_free_list
+                0x00000000200000b0                __malloc_sbrk_start
+ .bss           0x00000000200000b4        0x4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+                0x00000000200000b4                errno
  *(.bss*)
  .bss.buttonPressed
-                0x00000000200000cc        0x1 build/main.o
-                0x00000000200000cc                buttonPressed
+                0x00000000200000b8        0x1 build/main.o
+                0x00000000200000b8                buttonPressed
  .bss.encoderDir
-                0x00000000200000cd        0x1 build/main.o
-                0x00000000200000cd                encoderDir
- .bss.lastCLK   0x00000000200000ce        0x1 build/main.o
-                0x00000000200000ce                lastCLK
+                0x00000000200000b9        0x1 build/main.o
+                0x00000000200000b9                encoderDir
+ .bss.lastCLK   0x00000000200000ba        0x1 build/main.o
+                0x00000000200000ba                lastCLK
  .bss.menuActive
-                0x00000000200000cf        0x1 build/main.o
-                0x00000000200000cf                menuActive
+                0x00000000200000bb        0x1 build/main.o
+                0x00000000200000bb                menuActive
  .bss.menuIndex
-                0x00000000200000d0        0x1 build/main.o
-                0x00000000200000d0                menuIndex
- *fill*         0x00000000200000d1        0x3 
+                0x00000000200000bc        0x1 build/main.o
+                0x00000000200000bc                menuIndex
+ .bss.menuUpdate
+                0x00000000200000bd        0x1 build/main.o
+                0x00000000200000bd                menuUpdate
+ *fill*         0x00000000200000be        0x2 
  .bss.rainbow_offset
-                0x00000000200000d4        0x4 build/main.o
-                0x00000000200000d4                rainbow_offset
+                0x00000000200000c0        0x4 build/main.o
+                0x00000000200000c0                rainbow_offset
  .bss.ws2812_buffer
-                0x00000000200000d8       0x92 build/main.o
-                0x00000000200000d8                ws2812_buffer
- *fill*         0x000000002000016a        0x2 
- .bss.hi2c1     0x000000002000016c       0x54 build/i2c.o
-                0x000000002000016c                hi2c1
- .bss.hi2s3     0x00000000200001c0       0x48 build/i2s.o
-                0x00000000200001c0                hi2s3
- .bss.hspi1     0x0000000020000208       0x58 build/spi.o
-                0x0000000020000208                hspi1
- .bss.huart2    0x0000000020000260       0x48 build/usart.o
-                0x0000000020000260                huart2
+                0x00000000200000c4       0x92 build/main.o
+                0x00000000200000c4                ws2812_buffer
+ *fill*         0x0000000020000156        0x2 
+ .bss.hi2c1     0x0000000020000158       0x54 build/i2c.o
+                0x0000000020000158                hi2c1
+ .bss.hi2s3     0x00000000200001ac       0x48 build/i2s.o
+                0x00000000200001ac                hi2s3
+ .bss.hspi1     0x00000000200001f4       0x58 build/spi.o
+                0x00000000200001f4                hspi1
+ .bss.huart2    0x000000002000024c       0x48 build/usart.o
+                0x000000002000024c                huart2
  .bss.hhcd_USB_OTG_FS
-                0x00000000200002a8      0x3e0 build/usbh_conf.o
-                0x00000000200002a8                hhcd_USB_OTG_FS
+                0x0000000020000294      0x3e0 build/usbh_conf.o
+                0x0000000020000294                hhcd_USB_OTG_FS
  .bss.Appli_state
-                0x0000000020000688        0x1 build/usb_host.o
-                0x0000000020000688                Appli_state
- *fill*         0x0000000020000689        0x3 
+                0x0000000020000674        0x1 build/usb_host.o
+                0x0000000020000674                Appli_state
+ *fill*         0x0000000020000675        0x3 
  .bss.hUsbHostFS
-                0x000000002000068c      0x3d8 build/usb_host.o
-                0x000000002000068c                hUsbHostFS
- .bss.uwTick    0x0000000020000a64        0x4 build/stm32f4xx_hal.o
-                0x0000000020000a64                uwTick
+                0x0000000020000678      0x3d8 build/usb_host.o
+                0x0000000020000678                hUsbHostFS
+ .bss.uwTick    0x0000000020000a50        0x4 build/stm32f4xx_hal.o
+                0x0000000020000a50                uwTick
  .bss.__sbrk_heap_end
-                0x0000000020000a68        0x4 build/sysmem.o
- .bss.SSD1306   0x0000000020000a6c        0x6 build/ssd1306.o
- *fill*         0x0000000020000a72        0x2 
+                0x0000000020000a54        0x4 build/sysmem.o
+ .bss.SSD1306   0x0000000020000a58        0x6 build/ssd1306.o
+ *fill*         0x0000000020000a5e        0x2 
  .bss.SSD1306_Buffer
-                0x0000000020000a74      0x200 build/ssd1306.o
+                0x0000000020000a60      0x200 build/ssd1306.o
  *(COMMON)
-                0x0000000020000c74                . = ALIGN (0x4)
-                0x0000000020000c74                _ebss = .
-                0x0000000020000c74                __bss_end__ = _ebss
+                0x0000000020000c60                . = ALIGN (0x4)
+                0x0000000020000c60                _ebss = .
+                0x0000000020000c60                __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x0000000020000c74      0x604
-                0x0000000020000c78                . = ALIGN (0x8)
- *fill*         0x0000000020000c74        0x4 
+                0x0000000020000c60      0x600
+                0x0000000020000c60                . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
-                0x0000000020000c78                PROVIDE (_end = .)
-                0x0000000020000e78                . = (. + _Min_Heap_Size)
- *fill*         0x0000000020000c78      0x200 
-                0x0000000020001278                . = (. + _Min_Stack_Size)
- *fill*         0x0000000020000e78      0x400 
-                0x0000000020001278                . = ALIGN (0x8)
+                0x0000000020000c60                PROVIDE (_end = .)
+                0x0000000020000e60                . = (. + _Min_Heap_Size)
+ *fill*         0x0000000020000c60      0x200 
+                0x0000000020001260                . = (. + _Min_Stack_Size)
+ *fill*         0x0000000020000e60      0x400 
+                0x0000000020001260                . = ALIGN (0x8)
 
 /DISCARD/
  libc.a(*)
@@ -2623,55 +2691,37 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .ARM.attributes
                 0x000000000000066a       0x34 build/ssd1306.o
  .ARM.attributes
-                0x000000000000069e       0x39 build/ssd1306_fonts.o
+                0x000000000000069e       0x21 build/startup_stm32f407xx.o
  .ARM.attributes
-                0x00000000000006d7       0x21 build/startup_stm32f407xx.o
+                0x00000000000006bf       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
  .ARM.attributes
-                0x00000000000006f8       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
+                0x00000000000006f3       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
  .ARM.attributes
-                0x000000000000072c       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
+                0x0000000000000725       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
  .ARM.attributes
-                0x000000000000075e       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
+                0x0000000000000759       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
  .ARM.attributes
-                0x0000000000000792       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+                0x000000000000078d       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
  .ARM.attributes
-                0x00000000000007c6       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+                0x00000000000007c1       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
  .ARM.attributes
-                0x00000000000007e2       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
+                0x00000000000007f5       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
  .ARM.attributes
-                0x0000000000000816       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
+                0x0000000000000829       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
  .ARM.attributes
-                0x000000000000084a       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+                0x000000000000085d       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
  .ARM.attributes
-                0x000000000000087e       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+                0x0000000000000891       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
  .ARM.attributes
-                0x00000000000008b2       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+                0x00000000000008c5       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
  .ARM.attributes
-                0x00000000000008e6       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+                0x00000000000008e3       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
  .ARM.attributes
-                0x000000000000091a       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
+                0x0000000000000917       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
  .ARM.attributes
-                0x000000000000094e       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
+                0x0000000000000935       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
  .ARM.attributes
-                0x0000000000000982       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .ARM.attributes
-                0x00000000000009b6       0x1c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
- .ARM.attributes
-                0x00000000000009d2       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .ARM.attributes
-                0x0000000000000a06       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .ARM.attributes
-                0x0000000000000a3a       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
- .ARM.attributes
-                0x0000000000000a6e       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
- .ARM.attributes
-                0x0000000000000a8c       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
- .ARM.attributes
-                0x0000000000000ac0       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
- .ARM.attributes
-                0x0000000000000ade       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
- .ARM.attributes
-                0x0000000000000b10       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0000000000000967       0x1e /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
 
 .comment        0x0000000000000000       0x33
  .comment       0x0000000000000000       0x33 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -2707,7 +2757,6 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .comment       0x0000000000000033       0x34 build/usbh_cdc.o
  .comment       0x0000000000000033       0x34 build/sysmem.o
  .comment       0x0000000000000033       0x34 build/ssd1306.o
- .comment       0x0000000000000033       0x34 build/ssd1306_fonts.o
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
@@ -2716,74 +2765,59 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
- .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
- .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
  .comment       0x0000000000000033       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
 
-.debug_info     0x0000000000000000    0x2ddad
- .debug_info    0x0000000000000000     0x18b2 build/main.o
- .debug_info    0x00000000000018b2      0x605 build/gpio.o
- .debug_info    0x0000000000001eb7      0xb2a build/i2c.o
- .debug_info    0x00000000000029e1      0xbd2 build/i2s.o
- .debug_info    0x00000000000035b3      0xafe build/spi.o
- .debug_info    0x00000000000040b1      0xd54 build/usart.o
- .debug_info    0x0000000000004e05      0xcf0 build/stm32f4xx_it.o
- .debug_info    0x0000000000005af5      0x305 build/stm32f4xx_hal_msp.o
- .debug_info    0x0000000000005dfa     0x219b build/usbh_conf.o
- .debug_info    0x0000000000007f95      0xba3 build/usb_host.o
- .debug_info    0x0000000000008b38     0x19b1 build/stm32f4xx_hal_hcd.o
- .debug_info    0x000000000000a4e9     0x21f1 build/stm32f4xx_ll_usb.o
- .debug_info    0x000000000000c6da      0xbcc build/stm32f4xx_hal_rcc.o
- .debug_info    0x000000000000d2a6      0x6e0 build/stm32f4xx_hal_rcc_ex.o
- .debug_info    0x000000000000d986      0x824 build/stm32f4xx_hal_gpio.o
- .debug_info    0x000000000000e1aa      0xbb9 build/stm32f4xx_hal_dma.o
- .debug_info    0x000000000000ed63     0x11a2 build/stm32f4xx_hal_cortex.o
- .debug_info    0x000000000000ff05      0xac3 build/stm32f4xx_hal.o
- .debug_info    0x00000000000109c8     0x3b6b build/stm32f4xx_hal_i2c.o
- .debug_info    0x0000000000014533     0x12ae build/stm32f4xx_hal_i2s.o
- .debug_info    0x00000000000157e1      0xe7e build/stm32f4xx_hal_i2s_ex.o
- .debug_info    0x000000000001665f     0x1f05 build/stm32f4xx_hal_spi.o
- .debug_info    0x0000000000018564     0x4316 build/stm32f4xx_hal_uart.o
- .debug_info    0x000000000001c87a      0x59b build/system_stm32f4xx.o
- .debug_info    0x000000000001ce15     0x16c9 build/usbh_core.o
- .debug_info    0x000000000001e4de     0x1584 build/usbh_ctlreq.o
- .debug_info    0x000000000001fa62     0x1016 build/usbh_ioreq.o
- .debug_info    0x0000000000020a78      0xc60 build/usbh_pipes.o
- .debug_info    0x00000000000216d8     0x1991 build/usbh_cdc.o
- .debug_info    0x0000000000023069      0x16d build/sysmem.o
- .debug_info    0x00000000000231d6     0x1de2 build/ssd1306.o
- .debug_info    0x0000000000024fb8      0x2c3 build/ssd1306_fonts.o
- .debug_info    0x000000000002527b       0x22 build/startup_stm32f407xx.o
- .debug_info    0x000000000002529d      0x7ae /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
- .debug_info    0x0000000000025a4b      0x863 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
- .debug_info    0x00000000000262ae      0x11a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
- .debug_info    0x00000000000263c8      0x832 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
- .debug_info    0x0000000000026bfa       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
- .debug_info    0x0000000000026c20      0x137 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
- .debug_info    0x0000000000026d57      0x903 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
- .debug_info    0x000000000002765a      0xa0c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
- .debug_info    0x0000000000028066      0x828 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
- .debug_info    0x000000000002888e      0x926 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
- .debug_info    0x00000000000291b4      0x7dc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
- .debug_info    0x0000000000029990     0x10d5 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .debug_info    0x000000000002aa65      0xe9e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_info    0x000000000002b903      0xa7e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .debug_info    0x000000000002c381       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
- .debug_info    0x000000000002c3a7      0x152 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .debug_info    0x000000000002c4f9      0x911 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .debug_info    0x000000000002ce0a      0x840 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
- .debug_info    0x000000000002d64a       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
- .debug_info    0x000000000002d670      0x717 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
- .debug_info    0x000000000002dd87       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+.debug_info     0x0000000000000000    0x29f5e
+ .debug_info    0x0000000000000000     0x18ae build/main.o
+ .debug_info    0x00000000000018ae      0x605 build/gpio.o
+ .debug_info    0x0000000000001eb3      0xb2a build/i2c.o
+ .debug_info    0x00000000000029dd      0xbd2 build/i2s.o
+ .debug_info    0x00000000000035af      0xafe build/spi.o
+ .debug_info    0x00000000000040ad      0xd54 build/usart.o
+ .debug_info    0x0000000000004e01      0xcf0 build/stm32f4xx_it.o
+ .debug_info    0x0000000000005af1      0x305 build/stm32f4xx_hal_msp.o
+ .debug_info    0x0000000000005df6     0x219b build/usbh_conf.o
+ .debug_info    0x0000000000007f91      0xba3 build/usb_host.o
+ .debug_info    0x0000000000008b34     0x19b1 build/stm32f4xx_hal_hcd.o
+ .debug_info    0x000000000000a4e5     0x21f1 build/stm32f4xx_ll_usb.o
+ .debug_info    0x000000000000c6d6      0xbcc build/stm32f4xx_hal_rcc.o
+ .debug_info    0x000000000000d2a2      0x6e0 build/stm32f4xx_hal_rcc_ex.o
+ .debug_info    0x000000000000d982      0x824 build/stm32f4xx_hal_gpio.o
+ .debug_info    0x000000000000e1a6      0xbb9 build/stm32f4xx_hal_dma.o
+ .debug_info    0x000000000000ed5f     0x11a2 build/stm32f4xx_hal_cortex.o
+ .debug_info    0x000000000000ff01      0xac3 build/stm32f4xx_hal.o
+ .debug_info    0x00000000000109c4     0x3b6b build/stm32f4xx_hal_i2c.o
+ .debug_info    0x000000000001452f     0x12ae build/stm32f4xx_hal_i2s.o
+ .debug_info    0x00000000000157dd      0xe7e build/stm32f4xx_hal_i2s_ex.o
+ .debug_info    0x000000000001665b     0x1f05 build/stm32f4xx_hal_spi.o
+ .debug_info    0x0000000000018560     0x4316 build/stm32f4xx_hal_uart.o
+ .debug_info    0x000000000001c876      0x59b build/system_stm32f4xx.o
+ .debug_info    0x000000000001ce11     0x16c9 build/usbh_core.o
+ .debug_info    0x000000000001e4da     0x1584 build/usbh_ctlreq.o
+ .debug_info    0x000000000001fa5e     0x1016 build/usbh_ioreq.o
+ .debug_info    0x0000000000020a74      0xc60 build/usbh_pipes.o
+ .debug_info    0x00000000000216d4     0x1991 build/usbh_cdc.o
+ .debug_info    0x0000000000023065      0x16d build/sysmem.o
+ .debug_info    0x00000000000231d2     0x1de2 build/ssd1306.o
+ .debug_info    0x0000000000024fb4       0x22 build/startup_stm32f407xx.o
+ .debug_info    0x0000000000024fd6      0x7ae /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
+ .debug_info    0x0000000000025784      0x863 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
+ .debug_info    0x0000000000025fe7      0x11a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
+ .debug_info    0x0000000000026101      0x832 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+ .debug_info    0x0000000000026933      0x137 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
+ .debug_info    0x0000000000026a6a      0x903 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
+ .debug_info    0x000000000002736d      0xa0c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+ .debug_info    0x0000000000027d79      0x828 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+ .debug_info    0x00000000000285a1      0x7dc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+ .debug_info    0x0000000000028d7d      0xa7e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+ .debug_info    0x00000000000297fb       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x0000000000029821      0x717 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_info    0x0000000000029f38       0x26 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
 
-.debug_abbrev   0x0000000000000000     0x69df
+.debug_abbrev   0x0000000000000000     0x5d93
  .debug_abbrev  0x0000000000000000      0x31f build/main.o
  .debug_abbrev  0x000000000000031f      0x151 build/gpio.o
  .debug_abbrev  0x0000000000000470      0x1d7 build/i2c.o
@@ -2815,31 +2849,22 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .debug_abbrev  0x000000000000438c      0x367 build/usbh_cdc.o
  .debug_abbrev  0x00000000000046f3       0xea build/sysmem.o
  .debug_abbrev  0x00000000000047dd      0x3b2 build/ssd1306.o
- .debug_abbrev  0x0000000000004b8f       0xc4 build/ssd1306_fonts.o
- .debug_abbrev  0x0000000000004c53       0x12 build/startup_stm32f407xx.o
- .debug_abbrev  0x0000000000004c65      0x157 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
- .debug_abbrev  0x0000000000004dbc      0x151 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
- .debug_abbrev  0x0000000000004f0d       0xcc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
- .debug_abbrev  0x0000000000004fd9      0x1b6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
- .debug_abbrev  0x000000000000518f       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
- .debug_abbrev  0x00000000000051a3       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
- .debug_abbrev  0x0000000000005257      0x235 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
- .debug_abbrev  0x000000000000548c      0x290 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
- .debug_abbrev  0x000000000000571c      0x1d6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
- .debug_abbrev  0x00000000000058f2      0x213 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
- .debug_abbrev  0x0000000000005b05      0x189 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
- .debug_abbrev  0x0000000000005c8e      0x2ca /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .debug_abbrev  0x0000000000005f58      0x25c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_abbrev  0x00000000000061b4      0x265 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .debug_abbrev  0x0000000000006419       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
- .debug_abbrev  0x000000000000642d       0xc0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .debug_abbrev  0x00000000000064ed      0x1d6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .debug_abbrev  0x00000000000066c3      0x191 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
- .debug_abbrev  0x0000000000006854       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
- .debug_abbrev  0x0000000000006868      0x163 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
- .debug_abbrev  0x00000000000069cb       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x0000000000004b8f       0x12 build/startup_stm32f407xx.o
+ .debug_abbrev  0x0000000000004ba1      0x157 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
+ .debug_abbrev  0x0000000000004cf8      0x151 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
+ .debug_abbrev  0x0000000000004e49       0xcc /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
+ .debug_abbrev  0x0000000000004f15      0x1b6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+ .debug_abbrev  0x00000000000050cb       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
+ .debug_abbrev  0x000000000000517f      0x235 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
+ .debug_abbrev  0x00000000000053b4      0x290 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+ .debug_abbrev  0x0000000000005644      0x1d6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+ .debug_abbrev  0x000000000000581a      0x189 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+ .debug_abbrev  0x00000000000059a3      0x265 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+ .debug_abbrev  0x0000000000005c08       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x0000000000005c1c      0x163 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x0000000000005d7f       0x14 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
 
-.debug_loc      0x0000000000000000    0x1cef6
+.debug_loc      0x0000000000000000    0x1bb2c
  .debug_loc     0x0000000000000000      0x515 build/main.o
  .debug_loc     0x0000000000000515       0x39 build/gpio.o
  .debug_loc     0x000000000000054e       0xeb build/i2c.o
@@ -2877,16 +2902,10 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .debug_loc     0x000000000001a314      0x203 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
  .debug_loc     0x000000000001a517      0x3cd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
  .debug_loc     0x000000000001a8e4       0x6c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
- .debug_loc     0x000000000001a950       0xb7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
- .debug_loc     0x000000000001aa07      0x82e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .debug_loc     0x000000000001b235      0x5dd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_loc     0x000000000001b812      0x1cd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .debug_loc     0x000000000001b9df      0x34f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .debug_loc     0x000000000001bd2e      0x133 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .debug_loc     0x000000000001be61       0x86 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
- .debug_loc     0x000000000001bee7     0x100f /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_loc     0x000000000001a950      0x1cd /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+ .debug_loc     0x000000000001ab1d     0x100f /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
 
-.debug_aranges  0x0000000000000000     0x17c0
+.debug_aranges  0x0000000000000000     0x16a8
  .debug_aranges
                 0x0000000000000000       0x70 build/main.o
  .debug_aranges
@@ -2950,53 +2969,35 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .debug_aranges
                 0x0000000000001400       0xe8 build/ssd1306.o
  .debug_aranges
-                0x00000000000014e8       0x18 build/ssd1306_fonts.o
+                0x00000000000014e8       0x28 build/startup_stm32f407xx.o
  .debug_aranges
-                0x0000000000001500       0x28 build/startup_stm32f407xx.o
+                0x0000000000001510       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
  .debug_aranges
-                0x0000000000001528       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
+                0x0000000000001530       0x18 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
  .debug_aranges
-                0x0000000000001548       0x18 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
+                0x0000000000001548       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
  .debug_aranges
-                0x0000000000001560       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
+                0x0000000000001568       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
  .debug_aranges
-                0x0000000000001580       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+                0x0000000000001588       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
  .debug_aranges
-                0x00000000000015a0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
+                0x00000000000015a8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
  .debug_aranges
-                0x00000000000015c0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
+                0x00000000000015c8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
  .debug_aranges
-                0x00000000000015e0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
+                0x00000000000015e8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
  .debug_aranges
-                0x0000000000001600       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+                0x0000000000001608       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
  .debug_aranges
-                0x0000000000001620       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+                0x0000000000001628       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
  .debug_aranges
-                0x0000000000001640       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
+                0x0000000000001648       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
  .debug_aranges
-                0x0000000000001660       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+                0x0000000000001668       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
  .debug_aranges
-                0x0000000000001680       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .debug_aranges
-                0x00000000000016a0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_aranges
-                0x00000000000016c0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .debug_aranges
-                0x00000000000016e0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
- .debug_aranges
-                0x0000000000001700       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .debug_aranges
-                0x0000000000001720       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .debug_aranges
-                0x0000000000001740       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
- .debug_aranges
-                0x0000000000001760       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
- .debug_aranges
-                0x0000000000001780       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
- .debug_aranges
-                0x00000000000017a0       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                0x0000000000001688       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
 
-.debug_ranges   0x0000000000000000     0x16b8
+.debug_ranges   0x0000000000000000     0x15d8
  .debug_ranges  0x0000000000000000       0x78 build/main.o
  .debug_ranges  0x0000000000000078       0x10 build/gpio.o
  .debug_ranges  0x0000000000000088       0x20 build/i2c.o
@@ -3031,176 +3032,147 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .debug_ranges  0x0000000000001478       0x20 build/startup_stm32f407xx.o
  .debug_ranges  0x0000000000001498       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
  .debug_ranges  0x00000000000014b8       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
- .debug_ranges  0x00000000000014f0       0x40 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .debug_ranges  0x0000000000001530       0xa0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_ranges  0x00000000000015d0       0xe8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_ranges  0x00000000000014f0       0xe8 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
 
-.debug_line     0x0000000000000000    0x1ccee
- .debug_line    0x0000000000000000      0x789 build/main.o
- .debug_line    0x0000000000000789      0x230 build/gpio.o
- .debug_line    0x00000000000009b9      0x23d build/i2c.o
- .debug_line    0x0000000000000bf6      0x2c3 build/i2s.o
- .debug_line    0x0000000000000eb9      0x250 build/spi.o
- .debug_line    0x0000000000001109      0x25d build/usart.o
- .debug_line    0x0000000000001366      0x28f build/stm32f4xx_it.o
- .debug_line    0x00000000000015f5      0x10d build/stm32f4xx_hal_msp.o
- .debug_line    0x0000000000001702      0x664 build/usbh_conf.o
- .debug_line    0x0000000000001d66      0x1b6 build/usb_host.o
- .debug_line    0x0000000000001f1c     0x148d build/stm32f4xx_hal_hcd.o
- .debug_line    0x00000000000033a9     0x1f03 build/stm32f4xx_ll_usb.o
- .debug_line    0x00000000000052ac      0xac0 build/stm32f4xx_hal_rcc.o
- .debug_line    0x0000000000005d6c      0x560 build/stm32f4xx_hal_rcc_ex.o
- .debug_line    0x00000000000062cc      0x658 build/stm32f4xx_hal_gpio.o
- .debug_line    0x0000000000006924      0xd9c build/stm32f4xx_hal_dma.o
- .debug_line    0x00000000000076c0      0x723 build/stm32f4xx_hal_cortex.o
- .debug_line    0x0000000000007de3      0x4dc build/stm32f4xx_hal.o
- .debug_line    0x00000000000082bf     0x53e6 build/stm32f4xx_hal_i2c.o
- .debug_line    0x000000000000d6a5     0x13b8 build/stm32f4xx_hal_i2s.o
- .debug_line    0x000000000000ea5d     0x1068 build/stm32f4xx_hal_i2s_ex.o
- .debug_line    0x000000000000fac5     0x260d build/stm32f4xx_hal_spi.o
- .debug_line    0x00000000000120d2     0x4271 build/stm32f4xx_hal_uart.o
- .debug_line    0x0000000000016343      0x1c7 build/system_stm32f4xx.o
- .debug_line    0x000000000001650a      0xd8c build/usbh_core.o
- .debug_line    0x0000000000017296      0xd58 build/usbh_ctlreq.o
- .debug_line    0x0000000000017fee      0x273 build/usbh_ioreq.o
- .debug_line    0x0000000000018261      0x208 build/usbh_pipes.o
- .debug_line    0x0000000000018469      0x96a build/usbh_cdc.o
- .debug_line    0x0000000000018dd3       0xf9 build/sysmem.o
- .debug_line    0x0000000000018ecc      0xd43 build/ssd1306.o
- .debug_line    0x0000000000019c0f       0x98 build/ssd1306_fonts.o
- .debug_line    0x0000000000019ca7       0x76 build/startup_stm32f407xx.o
- .debug_line    0x0000000000019d1d      0x109 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
- .debug_line    0x0000000000019e26       0xe4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
- .debug_line    0x0000000000019f0a      0x138 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
- .debug_line    0x000000000001a042      0x15f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
- .debug_line    0x000000000001a1a1       0xbe /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
- .debug_line    0x000000000001a25f      0x1bf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
- .debug_line    0x000000000001a41e      0x2ca /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
- .debug_line    0x000000000001a6e8      0x2d0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
- .debug_line    0x000000000001a9b8      0x183 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
- .debug_line    0x000000000001ab3b      0x209 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
- .debug_line    0x000000000001ad44      0x13e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
- .debug_line    0x000000000001ae82      0x83a /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .debug_line    0x000000000001b6bc      0x746 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_line    0x000000000001be02      0x2c7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .debug_line    0x000000000001c0c9       0xa4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
- .debug_line    0x000000000001c16d      0x1ee /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .debug_line    0x000000000001c35b      0x1c5 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .debug_line    0x000000000001c520      0x160 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
- .debug_line    0x000000000001c680       0x60 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
- .debug_line    0x000000000001c6e0      0x5ae /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
- .debug_line    0x000000000001cc8e       0x60 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+.debug_line     0x0000000000000000    0x1b46b
+ .debug_line    0x0000000000000000      0x79c build/main.o
+ .debug_line    0x000000000000079c      0x230 build/gpio.o
+ .debug_line    0x00000000000009cc      0x23d build/i2c.o
+ .debug_line    0x0000000000000c09      0x2c3 build/i2s.o
+ .debug_line    0x0000000000000ecc      0x250 build/spi.o
+ .debug_line    0x000000000000111c      0x25d build/usart.o
+ .debug_line    0x0000000000001379      0x28f build/stm32f4xx_it.o
+ .debug_line    0x0000000000001608      0x10d build/stm32f4xx_hal_msp.o
+ .debug_line    0x0000000000001715      0x664 build/usbh_conf.o
+ .debug_line    0x0000000000001d79      0x1b6 build/usb_host.o
+ .debug_line    0x0000000000001f2f     0x148d build/stm32f4xx_hal_hcd.o
+ .debug_line    0x00000000000033bc     0x1f03 build/stm32f4xx_ll_usb.o
+ .debug_line    0x00000000000052bf      0xac0 build/stm32f4xx_hal_rcc.o
+ .debug_line    0x0000000000005d7f      0x560 build/stm32f4xx_hal_rcc_ex.o
+ .debug_line    0x00000000000062df      0x658 build/stm32f4xx_hal_gpio.o
+ .debug_line    0x0000000000006937      0xd9c build/stm32f4xx_hal_dma.o
+ .debug_line    0x00000000000076d3      0x723 build/stm32f4xx_hal_cortex.o
+ .debug_line    0x0000000000007df6      0x4dc build/stm32f4xx_hal.o
+ .debug_line    0x00000000000082d2     0x53e6 build/stm32f4xx_hal_i2c.o
+ .debug_line    0x000000000000d6b8     0x13b8 build/stm32f4xx_hal_i2s.o
+ .debug_line    0x000000000000ea70     0x1068 build/stm32f4xx_hal_i2s_ex.o
+ .debug_line    0x000000000000fad8     0x260d build/stm32f4xx_hal_spi.o
+ .debug_line    0x00000000000120e5     0x4271 build/stm32f4xx_hal_uart.o
+ .debug_line    0x0000000000016356      0x1c7 build/system_stm32f4xx.o
+ .debug_line    0x000000000001651d      0xd8c build/usbh_core.o
+ .debug_line    0x00000000000172a9      0xd58 build/usbh_ctlreq.o
+ .debug_line    0x0000000000018001      0x273 build/usbh_ioreq.o
+ .debug_line    0x0000000000018274      0x208 build/usbh_pipes.o
+ .debug_line    0x000000000001847c      0x96a build/usbh_cdc.o
+ .debug_line    0x0000000000018de6       0xf9 build/sysmem.o
+ .debug_line    0x0000000000018edf      0xd43 build/ssd1306.o
+ .debug_line    0x0000000000019c22       0x76 build/startup_stm32f407xx.o
+ .debug_line    0x0000000000019c98      0x109 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
+ .debug_line    0x0000000000019da1       0xe4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
+ .debug_line    0x0000000000019e85      0x138 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
+ .debug_line    0x0000000000019fbd      0x15f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+ .debug_line    0x000000000001a11c      0x1bf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
+ .debug_line    0x000000000001a2db      0x2ca /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
+ .debug_line    0x000000000001a5a5      0x2d0 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+ .debug_line    0x000000000001a875      0x183 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+ .debug_line    0x000000000001a9f8      0x13e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+ .debug_line    0x000000000001ab36      0x2c7 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+ .debug_line    0x000000000001adfd       0x60 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x000000000001ae5d      0x5ae /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_line    0x000000000001b40b       0x60 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
 
-.debug_str      0x0000000000000000     0x7c52
- .debug_str     0x0000000000000000      0xcbb build/main.o
-                                        0xdc6 (size before relaxing)
- .debug_str     0x0000000000000cbb       0x60 build/gpio.o
+.debug_str      0x0000000000000000     0x7697
+ .debug_str     0x0000000000000000      0xcc6 build/main.o
+                                        0xdd1 (size before relaxing)
+ .debug_str     0x0000000000000cc6       0x60 build/gpio.o
                                         0x33a (size before relaxing)
- .debug_str     0x0000000000000d1b       0x58 build/i2c.o
+ .debug_str     0x0000000000000d26       0x58 build/i2c.o
                                         0x854 (size before relaxing)
- .debug_str     0x0000000000000d73      0x21c build/i2s.o
+ .debug_str     0x0000000000000d7e      0x21c build/i2s.o
                                         0x83c (size before relaxing)
- .debug_str     0x0000000000000f8f       0x48 build/spi.o
+ .debug_str     0x0000000000000f9a       0x48 build/spi.o
                                         0x7b1 (size before relaxing)
- .debug_str     0x0000000000000fd7      0x70b build/usart.o
+ .debug_str     0x0000000000000fe2      0x70b build/usart.o
                                         0xd0a (size before relaxing)
- .debug_str     0x00000000000016e2      0x4c4 build/stm32f4xx_it.o
+ .debug_str     0x00000000000016ed      0x4c4 build/stm32f4xx_it.o
                                         0xae4 (size before relaxing)
- .debug_str     0x0000000000001ba6       0x46 build/stm32f4xx_hal_msp.o
+ .debug_str     0x0000000000001bb1       0x46 build/stm32f4xx_hal_msp.o
                                         0x2a9 (size before relaxing)
- .debug_str     0x0000000000001bec      0xc43 build/usbh_conf.o
+ .debug_str     0x0000000000001bf7      0xc43 build/usbh_conf.o
                                        0x19a1 (size before relaxing)
- .debug_str     0x000000000000282f       0xde build/usb_host.o
+ .debug_str     0x000000000000283a       0xde build/usb_host.o
                                         0xa7c (size before relaxing)
- .debug_str     0x000000000000290d      0x3c5 build/stm32f4xx_hal_hcd.o
+ .debug_str     0x0000000000002918      0x3c5 build/stm32f4xx_hal_hcd.o
                                         0xbf5 (size before relaxing)
- .debug_str     0x0000000000002cd2      0x52f build/stm32f4xx_ll_usb.o
+ .debug_str     0x0000000000002cdd      0x52f build/stm32f4xx_ll_usb.o
                                         0xcea (size before relaxing)
- .debug_str     0x0000000000003201      0x223 build/stm32f4xx_hal_rcc.o
+ .debug_str     0x000000000000320c      0x223 build/stm32f4xx_hal_rcc.o
                                         0x6b7 (size before relaxing)
- .debug_str     0x0000000000003424       0xf6 build/stm32f4xx_hal_rcc_ex.o
+ .debug_str     0x000000000000342f       0xf6 build/stm32f4xx_hal_rcc_ex.o
                                         0x48e (size before relaxing)
- .debug_str     0x000000000000351a      0x114 build/stm32f4xx_hal_gpio.o
+ .debug_str     0x0000000000003525      0x114 build/stm32f4xx_hal_gpio.o
                                         0x49c (size before relaxing)
- .debug_str     0x000000000000362e      0x2fd build/stm32f4xx_hal_dma.o
+ .debug_str     0x0000000000003639      0x2fd build/stm32f4xx_hal_dma.o
                                         0x73d (size before relaxing)
- .debug_str     0x000000000000392b      0x4ec build/stm32f4xx_hal_cortex.o
+ .debug_str     0x0000000000003936      0x4ec build/stm32f4xx_hal_cortex.o
                                         0xc32 (size before relaxing)
- .debug_str     0x0000000000003e17      0x295 build/stm32f4xx_hal.o
+ .debug_str     0x0000000000003e22      0x295 build/stm32f4xx_hal.o
                                         0xb2b (size before relaxing)
- .debug_str     0x00000000000040ac      0x866 build/stm32f4xx_hal_i2c.o
+ .debug_str     0x00000000000040b7      0x866 build/stm32f4xx_hal_i2c.o
                                         0xff9 (size before relaxing)
- .debug_str     0x0000000000004912      0x25b build/stm32f4xx_hal_i2s.o
+ .debug_str     0x000000000000491d      0x25b build/stm32f4xx_hal_i2s.o
                                         0x8f6 (size before relaxing)
- .debug_str     0x0000000000004b6d      0x1ee build/stm32f4xx_hal_i2s_ex.o
+ .debug_str     0x0000000000004b78      0x1ee build/stm32f4xx_hal_i2s_ex.o
                                         0x82e (size before relaxing)
- .debug_str     0x0000000000004d5b      0x4df build/stm32f4xx_hal_spi.o
+ .debug_str     0x0000000000004d66      0x4df build/stm32f4xx_hal_spi.o
                                         0xbb0 (size before relaxing)
- .debug_str     0x000000000000523a      0x5f1 build/stm32f4xx_hal_uart.o
+ .debug_str     0x0000000000005245      0x5f1 build/stm32f4xx_hal_uart.o
                                         0xd4c (size before relaxing)
- .debug_str     0x000000000000582b       0x47 build/system_stm32f4xx.o
+ .debug_str     0x0000000000005836       0x47 build/system_stm32f4xx.o
                                         0x33c (size before relaxing)
- .debug_str     0x0000000000005872      0x1d0 build/usbh_core.o
+ .debug_str     0x000000000000587d      0x1d0 build/usbh_core.o
                                         0xcde (size before relaxing)
- .debug_str     0x0000000000005a42      0x1ff build/usbh_ctlreq.o
+ .debug_str     0x0000000000005a4d      0x1ff build/usbh_ctlreq.o
                                         0xcdc (size before relaxing)
- .debug_str     0x0000000000005c41       0xc4 build/usbh_ioreq.o
+ .debug_str     0x0000000000005c4c       0xc4 build/usbh_ioreq.o
                                         0xacf (size before relaxing)
- .debug_str     0x0000000000005d05       0x64 build/usbh_pipes.o
+ .debug_str     0x0000000000005d10       0x64 build/usbh_pipes.o
                                         0xa65 (size before relaxing)
- .debug_str     0x0000000000005d69      0x5d1 build/usbh_cdc.o
+ .debug_str     0x0000000000005d74      0x5d1 build/usbh_cdc.o
                                        0x1154 (size before relaxing)
- .debug_str     0x000000000000633a       0x7a build/sysmem.o
+ .debug_str     0x0000000000006345       0x7a build/sysmem.o
                                         0x1ec (size before relaxing)
- .debug_str     0x00000000000063b4      0x37a build/ssd1306.o
+ .debug_str     0x00000000000063bf      0x37a build/ssd1306.o
                                         0xae0 (size before relaxing)
- .debug_str     0x000000000000672e       0x87 build/ssd1306_fonts.o
-                                        0x225 (size before relaxing)
- .debug_str     0x00000000000067b5       0x22 build/startup_stm32f407xx.o
+ .debug_str     0x0000000000006739       0x22 build/startup_stm32f407xx.o
                                          0x44 (size before relaxing)
- .debug_str     0x00000000000067d7      0x407 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
+ .debug_str     0x000000000000675b      0x40d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-errno.o)
                                         0x507 (size before relaxing)
- .debug_str     0x0000000000006bde       0xf2 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
+ .debug_str     0x0000000000006b68       0xf2 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-impure.o)
                                         0x55e (size before relaxing)
- .debug_str     0x0000000000006cd0       0xf6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
+ .debug_str     0x0000000000006c5a       0xf6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-init.o)
                                         0x20b (size before relaxing)
- .debug_str     0x0000000000006dc6       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
+ .debug_str     0x0000000000006d50       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-malloc.o)
                                         0x533 (size before relaxing)
- .debug_str     0x0000000000006e7a       0xb6 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memcpy.o)
- .debug_str     0x0000000000006f30       0xa3 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
+ .debug_str     0x0000000000006e04       0xa3 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memset.o)
                                         0x1c0 (size before relaxing)
- .debug_str     0x0000000000006fd3       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
+ .debug_str     0x0000000000006ea7       0xb4 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
                                         0x595 (size before relaxing)
- .debug_str     0x0000000000007087       0x46 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
+ .debug_str     0x0000000000006f5b       0x46 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
                                         0x5c0 (size before relaxing)
- .debug_str     0x00000000000070cd       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
+ .debug_str     0x0000000000006fa1       0x32 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
                                         0x516 (size before relaxing)
- .debug_str     0x00000000000070ff       0xcb /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
-                                        0x54c (size before relaxing)
- .debug_str     0x00000000000071ca       0x4c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+ .debug_str     0x0000000000006fd3       0x4c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
                                         0x52c (size before relaxing)
- .debug_str     0x0000000000007216      0x276 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
-                                        0x855 (size before relaxing)
- .debug_str     0x000000000000748c       0x8d /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
-                                        0x7ec (size before relaxing)
- .debug_str     0x0000000000007519       0x5e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+ .debug_str     0x000000000000701f       0x5e /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
                                         0x53e (size before relaxing)
- .debug_str     0x0000000000007577       0x3c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memchr.o)
-                                         0xaf (size before relaxing)
- .debug_str     0x00000000000075b3       0x5f /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
-                                        0x1df (size before relaxing)
- .debug_str     0x0000000000007612       0x23 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
-                                        0x57f (size before relaxing)
- .debug_str     0x0000000000007635        0xf /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
-                                        0x55d (size before relaxing)
- .debug_str     0x0000000000007644       0x9a /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
-                                         0xa6 (size before relaxing)
- .debug_str     0x00000000000076de      0x544 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_str     0x000000000000707d       0xa6 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_str     0x0000000000007123      0x544 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
                                         0x647 (size before relaxing)
- .debug_str     0x0000000000007c22       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+ .debug_str     0x0000000000007667       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
                                          0xaa (size before relaxing)
 
-.debug_frame    0x0000000000000000     0x3f58
+.debug_frame    0x0000000000000000     0x3d48
  .debug_frame   0x0000000000000000      0x12c build/main.o
  .debug_frame   0x000000000000012c       0x3c build/gpio.o
  .debug_frame   0x0000000000000168       0x64 build/i2c.o
@@ -3239,16 +3211,10 @@ LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a
  .debug_frame   0x0000000000003b98       0x54 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-freer.o)
  .debug_frame   0x0000000000003bec       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-mallocr.o)
  .debug_frame   0x0000000000003c1c       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sbrkr.o)
- .debug_frame   0x0000000000003c48       0x74 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-sprintf.o)
- .debug_frame   0x0000000000003cbc       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
- .debug_frame   0x0000000000003cec       0x98 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-svfprintf.o)
- .debug_frame   0x0000000000003d84       0x6c /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-vfprintf_i.o)
- .debug_frame   0x0000000000003df0       0x70 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
- .debug_frame   0x0000000000003e60       0x40 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-memmove.o)
- .debug_frame   0x0000000000003ea0       0x38 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-reallocr.o)
- .debug_frame   0x0000000000003ed8       0x20 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-nano-msizer.o)
- .debug_frame   0x0000000000003ef8       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
- .debug_frame   0x0000000000003f24       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x0000000000003c48       0x30 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-mlock.o)
+ .debug_frame   0x0000000000003c78       0x70 /usr/lib/gcc/arm-none-eabi/10.3.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(lib_a-reent.o)
+ .debug_frame   0x0000000000003ce8       0x2c /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x0000000000003d14       0x34 /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
 
 Cross Reference Table
 
@@ -4185,6 +4151,7 @@ memset                                            /usr/lib/gcc/arm-none-eabi/10.
 menuActive                                        build/main.o
 menuIndex                                         build/main.o
 menuText                                          build/main.o
+menuUpdate                                        build/main.o
 pFlash                                            build/stm32f4xx_hal_flash.o
                                                   build/stm32f4xx_hal_flash_ex.o
 rainbow_offset                                    build/main.o
